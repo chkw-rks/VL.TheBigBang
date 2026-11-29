@@ -1,15 +1,15 @@
 # Chapter 39 — Custom Operations
 
-**Role:** Introduce operations, static first (the atom: recognition via math nodes, first win via a small self-made computation), then member operations. Their mechanics are taught once, on the Thing Record from ch. 38 (Patch Explorer, patch, Assign, the operation colors, the operation called as a node, gated via If region or Apply pin) - then transferred to the Process node, which adds exactly one new idea: the operation as a trigger pin on a running node (Counter). The Thing is only the vehicle for the mechanics - Records get their full treatment in chapter 40, where State Input/Output and state-as-a-flowing-value are named.
+**Role:** Introduce operations, static first (the atom: recognition via math nodes, first win via a small self-made computation), then member operations. Member operations are first recognized on the Process (Create and Update, the operation colors), then the reader builds the first one of their own: Split on the Thing from ch. 38 (Patch Explorer, patch, Assign, its own color, the operation as a node). Split is read-only on purpose - why Record operations are nodes, State Input/Output and operations that change a Record follow in chapter 40.
 
 ## Layout map
 
 ```
 y=126     Chapter title (font 22)
-y=206     Opening paragraph (full width)
-y=~310    COL 1: Static Operations (+ live patch)   COL 2: Operations That Belong to a Thing (+ live patch, spans former cols 2+3, reserved colors folded in)
-y=~900    Adding Member Operations to Process Nodes (full width, live patch)
-y=~1400   COL 1: Stateless and Stateful   COL 2: Other Resources
+y=~196    COL 1: Static Operations (+ live patch)   COL 2: Stateless and Stateful   COL 3: Member Operations (reserved colors folded in)
+y=~800    Adding Split (full width, live patch)
+y=~1300   Operations on Process Nodes (full width, live patch)
+y=~1700   COL 3: Other Resources
 ```
 
 ## Text content
@@ -19,100 +19,90 @@ y=~1400   COL 1: Stateless and Stateful   COL 2: Other Resources
 39. Custom Operations
 ```
 
-### Opening paragraph (font 9, x=92, y=206, width ~1400)
-```
-After the last chapter you might expect us to dive straight into Records now, but instead let's take one step back. Custom operations are a big topic of their own, and they deserve to be understood before anything else - because every object in VL, whether Process, Record or Class, can have them. Besides, they are not entirely new: ever since the chapter about Process Nodes you have relied on the Create operation, which runs once when the Process starts, and on the Update operation, which executes every frame. They are automatically part of every Process - and since you can think of a VL document as a Process on its own, they are part of every running application in vvvv as well. 
-
-Beyond Create and Update, there are two kinds of custom operations to get to know: static and member operations. We start with the static operation - the simplest kind, standing on its own like the math nodes you have used all along. Then we move on to member operations, those that belong to a thing and work on its state. We first add one to the Thing Record from the last chapter, to learn the mechanics, and then to a Process node, where one more question appears: how do you tell an operation inside a running Process when to run? By the end of this chapter you will be able to define both kinds and call them exactly when you want.
-```
-
 ### COLUMN 1 - Static Operations
 
 **H2 (font 15, x=92, y=310):** `Static Operations`
 
 **Body (font 9, x=92, y=347):**
 ```
-A static operation is a named action that takes inputs, does a specific job and produces outputs. You have been using them since the chapter about Simple Math - Add, Multiply and Sin, for instance, are all static operations. A static operation may remind you of a Process node, as both abstract some functionality into a reusable node that you can spawn from the Node Browser. 
+So far you have met two operations, Create and Update, the two every vvvv document and every Process node comes with. Besides these, you can define operations of your own, and they come in two kinds: static and member operations. Let's start with the simpler one.
 
-You might ask yourself: Why bother, when the Process node has served you fine so far? The difference between the two is their weight. A Process brings capabilities you won't always need: it lives in your patch as an object, occupies memory and remembers the values in its pads from one frame to the next. A static operation does none of that - it exists on its own and keeps no state, so the same inputs always produce the same outputs. If all you need is a straight computation, with nothing to remember between frames, the static operation is the lighter tool.
+A static operation is a named action that takes inputs, does a specific job and produces outputs. You have been using them since the chapter about Simple Math - Add, Multiply and Sin, for instance, are all static operations. A static operation may remind you of a Process node, as both abstract some functionality into a reusable node that you can place from the Node Browser.
 
-Defining one of your own is quick. You create a static operation via the New entry in the Node Browser, give it a name, define its inputs and outputs, and patch the computation inside. Once defined, it appears in the Node Browser just like any other built-in node, ready to use anywhere in your patch. In the example below we define one of our own - a small computation of exactly the kind that belongs in a static operation.
+Defining one of your own is quick. You create a static operation via the "New" menu in the Node Browser, give it a name, define its inputs and outputs, and patch the computation inside. Once defined, it appears in the Node Browser just like any other built-in node, ready to use anywhere in your patch.
 ```
 
-**Live element (x=92, y=900):** TBD - a static operation created via the New entry, shown being used in the patch with IOBoxes feeding its inputs. Candidate idea: `Remap` (takes a value and two ranges, maps the value from one range to the other).
+**Live element (x=92, y=900):** TBD - a static operation created via the "New" menu, shown being used in the patch with IOBoxes feeding its inputs. Candidate idea: `Remap` (takes a value and two ranges, maps the value from one range to the other) - note that vvvv already ships a Map node.
 
-### COLUMN 2 - Member Operations on the Thing (spans former cols 2+3)
+### COLUMN 2 - Stateful & Stateless
 
-**H2 (font 15, x=592, y=310):** `Operations That Belong to a Thing`
+**H2 (font 15, x=592, y=310):** `Stateful & Stateless`
 
-**Body (font 9, x=592, y=347, width ~900):**
+**Body (font 9, x=592, y=347):**
 ```
-The second kind is the member operation. It belongs to a specific object and works on its state, the values stored in the pads inside. And you have been using these too: Create and Update, the two operations every Process runs, are member operations of your Process. You can think of a member operation as a little patch inside the object that does one specific job on its state.
+You might ask yourself: why bother with static operations, when a Process has served you fine so far? The difference is state - a Process lives in your patch as an object and remembers the values in its pads from one frame to the next. These remembered values are what we call its state, and something that remembers is called stateful. A static operation remembers nothing: it just computes, the same inputs always giving the same outputs. It is stateless, and that makes it the lighter tool. For a quick computation, that is all you need.
 
-The best way to understand one is to build one, and the perfect candidate is already waiting: the Thing Record from the last chapter, an object for a member operation to belong to - quite literally. So far the Thing just sits there, holding a Position and a Size. Let's teach it to grow.
+Still, static operations can't replace the Process everywhere, because a lot of what you patch has to remember something. An LFO needs to know where it was in the last frame, a FlipFlop whether it is on or off, a SceneWindow its current setup. These are stateful nodes, and you can easily spot them in your patch: they have a little bar at their top and bottom edge, which stateless nodes like Add don't.
 
-Open the Thing definition and turn to the Patch Explorer in the top left corner. Where the canvas shows your patch as nodes and links, the explorer is the structural view of your document: it lists what everything is made of - patches with their properties and operations, and the definitions of your document. Right now it shows exactly what the last chapter left behind: the Thing with its two properties and its Create operation. Operations are created and managed right here, so add a new one via the explorer's menu and name it Grow.
-
-Grow needs something to do. Patch it inside the Thing definition: take the Size, add an amount to it and write the result back to the pad. Then mark those nodes and links, right-click, choose Assign and pick Grow from the list. You know this gesture from the chapter about Update and Create, where we assigned links to run on Create.
-
-The moment you assign, the links change their color, and that color is worth a short look. Every operation in a patch gets its own color, so you can always tell which links belong to which operation. Three colors are reserved and carry a meaning the runtime understands: white is Create, which runs once when the object comes into existence - you can see it on the property links of your Thing. Gray is Update, which runs every frame - you know it from every Process you have patched. And dark red is Dispose, which runs once when an object is destroyed. We will not need Dispose until chapter 46, but it is worth knowing the third reserved color exists. Everything you define yourself, like Grow, simply gets one of the remaining colors - no reserved meaning attached, it does whatever you patched inside.
-
-Now for the payoff. Back in the application patch, Grow appears in the Node Browser, inside the Thing category right next to Create. Place it and it works like any other node: a Thing goes in at the top, a Thing with a bigger Size comes out at the bottom. Hover the output link and the tooltip will confirm it - still a Thing, just grown.
-
-One question remains: when does Grow run? Like every node in your patch, it executes every frame - and for an operation that changes something, that is rarely what you want. Growing should happen on an event: a click, a Bang. For that you have two tools you already know. You can place the Grow node inside an If region, so it runs only while the condition is true and the Thing passes through unchanged otherwise. Or you use Grow's Apply pin, the same boolean gate you know from working with Spreads and Dictionaries: while Apply is false, the node passes the Thing through untouched - the frame it flips to true, the operation runs. In the patch below, a Thing lives in a pad and flows through Grow and back into the pad, with a Bang on the Apply pin. Every click grows the Thing one step.
+Also: Since a static operation can't hold any state itself, you can't use stateful nodes inside it either - vvvv warns you if you try. So as soon as something has to be carried from one frame to the next, reach for a Process, which sets up its state for you automatically. All of that might sound a bit abstract for now, but it will come together conceptually over the next chapters.
 ```
 
-**Live element (x=592, y=~750):** The Thing from chapter 38 extended with a `Grow` operation (Size + amount, written back to the pad). The definition shown open alongside: property links in Create's white, Grow's links in their own color. In the application: a Thing in a pad → Grow → back into the pad, a Bang on Grow's Apply pin, IOBox/tooltip showing Size increasing per click. Optionally the same gating shown once more with an If region for comparison.
+### COLUMN 3 - Member Operations
 
-### MID - Adding Member Operations to Process Nodes
+**H2 (font 15, x=1092, y=310):** `Member Operations`
 
-**H2 (font 15, x=92, y=900):** `Adding Member Operations to Process Nodes`
+**Body (font 9, x=1092, y=347):**
+```
+The second kind is the member operation, and in fact Create and Update are already member operations of your Process nodes. A member operation belongs to an object and works on its state. You can imagine it as a little patch inside the object that does one specific job whenever it is called and tweaks values here and there.
+
+You already know that links assigned to Create are white and those on Update gray. In fact, every member operation gets a color of its own. And if you opened the SceneWindow after the last chapter (of course you did), you have probably seen links in all kinds of colors in there - now you know what they mean.
+
+Besides white and gray, only dark red is reserved: it belongs to Dispose, which runs when an object is destroyed and which we will meet in chapter 46. Every operation you add yourself gets one of the remaining colors - so let's add one.
+```
+
+### MID - Adding Split
+
+**H2 (font 15, x=92, y=900):** `Adding Split`
 
 **Body (font 9, x=92, y=937, width ~1400):**
 ```
-Back to the Process node, then, and to familiar ground. Every Process already comes with two member operations by default: Create, which runs once when the Process starts, and Update, which runs every frame. You have been patching inside member operations all along - the runtime just called them for you, on its own schedule. Adding one of your own works exactly as it did on the Thing: create the operation in the Patch Explorer, patch what it should do, mark and Assign.
+In the last chapter the Thing was left with nothing but its Create operation, and we promised you its counterpart: Split, which takes a Thing apart into its Position and Size again.
 
-Using it is where the Process goes its own way. The Thing does not run by itself, so Grow became a node that you placed and fed a Thing through. A Process needs none of that: it already sits in your patch as a running node, holding its state inside, so there is nothing to feed through. Instead, the operation shows up on the Process node itself, as a boolean pin carrying the operation's name. That pin is a gate, working just like the Apply pin on Grow: while it is false, the operation sits idle. The frame it flips to true - a Bang from a button, a mouse click, any boolean - the operation runs, working on the state inside the Process.
+In the example below, the Thing has a second operation: Split. You add an operation via the menu of the Patch Explorer in the top left corner of the definition, which lists what the patch is made of: its properties and its operations. Inside the Thing, each of the two pads is connected to an output of Split, and those links are assigned to Split - select them, right-click and choose Assign, just like with Create. That is why they show up in Split's own color.
 
-In the patch below we put this to work in a Process called Counter. It holds a Count value in a pad and gets two custom operations: Increment, which bumps the Count up by one, and Reset, which sets it back to zero. Each one is wired to its own Bang. Click one and the Count goes up, click the other and it snaps back to zero - Update is not involved at all, every change is trigger-driven. One piece of state, and several named ways to change it, each running only when you say so. This is the shape of a small object: some state, and a set of named operations that act on it.
-
-Notice who controls what here. The runtime calls Create and Update on its own schedule, but Increment and Reset wait for you. This distinction - operations that run automatically versus operations you trigger - will follow us through the rest of Part V, because it separates what happens every frame from what happens on an event. And you have now seen both ways of calling a member operation: as a node you feed, on the Record, and as a pin you trigger, on the Process. In the next chapter we return to the Record and take a closer look at what actually travels through those operation nodes - and at where a Record keeps its state, if it does not run.
+Back in the Application, Split shows up in the Node Browser right next to Create, and together the two work just like Vector2 (Join) and Vector2 (Split): Create bundles a Position and a Size into one Thing, Split takes it apart again. Split only reads, it never changes the Thing - from now on you can look inside any Thing at any point in your patch.
 ```
 
-**Live element (x=92, y=1180, width ~1400):** A `Counter` Process: Count in a pad, custom operations Increment (Bang A → +1) and Reset (Bang B → 0). Two labeled Bangs wired to the operation pins on the placed Counter node. IOBox showing Count. Annotation: Update is doing nothing - all changes are trigger-driven.
+**Live element (x=92, y=1180, width ~1400):** The Thing definition opened: two pads with their Create inputs (white links), links from the pads to Split's outputs (Split's own color, annotated). Patch Explorer listing Create and Split. In the application: Create Thing with two input IOBoxes (Position, Size) → Split → two IOBoxes showing the values again.
 
-### LOWER LEFT - Stateless and Stateful
+### LOWER - Operations on Process Nodes
 
-**H2 (font 15, x=92, y=1400):** `Stateless and Stateful`
+**H2 (font 15, x=92, y=1300):** `Operations on Process Nodes`
 
-**Body (font 9, x=92, y=1437):**
+**Body (font 9, x=92, y=1337, width ~1400):**
 ```
-The two kinds of operations in this chapter are divided by one idea that is worth naming, because it will follow us through the rest of this tutorial: state. Something is stateful when it remembers - a Process holds values in its pads across frames, and you have used exactly this since the chapter about Pads. Something is stateless when it remembers nothing - a static operation computes and forgets, the same inputs giving the same outputs every time.
+The same works on your Process nodes. In the example below, the ColoredCircle has an operation called Randomize, which sets a new random Position and Size on its pads. On a Process, an operation doesn't become a node of its own: it shows up right on the ColoredCircle as a boolean pin with the operation's name, and runs when that pin is true. Each of the three ColoredCircles has its own Bang on the Randomize pin, and each Bang only changes its own circle: a member operation always works on the state of the object it is called on.
 
-Keep this pair of words in mind. A Process is stateful, its member operations work on that state, and a static operation is stateless by design. In the next chapter we return to the Record - and find a surprising third answer to the question of where state lives: not inside a running thing, but flowing through your patch as a value.
-
-Notes:
-You would ask yourself why ever use process nodes, if:
-- operations are instanly inspectable by the UI
-- are the lighter tool
-because many nodes inside vvvv have to remember their state from one frame to the next and do much more complex tasks, and you can not use stateful nodes inside of stateless operations
+Note, that besides Randomize the ColoredCircle has two more operations, Reset and Grow, each with a pin and a link color of its own - have a look at its definition to see how colorful a patch can get.
 ```
+
+**Live element (x=92, y=~1550, width ~1400):** Three ColoredCircle nodes placed in the Application, each with its own Bangs wired to its operation pins, all drawn into one renderer. ColoredCircle definition shown alongside with as many link colors as possible: Create (white), Update (gray), Randomize, Reset and Grow each in their own color (operation names provisional, chk to pick). Static, like all examples: shows the final result.
 
 ### LOWER RIGHT - Other Resources
 
-**H3 (font 12, x=1092, y=1400):** `Other Resources`
+**H3 (font 12, x=1092, y=1700):** `Other Resources`
 
 **Body (font 9, y=1430):** `The Gray Book on Operations`
 **Link (font 9 Link, y=1450):** `https://thegraybook.vvvv.org/reference/language/operations.html`
 
 ## Notes
-- Static operations taught BEFORE member operations: the atom first (recognition via the math nodes), then the composite (state + belonging + calling).
-- Member operation mechanics taught ONCE, on the Thing Record from ch. 38 - the gesture (Patch Explorer, patch, Assign) is identical everywhere, so it is shown on the simplest object there is. The Process section then adds exactly one new idea: the trigger pin.
-- Order within member operations: Record first (the operation as a visible node - graspable, nothing hidden), Process second (the operation as a pin on a running node). The chapter ends on the automatic-vs-triggered distinction - the spine that carries into chapter 40.
-- Reserved colors no longer an own column - folded into the explainer at the moment of the first Assign, where the reader watches a color change happen. Dispose named but deferred to chapter 46.
-- Grow chosen over a setter (SetPosition etc.) so chapter 40 keeps setters/getters fresh; Grow is clearly behavior, not plumbing.
-- State Input/State Output deliberately NOT named here - Grow is used purely mechanically ("Thing in, grown Thing out"). Chapter 40 names the pins and the state-as-value idea.
-- Stateless vs stateful named explicitly (lower left, deliberately NOT an own chapter) - the axis that carries through 40 (state as a flowing value), 43 (how state changes) and 45 (collections). Its closing line is the bridge to the Record.
+- Static operations taught BEFORE member operations: the atom first (recognition via the math nodes), then the composite (state + belonging).
+- Member operations first recognized, not built, on the Process: Create and Update named as member operations, white and gray taken as known from ch. 24, the colorful links of further operations only named (SceneWindow callback). No live element in col 3: the reader's first own color is Split, and the colorful showcase is the ColoredCircle with several operations at the end of the chapter. The SceneWindow callback picks up the joke from ch. 38.
+- Operations on Process Nodes closes the chapter: the gesture learned on Split transferred to the ColoredCircle (Randomize), where the operation becomes a trigger pin instead of a node. Three circles make "works on the instance it is called on" visible. The node-vs-pin contrast is the hook for chapter 40.
+- Confirmed (chk): a custom operation on a Process appears on the placed node as a boolean pin named after it, and runs on the frame it is true.
+- Split is the first member operation the reader builds: it keeps the promise from ch. 38, mirrors Vector2 Join/Split, gives a visible payoff (Thing in, values out) and is read-only, so State Output and changing a Record stay fresh for chapter 40.
+- Reserved colors folded into the recognition paragraph. White and gray are known from ch. 24; Dispose named but deferred to chapter 46.
+- Stateless and Stateful (col 2) is where the comparison static operation vs. Process happens AND where state is defined: the difference between the two IS state, and weight (lighter tool) follows from it. Also answers why static operations can't replace the Process (stateful nodes like LFO/FlipFlop can't live in them).
+- The chapter ends on operations, not on state: it closes on the colorful ColoredCircle, without a forward pointer. Chapter 40 opens with the node-vs-pin contrast itself. The "state as a value you manage yourself" thought lives in chapter 40's "A Process You Can Hold".
 - COL 1 kept deliberately un-philosophical - no nodes-vs-links doctrine. (Technically values on links ARE instances/objects, and placed Processes are too.)
-- Counter introduced in the Process section, with Increment and Reset from the start - dry placeholder, clearest possible "operation changes state on a trigger."
-- RIPPLE FOR CH. 40: its opening ("In the last chapter we added operations to a Process") no longer matches, and both the "Operations as Nodes" reveal and the full-width "Apply Pin Pattern" section are partly pre-empted here (Grow as a node; pad → Grow → pad with Apply). Chapter 40 needs a review pass.
+- Confirmed (chk): links inside a static operation stay gray, only member operations get their own colors; stateful nodes can't be used inside a static operation.
