@@ -1,6 +1,6 @@
 # Chapter 42 — Use Case II: Creating & Destroying Object Instances
 
-**Role:** Second applied chapter, the capability case - the thing Process nodes can't do (create instances at runtime). The Particle arrives here as a Record. Mouse-button trio: left-click creates, right-click destroys, middle-click clears. Dispose introduced softly (forward pointer to chapter 46). The Apply pin pattern recognized. Longest chapter in Part V.
+**Role:** Second applied chapter, the capability case - the thing Process nodes can't do (create instances at runtime). The Particle arrives here as a Record. Mouse-button trio: left-click creates, right-click destroys, middle-click clears. Dispose introduced softly (forward pointer to chapter 46). Longest chapter in Part V.
 
 ## Layout map
 
@@ -137,4 +137,4 @@ We will come back to Dispose in chapter 46, where we look at it more carefully -
 - Mouse-button trio is the centerpiece. Particle is Position+Radius only; Update animates Position via an LFO run through a Sine (stateful node, per-iteration in ForEach).
 - Dispose introduced softly, forward-pointed to chapter 46.
 - The explicit-store pattern named (not labored) - primes the reader for its disappearance with Classes in chapter 43.
-- Apply-pin recognition moved to chapter 40, where the pattern first applies.
+- Apply pin on Record operations introduced in chapter 40 as the read-modify-store pattern.

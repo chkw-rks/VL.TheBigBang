@@ -1,16 +1,15 @@
 # Chapter 40 — Records
 
-**Role:** Introduce the Record as the first custom data type, by recognizing it has the same operations the reader just learned on a Process - but used differently. On a Process, operations run inside the running Process. On a Record, the same operations become nodes you place and drive yourself, because a Record does not run on its own. State Input/State Output introduced as the mechanism. This recognition is the chapter's opening move and central lesson.
+**Role:** Explain how a Record behaves. A Process does a lot for you (runs, keeps its state, calls its operations); a Record doesn't run, so every operation is a node and you take all of that over yourself, gaining state as a free value and freedom in architecture. A setter (SetPosition) introduces State Input/State Output and chaining, then getters. Closes with the pad as the place where a Record's state is kept between frames - the read-modify-store loop with Apply, recognized from Spreads and Dictionaries.
 
 ## Layout map
 
 ```
 y=126     Chapter title (font 22)
-y=206     Opening paragraph (full width)
-y=~310    COL 1: A Process You Can Hold   COL 2: Defining a Record   COL 3: Operations as Nodes (+ live patch)
+y=~196    COL 1: A Record Doesn't Run (+ live patch)
 y=~900    State Input and State Output (full width, live patch)
-y=~1400   COL 1: Create and Split   COL 2: Setters and Getters   COL 3: Other Resources
-y=~1700   The Apply Pin Pattern (full width)
+y=~1400   COL 1: Setters and Getters   COL 3: Other Resources
+y=~1700   Where a Record Keeps Its State (full width, live patch)
 ```
 
 ## Text content
@@ -20,55 +19,20 @@ y=~1700   The Apply Pin Pattern (full width)
 40. Records
 ```
 
-### Opening paragraph (font 9, x=92, y=206, width ~1400)
-```
-In the last chapter we added operations to a Process - Increment, Reset, operations that run when you trigger them. The Process held some state, and its operations changed that state from inside the running Process. The operations lived in the Process, and you triggered them, but you never had to handle the state yourself. The Process kept it.
+### COLUMN 1 - A Record Doesn't Run
 
-A Record is a different kind of thing. It bundles properties together into a custom data type, the way a Vector2 bundles an X and a Y, but with as many properties as you want and a name of your own choosing. And here is the key difference from a Process: a Record does not run on its own. It is data. It just sits there. To do anything with it, you place its operations as nodes in your patch and drive them yourself. The same operations you would add to a Process become, on a Record, nodes you wire up by hand.
-
-This chapter is about defining your first Record, and about how its operations work as nodes - which is where a small but important new idea appears: the State Input and State Output.
-```
-
-### COLUMN 1 - A Process You Can Hold
-
-**H2 (font 15, x=92, y=310):** `A Process You Can Hold`
+**H2 (font 15, x=92, y=310):** `A Record Doesn't Run`
 
 **Body (font 9, x=92, y=347):**
 ```
-Think back to the Counter from the last chapter. It was a Process. It held a Count, and it had operations - Increment, Reset - that changed that Count. The Counter ran by itself in the patch, and you triggered its operations from outside.
+As you know from the chapter about Object-Oriented Patching, a Record is the default way to define your own data type in VL. Unlike a Process, which runs automatically, keeps its state and calls its operations conveniently via input pins, it only bundles properties and operations - nothing else. That is why each of its operations, Create included, is a node of its own that you pass the Record through.
 
-A Record is like a Counter you can pick up and hold. It has the same shape - properties bundled together, operations that act on them - but it does not run on its own. You cannot just place a Record and have it tick. Instead, you hold the Record as a value, pass it through its operations as nodes, and get a result back. The Record is data flowing through your patch, and its operations are the nodes that transform it.
+So with Records you start doing yourself what a Process has been doing for you all along: deciding where the state is kept, which operation is called when, and feeding whatever you change back to where it came from. That might sound like more work, and it is.
 
-This is the difference between a Process and a Record in one sentence - well, two. A Process runs and holds its own state. A Record is held by you, and its state flows through the patch as a value.
+But in return, the state is no longer locked inside a node: it becomes a value that can be copied, stored away, compared or sent anywhere in your patch. You are completely free in how you design the architecture of your application, and you unlock a whole range of features that were not possible before.
 ```
 
-### COLUMN 2 - Defining a Record
-
-**H2 (font 15, x=592, y=310):** `Defining a Record`
-
-**Body (font 9, x=592, y=347):**
-```
-To define a Record, open the Node Browser on the Definitions side of your document - the conventional home for definitions - type the name you want and choose "Record". Then give it properties - named values of any type. A property can be a Float, a String, a Vector2, even another Record.
-
-In the example below we define a Record called Thing with two properties - a Position (Vector2) and a Size (Float). You may recognize Thing from chapter 38, where it already appeared as a finished result. This time we build it from scratch, so you can see exactly what each step means. That is the whole definition. Thing is now a data type you can use anywhere in your patch, just like Circle or Rectangle, except you defined it yourself.
-
-Each property you define can be set through an input pin on the Create operation, so a new Thing starts with the values you give it. This is the same Create you know from Processes - it makes a new instance - but on a Record it appears as a node you place in the patch.
-```
-
-### COLUMN 3 - Operations as Nodes
-
-**H2 (font 15, x=1092, y=310):** `Operations as Nodes`
-
-**Body (font 9, x=1092, y=347):**
-```
-Here is where the Process and the Record diverge in practice. On a Process, you added an operation and triggered it from outside, but the operation ran inside the Process and changed the Process's own state. On a Record, the operation becomes a node you place in the patch. You feed the Record into it, the operation does its work, and a Record comes out the other side.
-
-This is not optional. A Record does not run on its own, so there is no "inside" for the operation to run in. The only way to use a Record's operation is to place it as a node and pass the Record through it. Every operation on a Record - Create and every one you define yourself - is a node in your patch.
-
-This changes how state is handled. On a Process, the Process kept the state for you. On a Record, you hold the state, because the Record is a value flowing through your patch. To make this work, every Record operation other than Create has two special pins - a State Input and a State Output.
-```
-
-**Live element (x=1092, y=820):** The Thing Record referenced in the Patch Explorer. A Create Thing node with two input IOBoxes (Position, Size) and one output carrying a Thing, carried downstream for inspection.
+**Live element (x=92, y=~820):** Side by side: a placed ColoredCircle node with a Bang on its Randomize pin (the operation is a pin on the running node) and Create Thing → Split with IOBoxes (the operation is a node of its own).
 
 ### MID - State Input and State Output
 
@@ -76,39 +40,24 @@ This changes how state is handled. On a Process, the Process kept the state for 
 
 **Body (font 9, x=92, y=937, width ~1400):**
 ```
-Open an operation that changes the Record - a setter like SetPosition - and you will see two pins that were not there on the Process operations: a State Input among the inputs on top and a State Output among the outputs at the bottom. The State Input is the Record coming in: the Thing as it exists right now. The State Output is the Record going out: the Thing after the operation has done its work. The operation takes a Record in, and hands a Record back.
+Split only reads. To change a Thing, the Record from the last two chapters, you need a so-called setter: an operation that changes one property and hands you the modified Thing, like SetPosition or SetSize. In the example below, SetPosition writes a new Position into the Position pad.
 
-This is why a Record's state flows through the patch. The Process kept its state internally and you never touched it. A Record's state is the Record itself, and it travels along the wires - into an operation through State Input, out through State Output, on to the next operation. If you want to change a Thing's Position, you define a SetPosition operation: it takes a Thing on State Input, a new Position from above, and outputs a Thing with the new Position on State Output.
+Note its pins: there are two that the operations of a Process don't have. The Thing goes in at the top through the State Input, as it exists right now, and comes out at the bottom through the State Output, after the operation has done its work. Create is the only operation without a State Input, as Create is where a Thing begins.
 
-Look closely at the operation and you will notice something. Inside a SetPosition operation, the State Input and the State Output are not visually connected to each other. That is intentional, and it is a detail we will return to in chapter 43. For now it tells you this: the Thing coming out is a fresh copy with the change applied, and the Thing that went in is unchanged. Each operation produces a new Thing and leaves the old one alone.
+And since what comes out is a Thing again, you can pass it straight on to the next operation. In the example, the Thing travels from Create through two SetPosition nodes on to Split, each node taking the Thing from the one before.
+
+Inside SetPosition, the State Input and the State Output are not connected to each other. That is intentional, and we will come back to it in the chapter about Classes. For now it tells you this: the Thing coming out is a fresh copy with the change applied, and the Thing that went in stays unchanged.
 ```
 
-**Live element (x=92, y=1180, width ~1400):** A SetPosition operation on Thing shown opened, State Input/Output annotated. In the application: Create Thing → SetPosition → SetPosition, with IOBoxes feeding new positions and a downstream Split reading the result. Annotation: hovering any link shows "Thing" - each step produces a new Thing.
+**Live element (x=92, y=1180, width ~1400):** The complete Thing definition opened, so a reader landing directly on this chapter sees the whole Record in one place: the Position and Size pads, Create (white links), Split and SetPosition each in their own color, State Input/Output of SetPosition annotated. In the application: Create Thing → SetPosition → SetPosition → Split, with IOBoxes feeding the new Positions and IOBoxes on Split showing the result.
 
-### LOWER LEFT - Create and Split
+### LOWER LEFT - Setters and Getters
 
-**H2 (font 15, x=92, y=1400):** `Create and Split`
+**H2 (font 15, x=92, y=1400):** `Setters and Getters`
 
 **Body (font 9, x=92, y=1437):**
 ```
-Every Record comes with one operation automatically - Create. It makes a new instance: its input pins set the starting properties, and the new Record comes out at the bottom. There is no State Input on Create, because there is no existing Record to take in - Create is where a Record begins. This is the same Create you used on Processes, now as a node.
-
-The first operation worth adding yourself is the opposite of Create, and by convention it is called Split. Give it a Record, and it hands you back all the properties as separate outputs - it is how you read what is inside a Record at any point. Split only reads, it never modifies.
-
-Between Create to bring a Record into being and Split to read it back out, you can already do a lot. The further operations you define fill in everything between.
-```
-
-### LOWER MIDDLE - Setters and Getters
-
-**H2 (font 15, x=592, y=1400):** `Setters and Getters`
-
-**Body (font 9, x=592, y=1437):**
-```
-The custom operations you define on a Record usually fall into two kinds. A setter changes one property and returns the modified Record - SetPosition, SetSize, SetColor. It takes the Record on State Input, a new value from above, and outputs the changed Record on State Output. A getter reads one property without changing anything - GetPosition, GetSize. It takes the Record on State Input and outputs the property value on its own pin. Reading takes nothing away - the same Record link can branch to as many readers as you need.
-
-A getter does something Split also does - it reads a property. The difference is convenience. Split gives you everything at once. A getter gives you just one value with a clear name, useful when you only need one or when the calculation is more involved than a plain read.
-
-Define a setter and a getter for each property you want to work with, and your Record has a full set of named operations - each one a node you place in the patch that takes the Record in.
+The counterpart of a setter is the getter, which reads a single property without changing anything, like GetPosition or GetSize. Basically, it is a Split that hands you just one value with a clear name. But a getter doesn't have to be a plain read: it can just as well calculate something from the properties and hand you the result. And since reading takes nothing away, the same Thing can branch to as many getters as you need.
 ```
 
 ### LOWER RIGHT - Other Resources
@@ -121,23 +70,25 @@ Define a setter and a getter for each property you want to work with, and your R
 **Body (font 9, y=1490):** `The Gray Book on Operations`
 **Link (font 9 Link, y=1510):** `https://thegraybook.vvvv.org/reference/language/operations.html`
 
-### FULL WIDTH - The Apply Pin Pattern
+### FULL WIDTH - Where a Record Keeps Its State
 
-**H2 (font 15, x=92, y=1700):** `The Apply Pin Pattern`
+**H2 (font 15, x=92, y=1700):** `Where a Record Keeps Its State`
 
 **Body (font 9, x=92, y=1737, width ~1400):**
 ```
-There is a refinement worth naming now that you have seen the full read-modify-store pattern in action. The loop - read the Record from the pad, pass it through the operation, store the result back - stays wired permanently, so left alone the operation would run every frame. That is what the Apply pin is for. You have used it on built-in types since chapter 23 - Spread in chapter 25, Dictionary in chapter 26. Apply is a boolean gate: while it is false, the node passes the incoming value through unchanged. The frame it flips to true, the operation runs.
+Since every operation hands you a new Thing, the Record itself holds on to nothing. If a changed Thing should still be there in the next frame, something has to keep it, and as you know from the chapter about Pads, that is exactly what pads are for. In the example below, the Thing is read from a pad, passed through SetPosition and stored back.
 
-The same Apply pin is available on your own Record operations. A SetPosition node sits in the loop passing the Thing through untouched until a Bang on its Apply pin fires - that frame it produces a Thing with the new Position, and the pad stores the result. Whether the value in the pad is a Spread, a Dictionary, or your own Thing, the pattern is identical. Now that you are defining your own data types, you can use it with them too.
+Wired like that, SetPosition would run every frame. That is what the Apply pin is for, as you know from the chapters about Managing Spreads and Dictionaries: the operation only runs when Apply is true, otherwise the Thing passes through untouched. Whether the pad holds a Spread, a Dictionary or your own Thing, the pattern is the same, and the next two chapters are built on it.
 ```
 
-**Live element (x=92, y=1830, width ~1400):** A Thing in a pad wired through a SetPosition node and back - the read-modify-store loop. A Bang connected to SetPosition's Apply pin. While Apply is false, the Thing passes through unchanged - on the Bang, the new Position is applied and stored. Annotation marking which pin is the Apply pin.
+**Live element (x=92, y=1830, width ~1400):** A Thing in a pad wired through a SetPosition node and back - the read-modify-store loop. A Bang connected to SetPosition's Apply pin. Annotation marking the pad as "the Thing lives here" and which pin is the Apply pin.
 
 ## Notes
-- Opens on the Process→Record recognition - the payoff of splitting operations into its own chapter. The contrast IS the lesson.
-- State In/Out introduced as the answer to "where does a Record's state live if it doesn't run?"
-- "A Process You Can Hold" is the framing metaphor, tying back to ch. 39's Counter.
+- No full-width opening (convention): "A Record Doesn't Run" opens with a one-sentence back-reference to ch. 38 (what a Record is), then the Process only as a contrast in one clause, then what the reader takes over.
+- Column 1 promises three things the rest of the chapter delivers: feeding changes back (State Input/Output), where state is kept (pad) and which operation runs when (Apply).
+- The Process-vs-Record contrast is made once, in column 1. Its side-by-side live element (Randomize pin vs. Split node) shows the node-vs-pin result from ch. 39.
+- Records are not re-taught here: ch. 38 defines the Thing, ch. 39 builds Split. For readers landing directly on this chapter: the back-reference in column 1, "the Record from the last two chapters" where the Thing first appears in the text, and the complete Thing definition in the State Input/Output live element.
 - The "not visually connected" cue planted here, pointed forward to chapter 43.
-- Thing built out here (from the placeholder in chapter 38). Still not the Particle (chapter 42).
+- The Apply pin named as the general read-modify-store pattern here. Chapters 41-42 apply it.
+- VERIFY (chk): Record operations placed in the patch offer an Apply pin, and pass the Record through untouched while it is false.
 - Reserved colors and static/member NOT repeated - taught in chapter 39.

@@ -60,7 +60,7 @@ Having worked through Part V, you can now recognize that this is exactly how Pro
 
 **Body (font 9, x=1092, y=347):**
 ```
-Remember the Counter from chapter 39? Back then it was a Process that held a Count and incremented it on a trigger. Here we define a Counter as a Record, with a single property Count, and an Update operation that increments Count by one each frame. With "Enable as Process" turned on, we place the Counter directly in the patch.
+Here we define a Counter as a Record, with a single property Count, and an Update operation that increments Count by one each frame. With "Enable as Process" turned on, we place the Counter directly in the patch.
 
 The Counter starts at zero on placement. Every frame, Update fires, incrementing Count. An IOBox connected to the Counter shows the count climbing. There is no spread, no pad, no manual call to Update - the type is running by itself.
 
@@ -154,7 +154,7 @@ That is a lot. If you absorbed even half of it, you have moved from being a patc
 
 ## Notes
 - Three jobs in sequence: teach the toggle (Counter), demonstrate Dispose (Logger), reveal the family + look back.
-- Counter deliberately threads back to chapter 39's Counter - "remember the Counter... here it is as a Record with Process enabled."
+- Counter no longer threads back to chapter 39 (which now extends the ColoredCircle instead). The example is up for replacement anyway (see final checklist) - a Process-enabled ColoredCircle Record would thread back to 39 instead.
 - "Two reasons Dispose fires" is the most nuanced moment - kept brief. OPEN: could simplify to "fires when the type leaves the patch."
 - The Create/Update/Dispose life arc quietly honors the "Origin of Life" theme.
 - Gentle forward pointer to Part VI (The Emergent Mind) without naming it.
