@@ -69,7 +69,7 @@ Just like a Vector2 consists of two Floats, you can imagine a Record as a compos
 
 In the example below we have defined a Record called Thing. It has two properties - a Position and a Size. Right-click the Thing definition and choose "Open" from the context menu to look inside. You will find two named and typed pads, one for each property, each connected to an input pin assigned to the Create operation. That is exactly why the Create node in the running patch has these input pins on top and the Thing coming out at the bottom - creating an instance fills the two pads and bundles them into one Thing.
 
-You might be missing the counterpart to Create here, a Split like the one on the Vector2 that hands you the properties back. A Record doesn't come with one by itself, but we will add it in chapter 40.
+You might be missing the counterpart to Create here, a Split like the one on the Vector2 that hands you the properties back. A Record doesn't come with one by itself, but we will add it in the next chapter.
 ```
 
 **Live element (x=1092, y=750):** A minimal Record `Thing` (Position: Vector2, Size: Float). Its Create operation shown with two input IOBoxes and one output IOBox carrying a Thing.
