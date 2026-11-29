@@ -1,6 +1,6 @@
 # VL.TheBigBang — Part V — Project Context & Handover
 
-> This document carries the full reasoning, decisions, and conventions worked out while planning Part V ("The Origin of Life"). Drop it into the project so the thinking behind the structure is preserved. The actual paste-ready chapter drafts live in `part-v-chapter-drafts.md`.
+> This document carries the full reasoning, decisions, and conventions worked out while planning Part V ("The Origin of Life"). Drop it into the project so the thinking behind the structure is preserved. The actual paste-ready chapter drafts live in `part-v/` (one file per chapter, plus `00-overview.md`).
 
 ---
 
@@ -219,6 +219,6 @@ TobyK video link used in resources: https://youtu.be/zGufG64WSF4 (verify exact p
 
 ## DRAFTING STATUS
 
-All nine chapters have been drafted at least once. The current paste-ready drafts are in `part-v-chapter-drafts.md`. Note that the earlier combined-chapter drafts (38–39 combined, etc.) were superseded by the split; the drafts file reflects the current 9-chapter structure but several chapters (41–46) still carry old chapter numbers in their cross-references and need renumbering to match the 38–46 sequence.
+All nine chapters have been drafted at least once. The current paste-ready drafts are in `part-v/` (one file per chapter, plus `00-overview.md`). Note that the earlier combined-chapter drafts (38–39 combined, etc.) were superseded by the split; the drafts file reflects the current 9-chapter structure but several chapters (41–46) still carry old chapter numbers in their cross-references and need renumbering to match the 38–46 sequence.
 
 The immediate next task is reconciling all cross-references and forward/backward pointers to the final 38–46 numbering across every chapter.

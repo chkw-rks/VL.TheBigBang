@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Generate Part V chapter .vl files (text layer + live-element placeholders)
-from wip/part-v-chapter-drafts.md.
+from the chapter files in wip/part-v/.
 
 Parses the drafts' position markers (H1/H2/H3/Body/Link/Live element) and emits
 one .vl document per chapter into wip/patches/, using the house scaffold cloned
@@ -22,7 +22,7 @@ from pathlib import Path
 import harvest_live
 
 ROOT = Path(__file__).resolve().parent.parent  # wip/
-DRAFTS = ROOT / "part-v-chapter-drafts.md"
+DRAFTS = ROOT / "part-v"
 OUTDIR = Path(__file__).resolve().parent
 
 LANG_VERSION = "2025.7.3"
@@ -473,9 +473,11 @@ def emit_chapter(ch):
 
 
 def main():
-    lines = DRAFTS.read_text(encoding="utf-8").splitlines()
+    lines = []
+    for f in sorted(DRAFTS.glob("[0-9][0-9]-*.md")):
+        lines += f.read_text(encoding="utf-8").splitlines()
     chapters, warnings = parse_chapters(lines)
-    print(f"Parsed {len(chapters)} chapters from {DRAFTS.name}\n")
+    print(f"Parsed {len(chapters)} chapters from {DRAFTS.name}/\n")
     for ch in chapters:
         fname, xml, npads, info = emit_chapter(ch)
         (OUTDIR / fname).write_text(xml, encoding="utf-8")
