@@ -20,6 +20,8 @@
 - Top strip identical every chapter: "VL.TheBigBang" top-left (font 12), 7pt author credit top-right, chapter title at y=126 (font 22).
 - Columns at x=92, 592, 1092 (sometimes +1592). Body width ≈430px. Opening paragraph at y=206.
 - Font sizes: 22 title, 15 section heading, 12 sub-heading, 9 body, 9 Link, 7 credits.
+- No full-width opening paragraph - chapters start directly with the first column, like chapters 0–37. Exception: chapter 38, which opens Part V.
+- Keep it concise: chapters 0–37 have a median of ~270 words per chapter (max ~930) and ~30 words per paragraph. Part V drafts currently run 700–1450 words per chapter with paragraphs of 45–85 words.
 
 ## Final reconciliation checklist
 
