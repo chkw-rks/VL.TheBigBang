@@ -119,10 +119,12 @@ Note on title punctuation: chapters 0–37 use spelled-out "and" (e.g. "Types an
 
 **Operations and Records SPLIT into two chapters (39 and 40).** Originally combined as one "Records & Custom Operations" chapter. Split because:
 - Operations and "what a Record is" are two distinct learnings; combining overloaded one chapter.
-- The split lets operations be taught FIRST, on a Process node — familiar ground from ch. 11 and 24 — before the new data type arrives.
+- The split lets operations be taught FIRST, before the Record gets its full treatment: static operations, then member operations - recognized on the Process (Create/Update in the ColoredCircle from ch. 24, the link colors), then built for the first time as Split on the Thing from ch. 38.
 - The Process→Record contrast becomes the bridge across the chapter boundary and is itself the lesson (see below).
 
-**The Process→Record bridge (the spine of 39→40).** Chapter 39 teaches operations on a Process: a Process holds its own state, and operations (including triggerable ones like Increment/Reset) run inside the running Process. Chapter 40 opens by recognizing that a Record has the SAME operations — but a Record does not run on its own, so the operations become nodes you place and drive yourself, with State Input/State Output as the mechanism for passing state through. This contrast explains *why* Records work the way they do, rather than presenting it as an arbitrary mechanic. It also resolves the State-pin tension: by teaching the Record's State In/Out as the answer to "where does a Record's state live if it doesn't run?", the reader meets the State pins in their canonical Record form, so the Class variation in chapter 43 is a single clean delta.
+**The Process→Record bridge (the spine of 39→40).** Chapter 39 recognizes Create/Update as member operations running inside the ColoredCircle Process, then builds Split on the Thing, which shows up as a node. Chapter 40 explains the difference: a Record does not run on its own, so its operations can only be nodes you place and drive yourself, with State Input/State Output as the mechanism for passing state through, and the pad as the place the Record's state lives between frames. This contrast explains *why* Records work the way they do, rather than presenting it as an arbitrary mechanic. It also resolves the State-pin tension: by teaching the Record's State In/Out as the answer to "where does a Record's state live if it doesn't run?", the reader meets the State pins in their canonical Record form, so the Class variation in chapter 43 is a single clean delta.
+
+**Known before new, Process before Record (the recurring move).** Every concept is first recognized in something the reader already knows, then built new. For Part V that mostly means: first in a Process, then in a Record. 38: the ColoredCircle as an object, then the Thing as a Record. 39: the math nodes as static operations, then a static operation of your own; Create/Update as member operations of the ColoredCircle, then Split on the Thing. 40: "A Process You Can Hold" (ColoredCircle), then why Record operations are nodes. Chapter 46 closes the loop the other way round (a Record becoming a Process) - a Process-enabled ColoredCircle there would make the ColoredCircle the Process side of the pattern across the whole part. Keep this move when rewriting chapters.
 
 **Classes & Mutability (43) and Records vs Classes (44) SPLIT.** Originally one "Mutability vs Immutability" chapter. Split because introducing the mechanic (what a Class is, State Output pin, solid/dashed links, the side-by-side demo) and helping the reader choose (decision tree, trade-offs, Particle rebuilt as Class) are two different rhetorical jobs.
 
@@ -138,15 +140,15 @@ Note on title punctuation: chapters 0–37 use spelled-out "and" (e.g. "Types an
 
 - Does NOT appear in chapters 38–41. Those use deliberately dry placeholder types so the reader's attention stays on the concept, not the example:
   - 38 (concept): "Thing"
-  - 39 (operations on a Process): "Counter"
-  - 40 (records): "Thing" (built out)
+  - 39 (operations): "ColoredCircle" from ch. 11/24 (recognition), "Thing" (gets Split)
+  - 40 (records): "Thing" (gets setters and getters)
   - 41 (bundling): "Particle" (Position, Radius, Color — static, no Update/Draw yet)
 - Arrives in chapter 42 (Use Case II) as a Record (Position, Radius). Update animates Position via an LFO run through a Sine node placed inside the Update operation. The LFO is a stateful node and holds its own state independently — it does not need to be a declared property. Each Particle gets independent oscillation because the LFO runs per-iteration inside the ForEach. This does not need to be explained in the chapter text.
 - Rebuilt as a Class in chapter 44 for comparison.
 - Referenced conceptually in chapter 45.
 - Chapters 43, 45, 46 use dry placeholders (MyRecord/MyClass, Counter, Logger) — no carrying example, by explicit decision.
 
-**Why not the Particle from chapter 38?** Chapter 38's job is recognition, not construction; a flat placeholder keeps attention on the concept. The Particle should arrive with intent as a carrying example, and its narrative freshness shouldn't be spent on chapters that don't need it. Each early chapter wants a dry example matched to its specific job (bundling wants a static "Spot", not a moving "Particle"). The Particle is behavioral (it moves/lives/dies), and chapters 38–41 aren't about behavior. Caveat: this is defensible, not the only choice — if the placeholder-switching (Thing→Counter→Thing→Spot→Particle) feels choppy when building, reconsider a single carrying example earlier.
+**Why not the Particle from chapter 38?** Chapter 38's job is recognition, not construction; a flat placeholder keeps attention on the concept. The Particle should arrive with intent as a carrying example, and its narrative freshness shouldn't be spent on chapters that don't need it. Each early chapter wants a dry example matched to its specific job (bundling wants a static "Spot", not a moving "Particle"). The Particle is behavioral (it moves/lives/dies), and chapters 38–41 aren't about behavior. Caveat: this is defensible, not the only choice — if the placeholder-switching (Thing→ColoredCircle→Thing→Spot→Particle) feels choppy when building, reconsider a single carrying example earlier.
 
 ---
 
@@ -211,14 +213,12 @@ TobyK video link used in resources: https://youtu.be/zGufG64WSF4 (verify exact p
 4. Verify exact Gray Book URLs (the reference structure shifts) and per-tutorial TobyK YouTube links.
 5. Decide whether the closer's "two reasons Dispose fires" nuance (Class: last reference goes away; Record: placement removed) stays or simplifies to "fires when the type leaves the patch."
 6. Decide final Particle property set (Position/Velocity/Radius vs simpler Position/Radius).
-7. Decide whether the Apply-pin recognition stays in the Use Case II chapter or moves to the Operations/Records chapters.
-8. Decide whether the Counter in chapter 39 (Process) and the Counter in chapter 46 (Process-enabled Record) are deliberately the same threaded example or coincidentally both counters. If threaded, the closer can say "remember the Counter from chapter 39 — here it is as a Record with Process enabled."
-9. Resolve Update's identity across the 39/40 split — introduced as a reserved color on the Process in 39; on a Record without Process behavior it's just another triggerable operation; its automatic-running role returns in the closer (46).
+7. Replace the Counter example in chapter 46 (chapter 39 no longer has a Counter to thread back to). Candidate: a Process-enabled ColoredCircle Record, threading back to 39.
+8. Resolve Update's identity across the 39/40 split — introduced as a reserved color on the Process in 39; on a Record without Process behavior it's just another triggerable operation; its automatic-running role returns in the closer (46).
 
 ---
 
 ## DRAFTING STATUS
 
-All nine chapters have been drafted at least once. The current paste-ready drafts are in `part-v/` (one file per chapter, plus `00-overview.md`). Note that the earlier combined-chapter drafts (38–39 combined, etc.) were superseded by the split; the drafts file reflects the current 9-chapter structure but several chapters (41–46) still carry old chapter numbers in their cross-references and need renumbering to match the 38–46 sequence.
-
+All nine chapters have been drafted at least once. The current paste-ready drafts are in `part-v/` (one file per chapter, plus `00-overview.md`).
 The immediate next task is reconciling all cross-references and forward/backward pointers to the final 38–46 numbering across every chapter.
