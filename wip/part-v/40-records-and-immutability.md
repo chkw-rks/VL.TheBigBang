@@ -60,6 +60,7 @@ That is also why, when changing a Record, you store it back into the pad: every 
 - [The Gray Book on Operations](https://thegraybook.vvvv.org/reference/language/operations.html)
 
 ## Notes
+- Pending (chk): maybe briefly introduce the two use cases (41 Bundling Properties, 42 Creating & Destroying Object Instances) at the end of the chapter, so the reader knows what comes next. Currently ends on the Classes pointer. Decide together with the ch. 41 structure proposal (its opening hook picks up "collect hundreds of them in a Spread").
 - Entry point: the Intro covers what a Record is and how to build one, for readers who come here directly. Ch. 39 built Split by hand to show how it works inside; here the reader gets the Ctrl+K shortcut.
 - "Where a Record Lives" carries the Process contrast AND where the state lives: since no Process keeps the Thing, the pad is introduced before any setter, so "Changing a Record" can work on the Thing in the pad.
 - "Changing a Record" opens with the ground rule from ch. 23 Pads (pad placed twice, read, change on the way, store back), used since in ch. 25 and 26: a Record is just one more value in a pad, and the setter is the operation between the two pads.
