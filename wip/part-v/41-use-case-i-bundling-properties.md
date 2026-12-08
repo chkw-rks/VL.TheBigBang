@@ -53,6 +53,7 @@ The opposite case - where you should not bundle - is when the values do not belo
 - [The Gray Book on Types](https://thegraybook.vvvv.org/reference/language/types.html)
 
 ## Notes
+- Pending: structure proposal in `41-use-case-i-bundling-properties.proposal.md` (no Intro, "Why This Is Better" merged, bundling at creation shown). Not decided yet - pick up here, then delete the proposal file.
 - Uses Particle (Position, Radius, Color) - same name as chapter 42 but static/organizational here. Chapter 42 introduces Update and the dynamic version.
 - The side-by-side construction IS the argument. No abstract claims about clean code.
 - No new mechanics - purely applied use of chapters 38–40. Matches ch. 28 (Collision) as applied use of ch. 27.
