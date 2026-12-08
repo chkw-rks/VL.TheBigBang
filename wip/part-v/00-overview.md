@@ -19,7 +19,7 @@
 ```
 
 **Format reminders:**
-- No intro - chapters start directly with the first section, like chapters 0–37. Exception: chapter 38, which opens Part V.
+- Intro only where a chapter needs a frame for several sections (38: opens Part V; 39: the two kinds of operations). Otherwise chapters start directly with the first section, like chapters 0–37.
 - Keep it concise: chapters 0–37 have a median of ~270 words per chapter (max ~930) and ~30 words per paragraph. Part V drafts currently run 700–1450 words per chapter with paragraphs of 45–85 words.
 
 ## Final reconciliation checklist
