@@ -96,4 +96,5 @@ That is a lot. If you absorbed even half of it, you have moved from being a patc
 - The Create/Update/Dispose life arc quietly honors the "Origin of Life" theme.
 - Gentle forward pointer to Part VI (The Emergent Mind) without naming it.
 - Longest chapter apart from 42 - a closer should be substantial.
+- To state in this chapter (chk): a Process decides for itself whether it is mutable or immutable, and whoever uses it doesn't have to care. Enabling a Record or a Class as a Process is how you make that decision yourself. Earlier chapters deliberately leave Process mutability unnamed.
 - Callback candidate: chapter 39 already showed the "one more step" on a Process - an operation added to the type, then made available on the placed node under "Process Node". Enabling a Record as a Process is the same step for the whole type.

@@ -32,9 +32,9 @@ Wired like that, SetPosition runs every frame, but usually a change should only 
 
 ## Setters and Getters
 
-SetPosition is a so-called setter: an operation that sets one property of a Record and hands you a Record with the new value. Its counterpart is the getter, which reads a single property without changing anything. Basically, a getter is like a Split that hands you just one value, but it can just as well calculate something from the properties first.
+SetPosition is a so-called setter: a member operation that sets one property of a Record and hands you a Record with the new value. Its counterpart is the getter, which reads a single property without changing anything. Basically, a getter is like a Split that hands you just one value, but it can just as well calculate something from the properties first.
 
-You don't have to build either of them by hand: select the pads in the Record definition and press Ctrl+Shift+K, and vvvv creates a getter and a setter for each, named after the property. That is how the Thing in the example below got Position and SetPosition, Size and SetSize.
+You don't have to build either of them by hand: select the pads in the Record definition and press Ctrl+Shift+K, and vvvv creates a getter and a setter for each, named after the property. That is how the Thing in the example below got Position and SetPosition, Size and SetSize, each with a link color of its own.
 
 **Patch:** The Thing definition with Position/SetPosition and Size/SetSize generated via Ctrl+Shift+K, each in its own color. In the Application: the Thing from the pad branching into the getter Size and into Split, with IOBoxes.
 

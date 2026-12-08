@@ -72,6 +72,16 @@ Part VI onward covers topics that take the program outside itself: time, memory,
 
 Key insight: the reader has been doing class-shaped patching for many chapters — pad with state, member operations chained via Apply pins (chs. 23, 25, 26). Part V names what they've been doing rather than introducing something alien.
 
+## What the reader knows after chapters 38–40
+
+Chapters 41–46 can use these as known, with a short callback at most:
+
+- 38: object, instance, data type as a blueprint, property, Record as the default data type, primitive objects bundled into complex types.
+- 39: operation, static and member operation, state, stateful and stateless (the bars on stateful nodes), Patch Explorer, Assign, link colors (Create white, Update gray, own color per operation), the boolean operation pin activated under "Process Node".
+- 40: Ctrl+K (Create and Split), the pad keeping a Record, changing a Record between the pad placed twice, State Input and State Output, Apply (recalled from ch. 23), setter and getter as member operations, Ctrl+Shift+K, immutable ("the first half" of the promise from ch. 26), Records are immutable.
+
+Still new for later chapters: Class, mutable, Dispose (and its dark red), dashed links, Enable as Process.
+
 ---
 
 ## THE STRUCTURE (current — 9 chapters, 38–46)
