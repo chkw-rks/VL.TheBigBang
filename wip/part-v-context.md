@@ -42,20 +42,9 @@ Part VI onward covers topics that take the program outside itself: time, memory,
 
 ## Format conventions (extracted from chapters 0–37)
 
-**Typography:**
-- Font 22, comment → chapter title
-- Font 15, comment → section heading
-- Font 12, comment → minor heading / sub-section
-- Font 9, comment → body text
-- Font 9, Link → URLs
-- Font 7 → header strip credits
-
-**Layout:**
-- Top strip (y≈99–143) identical on every chapter: "VL.TheBigBang" top-left (font 12), 7pt author credit strip top-right, chapter title at y=126 (font 22).
-- Column-based canvas. 3 columns at x=92, 592, 1092. Sometimes 4 columns adding x=1592.
-- Body text width ≈400–430px.
-- Opening paragraph at y=206, often spanning full width.
-- "Other Resources" panel usually bottom-right, with Gray Book deep-links to specific sections.
+**Structure:**
+- A chapter is a sequence of sections: a heading, short body text and usually a live patch.
+- "Other Resources" closes the chapter, with Gray Book deep-links to specific sections.
 
 **Voice signatures (confirmed from existing chapters):**
 - "It is time to introduce you to the concept of..."
