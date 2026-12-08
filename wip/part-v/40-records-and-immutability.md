@@ -1,4 +1,4 @@
-# Chapter 40 — Records
+# Chapter 40 — Records & Immutability
 
 **Role:** Explain how a Record behaves, and work as an entry point for readers who come here directly. Intro: recap of setting one up (Node Browser, pads, Create and Split, Ctrl+K). Where a Record Lives: you work with a Record only through its operations, what a Process does for you is now in your hands, and the pad keeps it; in return a Record is a free value. Changing a Record: the full cycle with the pad placed twice and SetPosition in between, State Input/Output, If region and Apply pin recalled from Pads. Setters and Getters: the concepts, Ctrl+Shift+K. Immutability: the term in general (links, the promise from ch. 26 Dictionaries), why it is handy and the default in vvvv. Records Are Immutable: applied to Records, the pad as consequence, Classes as the second half.
 

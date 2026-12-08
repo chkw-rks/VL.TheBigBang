@@ -9,7 +9,7 @@
 ```
 38. Object-Oriented Patching
 39. Custom Operations
-40. Records
+40. Records & Immutability
 41. Use Case I: Bundling Properties
 42. Use Case II: Creating & Destroying Object Instances
 43. Classes & Mutability
