@@ -77,3 +77,5 @@ The next chapter looks at this honestly. When to reach for a Class, when to stay
 - MyRecord/MyClass placeholders, not Particle - the demonstration is purely mechanical.
 - State In/Out cue was primed in chapter 40; dashed links are genuinely new vocabulary introduced here.
 - "What This Means" previews "Class is not free." No decision tree here, no Particle rebuild here.
+- Knock-on from the ch. 40 review: chapter 40 now ends with "Immutability" and "Records Are Immutable" and explains the term (links, branching is safe, default in vvvv, Records immutable, setter hands a new Record at its State Output). This chapter should only name the contrast (Classes are mutable, "the second half" of the promise) and call back, not explain immutability again.
+- To check in vvvv (chk): "The State Output Pin" claims State Input and Output are "not visually connected" inside a Record operation and "visually connected" inside a Class operation, and the Role names solid vs. dashed links. Ch. 40 dropped the same claim as unverified.
