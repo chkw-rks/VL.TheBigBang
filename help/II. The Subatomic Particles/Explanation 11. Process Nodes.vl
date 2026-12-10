@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<Document xmlns:p="property" xmlns:r="reflection" Id="IyYpyoVEd8bK9ys3irBpWc" LanguageVersion="2025.7.2" Version="0.128">
-  <NugetDependency Id="UMoe9l8tI6dPh7545hvloL" Location="VL.CoreLib" Version="2025.7.2" />
+<Document xmlns:p="property" xmlns:r="reflection" Id="IyYpyoVEd8bK9ys3irBpWc" LanguageVersion="2026.8.0" Version="0.128">
+  <NugetDependency Id="UMoe9l8tI6dPh7545hvloL" Location="VL.CoreLib" />
   <Patch Id="KwSh7UM9sxiNLbciPo4zVS">
     <Canvas Id="UBsROYmZbNYOhlf9jNrHmH" DefaultCategory="Main" CanvasType="FullCategory">
       <Pad Id="BENL3RCtcpZO9zXXqcB3wT" Bounds="92,143,401,203" ShowValueBox="true" isIOBox="true" Value="This is the place where any document should contain all definitions that you created for your project. You can start tidying up by cutting the ColoredCircle definition from the Application side of the patch and pasting it right here. ">
@@ -194,7 +194,7 @@
               <Choice Kind="ProcessAppFlag" Name="Renderer" />
             </p:NodeReference>
             <Pin Id="MgqwyzQvC0BPeMbpi5PII4" Name="Node Context" Kind="InputPin" IsHidden="true" />
-            <Pin Id="KE6nVvIqnCcLmcY2cHvS7f" Name="Bounds" Kind="InputPin" DefaultValue="8, 10, 546, 366" IsHidden="true" />
+            <Pin Id="KE6nVvIqnCcLmcY2cHvS7f" Name="Bounds" Kind="InputPin" DefaultValue="9, 10, 397, 276" IsHidden="true" />
             <Pin Id="OLA5RCN4gNQOrkKqh568O1" Name="Save Bounds" Kind="InputPin" IsHidden="true" />
             <Pin Id="HMt2Rej87GQNG2a6dJhFw2" Name="Bound to Document" Kind="InputPin" IsHidden="true" />
             <Pin Id="FAEFBx3dJ1oM2L8izKyPK4" Name="Dialog If Document Changed" Kind="InputPin" IsHidden="true" />
@@ -412,7 +412,7 @@
               <Choice Kind="ProcessAppFlag" Name="Renderer" />
             </p:NodeReference>
             <Pin Id="GegdeCSlPy7P9meSviXcLZ" Name="Node Context" Kind="InputPin" IsHidden="true" />
-            <Pin Id="Epe8bOs9zwLNPSmEG1V4rB" Name="Bounds" Kind="InputPin" DefaultValue="8, 376, 546, 368" IsHidden="true" />
+            <Pin Id="Epe8bOs9zwLNPSmEG1V4rB" Name="Bounds" Kind="InputPin" DefaultValue="9, 285, 397, 276" IsHidden="true" />
             <Pin Id="FYzOdRfhXL0MgH0rOyjrCw" Name="Save Bounds" Kind="InputPin" IsHidden="true" />
             <Pin Id="UsNSvbmtpmcQb4mAE0KJDY" Name="Bound to Document" Kind="InputPin" IsHidden="true" />
             <Pin Id="UhVU7ZcU7fhOd7fhaIQCzF" Name="Dialog If Document Changed" Kind="InputPin" IsHidden="true" />
@@ -467,29 +467,25 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Node Bounds="165,867,65,19" Id="BgZnzXeuEWWOSWvHEsOeN3">
+          <Node Bounds="165,867,40,19" Id="BgZnzXeuEWWOSWvHEsOeN3">
             <p:NodeReference LastCategoryFullName="Main" LastDependency="Nodes.vl">
               <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
-              <Choice Kind="ProcessAppFlag" Name="Labels" />
+              <CategoryReference Kind="Category" Name="Main" NeedsToBeDirectParent="true" />
+              <Choice Kind="ProcessAppFlag" Name="Label" />
             </p:NodeReference>
             <Pin Id="LfgUQOHIJbiQA7iLvWN07w" Name="Node Context" Kind="InputPin" IsHidden="true" />
-            <Pin Id="CxdsEE2ZjK2Oj0P9PdFgqr" Name="Headline" Kind="InputPin" DefaultValue="Process Nodes 1" />
             <Pin Id="Rai1usSKqiNNAWYObWwTSk" Name="Description" Kind="InputPin" DefaultValue="Multiple circles with random sizes and positions which should be abstracted into a Process node." />
-            <Pin Id="IF99hvkNuDdNGYSAXqYToj" Name="Text Color" Kind="InputPin" />
-            <Pin Id="VY6x0Scmyf1L8jYnchoKL5" Name="Line Color" Kind="InputPin" />
             <Pin Id="R8ybjd8lzFIOjH8v3bkIa4" Name="Layer" Kind="OutputPin" />
             <Pin Id="LzZ4ufNdm2UNrtbLPaoldU" Name="Entity" Kind="OutputPin" />
           </Node>
-          <Node Bounds="646,891,65,19" Id="Qrk6BtsVG7sLFXES6rLDIr">
+          <Node Bounds="646,891,40,19" Id="Qrk6BtsVG7sLFXES6rLDIr">
             <p:NodeReference LastCategoryFullName="Main" LastDependency="Nodes.vl">
               <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
-              <Choice Kind="ProcessAppFlag" Name="Labels" />
+              <CategoryReference Kind="Category" Name="Main" NeedsToBeDirectParent="true" />
+              <Choice Kind="ProcessAppFlag" Name="Label" />
             </p:NodeReference>
             <Pin Id="DSqz3caKFyNLAZYlGvlVbW" Name="Node Context" Kind="InputPin" IsHidden="true" />
-            <Pin Id="DulQxuhAJKkNozyyvYNeoK" Name="Headline" Kind="InputPin" DefaultValue="Process Nodes 2" />
             <Pin Id="LiVVxyCAG37MkOOt6eHBA9" Name="Description" Kind="InputPin" DefaultValue="The same result as above but this time with using Process nodes that contain the patch of the randomly placed circle." />
-            <Pin Id="AKf4cpVrosoMeJaikz3Gdt" Name="Text Color" Kind="InputPin" />
-            <Pin Id="L8WJ8dD2RbUM9QjrIohctJ" Name="Line Color" Kind="InputPin" />
             <Pin Id="E8G6BO1MsltNARHn78SQPX" Name="Layer" Kind="OutputPin" />
             <Pin Id="CvceJu45EIRLAxrSRTAxln" Name="Entity" Kind="OutputPin" />
           </Node>
@@ -632,9 +628,9 @@
       </Patch>
     </Node>
   </Patch>
-  <NugetDependency Id="S7jyX2EweQpQVQGexZcXC8" Location="VL.Stride" Version="2025.7.2" />
-  <NugetDependency Id="KCkzIQzTcsbPtVQmbO9jl3" Location="VL.Skia" Version="2025.7.2" />
+  <NugetDependency Id="S7jyX2EweQpQVQGexZcXC8" Location="VL.Stride" />
+  <NugetDependency Id="KCkzIQzTcsbPtVQmbO9jl3" Location="VL.Skia" />
   <DocumentDependency Id="HXa4F7DWzEhPj6PbOkLgTQ" Location="../../include/Nodes.vl" />
   <DocumentDependency Id="MsUi259R30yLcrRiHa1M9x" Location="../../VL.TheBigBang.vl" />
-  <NugetDependency Id="IsrO1PS9kMzPYxsPLvzhLB" Location="VL.Stride.TextureFX" Version="2025.7.2" />
+  <NugetDependency Id="IsrO1PS9kMzPYxsPLvzhLB" Location="VL.Stride.TextureFX" />
 </Document>

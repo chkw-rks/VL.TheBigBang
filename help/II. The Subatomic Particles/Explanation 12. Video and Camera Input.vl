@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<Document xmlns:p="property" xmlns:r="reflection" Id="ErpEpBX1hswOA11KJty0MH" LanguageVersion="2025.7.2" Version="0.128">
-  <NugetDependency Id="UMoe9l8tI6dPh7545hvloL" Location="VL.CoreLib" Version="2025.7.2" />
+<Document xmlns:p="property" xmlns:r="reflection" Id="ErpEpBX1hswOA11KJty0MH" LanguageVersion="2026.8.0" Version="0.128">
+  <NugetDependency Id="UMoe9l8tI6dPh7545hvloL" Location="VL.CoreLib" />
   <Patch Id="KwSh7UM9sxiNLbciPo4zVS">
     <Canvas Id="UBsROYmZbNYOhlf9jNrHmH" DefaultCategory="Main" BordersChecked="false" CanvasType="FullCategory" />
     <!--
@@ -162,7 +162,7 @@
               <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
               <Choice Kind="ProcessAppFlag" Name="SceneWindow" />
             </p:NodeReference>
-            <Pin Id="Vp86oR5YQy2MjWmsxxIOWd" Name="Bounds" Kind="InputPin" DefaultValue="17, 471, 600, 400.5" IsHidden="true" />
+            <Pin Id="Vp86oR5YQy2MjWmsxxIOWd" Name="Bounds" Kind="InputPin" DefaultValue="9, 285, 384, 240" IsHidden="true" />
             <Pin Id="AquBheYzXMcNbvP1S9dSJ9" Name="Bound to Document" Kind="InputPin" IsHidden="true" />
             <Pin Id="HRblK1HS9AaPRJXEIUMLyz" Name="Dialog If Document Changed" Kind="InputPin" IsHidden="true" />
             <Pin Id="Bl8zYjxMGWPLs89SEdFYB1" Name="Save Bounds" Kind="InputPin" IsHidden="true" />
@@ -212,7 +212,7 @@
               <Choice Kind="ProcessAppFlag" Name="Renderer" />
             </p:NodeReference>
             <Pin Id="LAAIV3vVWV2LhFbiC5RtmG" Name="Node Context" Kind="InputPin" IsHidden="true" />
-            <Pin Id="NEh1nZMPY75LtMGXlY9sZD" Name="Bounds" Kind="InputPin" DefaultValue="18, 36, 613, 436" IsHidden="true" />
+            <Pin Id="NEh1nZMPY75LtMGXlY9sZD" Name="Bounds" Kind="InputPin" DefaultValue="9, 10, 397, 276" IsHidden="true" />
             <Pin Id="BXkm7TrUD9AQc2hLBnORGT" Name="Save Bounds" Kind="InputPin" IsHidden="true" />
             <Pin Id="EbEtRurrgahNXAG9bwgw23" Name="Bound to Document" Kind="InputPin" IsHidden="true" />
             <Pin Id="VaiFumBmRs7MRZ2OAncLJl" Name="Dialog If Document Changed" Kind="InputPin" IsHidden="true" />
@@ -397,29 +397,25 @@
               <Choice Kind="TypeFlag" Name="Integer32" />
             </p:TypeAnnotation>
           </Pad>
-          <Node Bounds="135,1120,65,19" Id="ClLDcfDbHRPPRNZFYiKYRZ">
+          <Node Bounds="135,1120,40,19" Id="ClLDcfDbHRPPRNZFYiKYRZ">
             <p:NodeReference LastCategoryFullName="Main" LastDependency="Nodes.vl">
               <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
-              <Choice Kind="ProcessAppFlag" Name="Labels" />
+              <CategoryReference Kind="Category" Name="Main" NeedsToBeDirectParent="true" />
+              <Choice Kind="ProcessAppFlag" Name="Label" />
             </p:NodeReference>
             <Pin Id="VWyubEVrsFsN8aoXB8N3ER" Name="Node Context" Kind="InputPin" IsHidden="true" />
-            <Pin Id="BgjmkPgRttQLBV9sR1qz6s" Name="Headline" Kind="InputPin" DefaultValue="Render Video in Skia" />
             <Pin Id="EHIXZbSmXO7OvN8Ouesbat" Name="Description" Kind="InputPin" DefaultValue="Render the SKImage from video and camera feeds like a static picture." />
-            <Pin Id="JpF7MYJjYxNMg7NJssh1om" Name="Text Color" Kind="InputPin" />
-            <Pin Id="OtzS6SPScA0Lo3qPnCrUfA" Name="Line Color" Kind="InputPin" />
             <Pin Id="ANxt41ecyr5P9Dw8FXilA1" Name="Layer" Kind="OutputPin" />
             <Pin Id="LgNFhZs1JmyNZVl8WqXP41" Name="Entity" Kind="OutputPin" />
           </Node>
-          <Node Bounds="618,1231,65,19" Id="Q4qRI45PBsLLfcu076gyBB">
+          <Node Bounds="618,1231,40,19" Id="Q4qRI45PBsLLfcu076gyBB">
             <p:NodeReference LastCategoryFullName="Main" LastDependency="Nodes.vl">
               <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
-              <Choice Kind="ProcessAppFlag" Name="Labels" />
+              <CategoryReference Kind="Category" Name="Main" NeedsToBeDirectParent="true" />
+              <Choice Kind="ProcessAppFlag" Name="Label" />
             </p:NodeReference>
             <Pin Id="ASVg4y4B42bQKnzT6hVFpP" Name="Node Context" Kind="InputPin" IsHidden="true" />
-            <Pin Id="QKEcRPO0khfOk0u7BLqepz" Name="Headline" Kind="InputPin" DefaultValue="Render Video in Stride" />
             <Pin Id="SRG1CjoZ3IlLBUvRRLbCWc" Name="Description" Kind="InputPin" DefaultValue="Apply the texture from the video nodes to 3D primitives." />
-            <Pin Id="PuNrFCYfYs5PsZDTpBIldy" Name="Text Color" Kind="InputPin" />
-            <Pin Id="UdqeQI5B5gXNmvLNgRuj9G" Name="Line Color" Kind="InputPin" />
             <Pin Id="ELBzAXuC3xjN4isOFv009E" Name="Layer" Kind="OutputPin" />
             <Pin Id="BBYgvksNqQrMkbG0YfRdqM" Name="Entity" Kind="OutputPin" />
           </Node>
@@ -469,7 +465,6 @@
               <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
               <Choice Kind="ProcessAppFlag" Name="VideoPlayer" />
             </p:NodeReference>
-            <Pin Id="PFhXAf16S5OOGPpOZSCAsU" Name="Node Context" Kind="InputPin" IsHidden="true" />
             <Pin Id="N7VesPToawtQVtn3Hjt2ew" Name="Filename" Kind="InputPin" />
             <Pin Id="Jyr1ky5tMjzL32ASAiB6pj" Name="Play" Kind="InputPin" />
             <Pin Id="MHOx5kBmvvEOHH9xHVYmo4" Name="Rate" Kind="InputPin" />
@@ -488,6 +483,7 @@
             <Pin Id="RViI7ROKP9VOVkIdHRJ3Ww" Name="Duration" Kind="OutputPin" />
             <Pin Id="IgomDKABm6qPMBC9gU3H67" Name="Ready State" Kind="OutputPin" />
             <Pin Id="VPC9DfzGyptPmKTohHcEZ5" Name="Error Code" Kind="OutputPin" />
+            <Pin Id="BCm6khUcLgdL0TGapcRAtA" Name="Use Linear Texture Format" Kind="InputPin" IsHidden="true" />
           </Node>
           <Node Bounds="95,849,123,19" Id="Sta2FVbAkWQO4TB30pskxl">
             <p:NodeReference LastCategoryFullName="Graphics.Skia.Video" LastDependency="VL.Skia.vl">
@@ -506,7 +502,6 @@
               <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
               <Choice Kind="ProcessAppFlag" Name="VideoIn" />
             </p:NodeReference>
-            <Pin Id="V7DIZeMKswINcohX6X12Xm" Name="Node Context" Kind="InputPin" IsHidden="true" />
             <Pin Id="QFrFVOaZJ69PWaQue8izMt" Name="Device" Kind="InputPin" />
             <Pin Id="Nfw6xzxYreqM8RgwkuQYsJ" Name="Preferred Size" Kind="InputPin" />
             <Pin Id="JO1xHEUtaueLDLycSFTFHt" Name="Preferred FPS" Kind="InputPin" />
@@ -591,10 +586,10 @@
       </Patch>
     </Node>
   </Patch>
-  <NugetDependency Id="Fr9PBHS8AZTQE0Ii1l7h4S" Location="VL.Video" Version="2025.7.2" />
-  <NugetDependency Id="VKWPpmg8r3lP3jn5xdcmp9" Location="VL.Stride" Version="2025.7.2" />
-  <NugetDependency Id="Pe8Wmu0imXpN6HnEj5BGqO" Location="VL.Skia" Version="2025.7.2" />
+  <NugetDependency Id="Fr9PBHS8AZTQE0Ii1l7h4S" Location="VL.Video" />
+  <NugetDependency Id="VKWPpmg8r3lP3jn5xdcmp9" Location="VL.Stride" />
+  <NugetDependency Id="Pe8Wmu0imXpN6HnEj5BGqO" Location="VL.Skia" />
   <DocumentDependency Id="DKmzPIKKsIfMEFxu9x1jiF" Location="../../include/Nodes.vl" />
   <DocumentDependency Id="NzzLQDbsy57OEod05ic5dF" Location="../../VL.TheBigBang.vl" />
-  <NugetDependency Id="Jb6iWTEV4bfMfzqnAfjsoW" Location="VL.Stride.TextureFX" Version="2025.7.2" />
+  <NugetDependency Id="Jb6iWTEV4bfMfzqnAfjsoW" Location="VL.Stride.TextureFX" />
 </Document>

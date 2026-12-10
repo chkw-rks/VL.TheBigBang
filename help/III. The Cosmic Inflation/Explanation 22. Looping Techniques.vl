@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<Document xmlns:p="property" xmlns:r="reflection" Id="KobaZn1KFocLHLGGNH4EXl" LanguageVersion="2025.7.2" Version="0.128">
-  <NugetDependency Id="UMoe9l8tI6dPh7545hvloL" Location="VL.CoreLib" Version="2025.7.2" />
+<Document xmlns:p="property" xmlns:r="reflection" Id="KobaZn1KFocLHLGGNH4EXl" LanguageVersion="2026.8.0" Version="0.128">
+  <NugetDependency Id="UMoe9l8tI6dPh7545hvloL" Location="VL.CoreLib" />
   <Patch Id="KwSh7UM9sxiNLbciPo4zVS">
     <Canvas Id="UBsROYmZbNYOhlf9jNrHmH" DefaultCategory="Main" BordersChecked="false" CanvasType="FullCategory" />
     <!--
@@ -820,7 +820,7 @@
               <Choice Kind="ProcessAppFlag" Name="Renderer" />
             </p:NodeReference>
             <Pin Id="JpM4lO5mtPXNJQlHZCEvVw" Name="Node Context" Kind="InputPin" IsHidden="true" />
-            <Pin Id="KbDqDdGzKqTQGAEy5n6I1Y" Name="Bounds" Kind="InputPin" DefaultValue="16, 36, 613, 436" IsHidden="true" />
+            <Pin Id="KbDqDdGzKqTQGAEy5n6I1Y" Name="Bounds" Kind="InputPin" DefaultValue="9, 10, 397, 276" IsHidden="true" />
             <Pin Id="TDDYbhmSv2ILJJX85B2YKu" Name="Save Bounds" Kind="InputPin" IsHidden="true" />
             <Pin Id="ACjmHuygW9PMEuigdEyVHn" Name="Bound to Document" Kind="InputPin" IsHidden="true" />
             <Pin Id="VEmuDSpLl5wMLebMcui3tr" Name="Dialog If Document Changed" Kind="InputPin" IsHidden="true" />
@@ -847,7 +847,7 @@
               <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
               <Choice Kind="ProcessAppFlag" Name="SceneWindow" />
             </p:NodeReference>
-            <Pin Id="JcKROr8JAZnNw4Rqro4ujI" Name="Bounds" Kind="InputPin" DefaultValue="16.5, 471.5, 599, 400" IsHidden="true" />
+            <Pin Id="JcKROr8JAZnNw4Rqro4ujI" Name="Bounds" Kind="InputPin" DefaultValue="9, 285, 384, 240" IsHidden="true" />
             <Pin Id="Aezn45XLcinOGWgvykfBxJ" Name="Bound to Document" Kind="InputPin" IsHidden="true" />
             <Pin Id="Ix0b6qCsHfoPJtgsyTGjVJ" Name="Dialog If Document Changed" Kind="InputPin" IsHidden="true" />
             <Pin Id="P1XOhEEUxhmOWpQvhrKlMp" Name="Save Bounds" Kind="InputPin" IsHidden="true" />
@@ -921,7 +921,7 @@
               <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
               <Choice Kind="ProcessAppFlag" Name="SceneWindow" />
             </p:NodeReference>
-            <Pin Id="A8iRunWkbnJMH4h9INn766" Name="Bounds" Kind="InputPin" DefaultValue="622.5, 472, 599, 398.5" IsHidden="true" />
+            <Pin Id="A8iRunWkbnJMH4h9INn766" Name="Bounds" Kind="InputPin" DefaultValue="402, 285, 384, 240" IsHidden="true" />
             <Pin Id="LqyDmfUvpbzLXDxLJrTjh9" Name="Bound to Document" Kind="InputPin" IsHidden="true" />
             <Pin Id="HOOnMy12p0nM1Fa19RHfJC" Name="Dialog If Document Changed" Kind="InputPin" IsHidden="true" />
             <Pin Id="A7WLhFGEv2RMYoSkGm8uk3" Name="Save Bounds" Kind="InputPin" IsHidden="true" />
@@ -984,16 +984,14 @@
             <Pin Id="VU26evCFGXKPTImb69Klfb" Name="Enabled" Kind="InputPin" />
             <Pin Id="Io503YysOOpQMH6kh12va9" Name="Output" Kind="OutputPin" />
           </Node>
-          <Node Bounds="159,1324,65,19" Id="KrxCMe282XbMgsz4ef4BnY">
+          <Node Bounds="159,1324,40,19" Id="KrxCMe282XbMgsz4ef4BnY">
             <p:NodeReference LastCategoryFullName="Main" LastDependency="Nodes.vl">
               <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
-              <Choice Kind="ProcessAppFlag" Name="Labels" />
+              <CategoryReference Kind="Category" Name="Main" NeedsToBeDirectParent="true" />
+              <Choice Kind="ProcessAppFlag" Name="Label" />
             </p:NodeReference>
             <Pin Id="Cj6DK3xRAO1PhGP99JFyZc" Name="Node Context" Kind="InputPin" IsHidden="true" />
-            <Pin Id="JaCEMBcEmNDNPxnCJr2JAT" Name="Headline" Kind="InputPin" DefaultValue="Index Pin" />
             <Pin Id="FOsk30BdoNXPEjVurdoLRX" Name="Description" Kind="InputPin" DefaultValue="If the index of the current iteration is even, draw the circle in blue." />
-            <Pin Id="TZmRSwwlaUtPA1w6Ufj6mi" Name="Text Color" Kind="InputPin" />
-            <Pin Id="EgLcwLsy9OcLCwMVaOSw1s" Name="Line Color" Kind="InputPin" />
             <Pin Id="UxFpLJ96zNyOwBbwrDGa5u" Name="Layer" Kind="OutputPin" />
             <Pin Id="VwKkJEsxYtRQPYOWZCL12E" Name="Entity" Kind="OutputPin" />
           </Node>
@@ -1148,16 +1146,14 @@
               <Choice Kind="TypeFlag" Name="RGBA" />
             </p:TypeAnnotation>
           </Pad>
-          <Node Bounds="608,1195,65,19" Id="NJ1GsWxKOx3Nzl30EWMY6G">
+          <Node Bounds="608,1195,40,19" Id="NJ1GsWxKOx3Nzl30EWMY6G">
             <p:NodeReference LastCategoryFullName="Main" LastDependency="Nodes.vl">
               <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
-              <Choice Kind="ProcessAppFlag" Name="Labels" />
+              <CategoryReference Kind="Category" Name="Main" NeedsToBeDirectParent="true" />
+              <Choice Kind="ProcessAppFlag" Name="Label" />
             </p:NodeReference>
             <Pin Id="DJx3bq8jEjXLmsJzF7GAiv" Name="Node Context" Kind="InputPin" IsHidden="true" />
-            <Pin Id="USf6oXT2HraPh0ltg0iUOW" Name="Headline" Kind="InputPin" DefaultValue="Keep Pin" />
             <Pin Id="KMbk1Y2OvecMREkcMKIbaW" Name="Description" Kind="InputPin" DefaultValue="Only those blue spheres are drawn which are above the ground plane." />
-            <Pin Id="F1PMh82seInPD87tlxZWKS" Name="Text Color" Kind="InputPin" />
-            <Pin Id="DCTdbaMgRd5OV5tnvHI4kH" Name="Line Color" Kind="InputPin" />
             <Pin Id="Cjaqe7SJIqKQVcdpNtz809" Name="Layer" Kind="OutputPin" />
             <Pin Id="AGeh2QIXXhtOPOmurac3Lx" Name="Entity" Kind="OutputPin" />
           </Node>
@@ -1217,16 +1213,14 @@
               <Choice Kind="TypeFlag" Name="RGBA" />
             </p:TypeAnnotation>
           </Pad>
-          <Node Bounds="1623,947,65,19" Id="IjPlHf6gPtsPPcFdbiRD9k">
+          <Node Bounds="1623,947,40,19" Id="IjPlHf6gPtsPPcFdbiRD9k">
             <p:NodeReference LastCategoryFullName="Main" LastDependency="Nodes.vl">
               <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
-              <Choice Kind="ProcessAppFlag" Name="Labels" />
+              <CategoryReference Kind="Category" Name="Main" NeedsToBeDirectParent="true" />
+              <Choice Kind="ProcessAppFlag" Name="Label" />
             </p:NodeReference>
             <Pin Id="Bnj3NrkRND9QBkMhDTGJ0W" Name="Node Context" Kind="InputPin" IsHidden="true" />
-            <Pin Id="EeNcSd82g5HNX8K0Ooww4Y" Name="Headline" Kind="InputPin" DefaultValue="Nested Loops" />
             <Pin Id="DaitFDNmgPnMX2o6kS1ZJY" Name="Description" Kind="InputPin" DefaultValue="Combine a circular distribution of values on the x and z-axis and with a linear distribution on the y-axis." />
-            <Pin Id="Vgm75dM2njCN1byWu2VYKO" Name="Text Color" Kind="InputPin" />
-            <Pin Id="HYndBRS4eTxN6Supm6Osg8" Name="Line Color" Kind="InputPin" />
             <Pin Id="Je1btoSlCndMrwcPFqPD3H" Name="Layer" Kind="OutputPin" />
             <Pin Id="SBH9hZlJmhDMCHehdSK6OJ" Name="Entity" Kind="OutputPin" />
           </Node>
@@ -1236,7 +1230,7 @@
               <Choice Kind="ProcessAppFlag" Name="Renderer" />
             </p:NodeReference>
             <Pin Id="UoTbx3dcLFYM4yu3DWy6ri" Name="Node Context" Kind="InputPin" IsHidden="true" />
-            <Pin Id="NkGZg7Wu1imP5dJRqhYUN2" Name="Bounds" Kind="InputPin" DefaultValue="622, 38, 613, 436" IsHidden="true" />
+            <Pin Id="NkGZg7Wu1imP5dJRqhYUN2" Name="Bounds" Kind="InputPin" DefaultValue="402, 10, 397, 276" IsHidden="true" />
             <Pin Id="UdVDfy6FYKGPOSSJSz7pN6" Name="Save Bounds" Kind="InputPin" IsHidden="true" />
             <Pin Id="URASGwhum8ON0tIPNsC6bK" Name="Bound to Document" Kind="InputPin" IsHidden="true" />
             <Pin Id="KZfMHjT314INrqKxQ6o6br" Name="Dialog If Document Changed" Kind="InputPin" IsHidden="true" />
@@ -1440,16 +1434,14 @@
             <Pin Id="PoBe4oF67DcNu5QqXfYjFs" Name="Enabled" Kind="InputPin" />
             <Pin Id="Or950pM5xuCOolfuEkdZdo" Name="Output" Kind="OutputPin" />
           </Node>
-          <Node Bounds="1204,1168,65,19" Id="AzobgYOhGUHLRQECYYT3A8">
+          <Node Bounds="1204,1168,40,19" Id="AzobgYOhGUHLRQECYYT3A8">
             <p:NodeReference LastCategoryFullName="Main" LastDependency="Nodes.vl">
               <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
-              <Choice Kind="ProcessAppFlag" Name="Labels" />
+              <CategoryReference Kind="Category" Name="Main" NeedsToBeDirectParent="true" />
+              <Choice Kind="ProcessAppFlag" Name="Label" />
             </p:NodeReference>
             <Pin Id="Loj9AuzFCzkNgO0QCS2KeM" Name="Node Context" Kind="InputPin" IsHidden="true" />
-            <Pin Id="RDQpEZvBe8DPRrQlXzV6gf" Name="Headline" Kind="InputPin" DefaultValue="Accumulator" />
             <Pin Id="TbU02ebFr3HMiVxfDWDStq" Name="Description" Kind="InputPin" DefaultValue="Use a value from the last loop in the current one." />
-            <Pin Id="GEIxVUIXNxoOtfus5Aiwwz" Name="Text Color" Kind="InputPin" />
-            <Pin Id="DedMgtlMf7qMivxoSi8YmL" Name="Line Color" Kind="InputPin" />
             <Pin Id="Un2TgFU1IwSOsGHykUM86o" Name="Layer" Kind="OutputPin" />
             <Pin Id="K2JVeuChFssQAwoJh3O19P" Name="Entity" Kind="OutputPin" />
           </Node>
@@ -1673,9 +1665,9 @@
       </Patch>
     </Node>
   </Patch>
-  <NugetDependency Id="PtCcAK7tqO5L0oIgpcapTn" Location="VL.Stride" Version="2025.7.2" />
-  <NugetDependency Id="M5GDBl4Zo9MPJx9UvGnX2J" Location="VL.Skia" Version="2025.7.2" />
+  <NugetDependency Id="PtCcAK7tqO5L0oIgpcapTn" Location="VL.Stride" />
+  <NugetDependency Id="M5GDBl4Zo9MPJx9UvGnX2J" Location="VL.Skia" />
   <DocumentDependency Id="KzOQSwqA4JbL5wZ3iWyS7S" Location="../../include/Nodes.vl" />
   <DocumentDependency Id="NgVdlDA9LjtMYpA6c0dDWH" Location="../../VL.TheBigBang.vl" />
-  <NugetDependency Id="OL7Q88QTL2mPOfEClglalz" Location="VL.Stride.TextureFX" Version="2025.7.2" />
+  <NugetDependency Id="OL7Q88QTL2mPOfEClglalz" Location="VL.Stride.TextureFX" />
 </Document>

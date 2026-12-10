@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<Document xmlns:p="property" xmlns:r="reflection" Id="F88UCnOUJJVMfUrLlxILC3" LanguageVersion="2025.7.2" Version="0.128">
-  <NugetDependency Id="UMoe9l8tI6dPh7545hvloL" Location="VL.CoreLib" Version="2025.7.2" />
+<Document xmlns:p="property" xmlns:r="reflection" Id="F88UCnOUJJVMfUrLlxILC3" LanguageVersion="2026.8.0" Version="0.128">
+  <NugetDependency Id="UMoe9l8tI6dPh7545hvloL" Location="VL.CoreLib" />
   <Patch Id="KwSh7UM9sxiNLbciPo4zVS">
     <Canvas Id="UBsROYmZbNYOhlf9jNrHmH" DefaultCategory="Main" BordersChecked="false" CanvasType="FullCategory" />
     <!--
@@ -207,7 +207,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Overlay Id="Ov13JR2khciNnm2pVt18WM" Name="" Bounds="80,1234,399,271">
+          <Overlay Id="Ov13JR2khciNnm2pVt18WM" Name="" Bounds="80,1234,399,311">
             <p:ColorIndex p:Type="Int32">11</p:ColorIndex>
           </Overlay>
           <Pad Id="TUTNkuUG14POX0NSBqSh3b" Bounds="85,1285,359,60" ShowValueBox="true" isIOBox="true" Value="The output window of the composition. It has an input pin for the background color. Press F2 when focused to show the performance meter.">
@@ -588,14 +588,14 @@
               <Choice Kind="ProcessAppFlag" Name="Renderer" />
             </p:NodeReference>
             <Pin Id="FVHbJw10tAkMl3eCIEfbxa" Name="Node Context" Kind="InputPin" IsHidden="true" />
-            <Pin Id="ActpMtucwjwOmOKDXlHOVA" Name="Bounds" Kind="InputPin" DefaultValue="15, 36, 613, 436" IsHidden="true" />
+            <Pin Id="ActpMtucwjwOmOKDXlHOVA" Name="Bounds" Kind="InputPin" DefaultValue="10, 10, 397, 276" IsHidden="true" />
             <Pin Id="Ulk3HhqgBOjO8dZTlFfcdp" Name="Save Bounds" Kind="InputPin" IsHidden="true" />
             <Pin Id="K5jdUwv6B8cOiZcaTXpdw3" Name="Bound to Document" Kind="InputPin" IsHidden="true" />
             <Pin Id="MwsEFfXZpCmLMugcPz71yS" Name="Dialog If Document Changed" Kind="InputPin" IsHidden="true" />
             <Pin Id="EelGRJ0uUc4LjSNTKEabqG" Name="Always On Top" Kind="InputPin" IsHidden="true" />
             <Pin Id="SU1UpKV0vs2OTb9438cblz" Name="Extend Into Title Bar" Kind="InputPin" IsHidden="true" />
             <Pin Id="AraOjiQWNyuLUGOipkLvif" Name="Input" Kind="InputPin" />
-            <Pin Id="RqIK3bZIkANL4nmXFFMY6O" Name="Title" Kind="InputPin" DefaultValue="Rendering Pipeline in Skia" />
+            <Pin Id="RqIK3bZIkANL4nmXFFMY6O" Name="Title" Kind="InputPin" DefaultValue="The Rendering Pipeline in Skia" />
             <Pin Id="CXDL7tRPmzfNVF01T9X4vP" Name="Title Bar Interaction Width" Kind="InputPin" IsHidden="true" />
             <Pin Id="K5R1OTqhQT9O3xK4pWc4qh" Name="Color" Kind="InputPin" />
             <Pin Id="PljbIXNf59nOKVzJ26bmlV" Name="Clear" Kind="InputPin" />
@@ -630,7 +630,7 @@
               <Choice Kind="ProcessAppFlag" Name="Renderer" />
             </p:NodeReference>
             <Pin Id="LFgX8AmO0peLiKaOfGQXlq" Name="Node Context" Kind="InputPin" IsHidden="true" />
-            <Pin Id="NvxYbXMS7VxMUzpRr9IU4G" Name="Bounds" Kind="InputPin" DefaultValue="16, 469, 613, 436" IsHidden="true" />
+            <Pin Id="NvxYbXMS7VxMUzpRr9IU4G" Name="Bounds" Kind="InputPin" DefaultValue="10, 285, 397, 276" IsHidden="true" />
             <Pin Id="Reams16ROW8QbCvpApd5RW" Name="Save Bounds" Kind="InputPin" IsHidden="true" />
             <Pin Id="UDCN8uBWqvaMFba9udCK5j" Name="Bound to Document" Kind="InputPin" IsHidden="true" />
             <Pin Id="KA4NQ8QrZmMMbX9MIIGJr1" Name="Dialog If Document Changed" Kind="InputPin" IsHidden="true" />
@@ -690,16 +690,14 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Node Bounds="633,681,65,19" Id="C7ftx9vWUvuMFa2DXjNHEP">
+          <Node Bounds="633,681,40,19" Id="C7ftx9vWUvuMFa2DXjNHEP">
             <p:NodeReference LastCategoryFullName="Main" LastDependency="Nodes.vl">
               <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
-              <Choice Kind="ProcessAppFlag" Name="Labels" />
+              <CategoryReference Kind="Category" Name="Main" NeedsToBeDirectParent="true" />
+              <Choice Kind="ProcessAppFlag" Name="Label" />
             </p:NodeReference>
             <Pin Id="Lhw2Oc13XBWPN6i8MXsyFR" Name="Node Context" Kind="InputPin" IsHidden="true" />
-            <Pin Id="ICfUbTekhfhMQAABJ5OATS" Name="Headline" Kind="InputPin" DefaultValue="Blend Modes" />
             <Pin Id="LRQ5n4K4RDlPtiqDxPt87T" Name="Description" Kind="InputPin" DefaultValue="Apply different blend modes using the dropdown in the patch." />
-            <Pin Id="FIqfh9XA8DNP9vGOjcwmF9" Name="Text Color" Kind="InputPin" />
-            <Pin Id="ULmP481n8uhLnZsoz7GIFn" Name="Line Color" Kind="InputPin" />
             <Pin Id="PF0i29Lc6TaM9Zn5dOB1cd" Name="Layer" Kind="OutputPin" />
             <Pin Id="CeecwQHCCDkOOcYzvcoGhh" Name="Entity" Kind="OutputPin" />
           </Node>
@@ -718,7 +716,7 @@
               <Choice Kind="ProcessAppFlag" Name="Renderer" />
             </p:NodeReference>
             <Pin Id="G7eUAuaHohFPBqi0rWwJVb" Name="Node Context" Kind="InputPin" IsHidden="true" />
-            <Pin Id="Hh5Vgok04eKP8kgfxeGo7M" Name="Bounds" Kind="InputPin" DefaultValue="16, 903, 613, 436" IsHidden="true" />
+            <Pin Id="Hh5Vgok04eKP8kgfxeGo7M" Name="Bounds" Kind="InputPin" DefaultValue="10, 560, 397, 276" IsHidden="true" />
             <Pin Id="LHu7Ddqk9AwOJYue9dSZwh" Name="Save Bounds" Kind="InputPin" IsHidden="true" />
             <Pin Id="B97Uuqx719uL7iyp8n0JkR" Name="Bound to Document" Kind="InputPin" IsHidden="true" />
             <Pin Id="A79nfrrQpS8NUAhqoy9mna" Name="Dialog If Document Changed" Kind="InputPin" IsHidden="true" />
@@ -752,16 +750,14 @@
             <Pin Id="N7gvwAa5nFYQbmrWNBSjNt" Name="Enabled" Kind="InputPin" />
             <Pin Id="ILvEITiNiWbLWiYiUHlqwA" Name="Output" Kind="OutputPin" />
           </Node>
-          <Node Bounds="622,1489,65,19" Id="QT4MERrKQcDLz19SkzGiQO">
+          <Node Bounds="622,1489,40,19" Id="QT4MERrKQcDLz19SkzGiQO">
             <p:NodeReference LastCategoryFullName="Main" LastDependency="Nodes.vl">
               <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
-              <Choice Kind="ProcessAppFlag" Name="Labels" />
+              <CategoryReference Kind="Category" Name="Main" NeedsToBeDirectParent="true" />
+              <Choice Kind="ProcessAppFlag" Name="Label" />
             </p:NodeReference>
             <Pin Id="JpRT64NwreCPfGtsIORYwI" Name="Node Context" Kind="InputPin" IsHidden="true" />
-            <Pin Id="UQyKALA5ZhRMdOAiap4HiK" Name="Headline" Kind="InputPin" DefaultValue="Images" />
             <Pin Id="VJQrjUKd3ECNJnR7WfKJ2D" Name="Description" Kind="InputPin" DefaultValue="Display images and SVGs using Skia." />
-            <Pin Id="T6UYa6GIjq3P1lRJkUwiph" Name="Text Color" Kind="InputPin" />
-            <Pin Id="Qd3elvDMv3MObBL5PsXysZ" Name="Line Color" Kind="InputPin" />
             <Pin Id="SSiG312FqFOLNpSmdd3vaZ" Name="Layer" Kind="OutputPin" />
             <Pin Id="Qk7Ty7kw2MlOlQsESZhyhS" Name="Entity" Kind="OutputPin" />
           </Node>
@@ -775,20 +771,18 @@
               <Choice Kind="TypeFlag" Name="Float32" />
             </p:TypeAnnotation>
           </Pad>
-          <Node Bounds="118,1364,65,19" Id="SpyCPYI1lVBLiN2CUUP3fu">
+          <Node Bounds="118,1364,40,19" Id="SpyCPYI1lVBLiN2CUUP3fu">
             <p:NodeReference LastCategoryFullName="Main" LastDependency="Nodes.vl">
               <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
-              <Choice Kind="ProcessAppFlag" Name="Labels" />
+              <CategoryReference Kind="Category" Name="Main" NeedsToBeDirectParent="true" />
+              <Choice Kind="ProcessAppFlag" Name="Label" />
             </p:NodeReference>
             <Pin Id="R5OqKscRlGOObTK2r9bZ6y" Name="Node Context" Kind="InputPin" IsHidden="true" />
-            <Pin Id="O6RSO8kkBhlPIcofEiWTEH" Name="Headline" Kind="InputPin" DefaultValue="Rendering Pipeline in Skia" />
             <Pin Id="GsAhZkbWR9BMfqBGcCo3cC" Name="Description" Kind="InputPin" DefaultValue="Press F2 to show the performance meter." />
-            <Pin Id="In7QYOoJXOSNNpsiWAxDrs" Name="Text Color" Kind="InputPin" />
-            <Pin Id="Vhiu0CfyRs0QApyTFZjVsn" Name="Line Color" Kind="InputPin" />
             <Pin Id="M03hsDbTia9PooJuA8KEVC" Name="Layer" Kind="OutputPin" />
             <Pin Id="RMeCmfCPYTFNrNYXhbAfgZ" Name="Entity" Kind="OutputPin" />
           </Node>
-          <Pad Id="QpBvUiX4iLtMrqDCwPVbBf" Bounds="184,1370,251,33" ShowValueBox="true" isIOBox="true" Value="Ignore this Labels node from now on. It is only there to display the title and instructions in the rendering.">
+          <Pad Id="QpBvUiX4iLtMrqDCwPVbBf" Bounds="171,1370,251,33" ShowValueBox="true" isIOBox="true" Value="Ignore this Labels node from now on. It is only there to display the title and instructions in the rendering.">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -892,7 +886,7 @@
               <p:sliderdirection p:Assembly="VL.UI.Forms" p:Type="VL.HDE.PatchEditor.Editors.SliderDirectionEnum">Horizontal</p:sliderdirection>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="AsxFpnGI3OCNDZJDNeyOFL" Comment="Size" Bounds="689,997,86,42" ShowValueBox="true" isIOBox="true" Value="0.8899995, 0.84">
+          <Pad Id="AsxFpnGI3OCNDZJDNeyOFL" Comment="Size" Bounds="689,997,86,42" ShowValueBox="true" isIOBox="true" Value="1, 1">
             <p:TypeAnnotation LastCategoryFullName="2D" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="Vector2" />
             </p:TypeAnnotation>
@@ -1227,8 +1221,8 @@
       </Patch>
     </Node>
   </Patch>
-  <NugetDependency Id="NeDMqcIWGFlLlqBBXBkfKT" Location="VL.Skia" Version="2025.7.2" />
-  <NugetDependency Id="G2axy3Z0lfbQHRawIzF8eE" Location="VL.CoreLib.Windows" Version="2025.7.2" />
+  <NugetDependency Id="NeDMqcIWGFlLlqBBXBkfKT" Location="VL.Skia" />
+  <NugetDependency Id="G2axy3Z0lfbQHRawIzF8eE" Location="VL.CoreLib.Windows" />
   <DocumentDependency Id="VscR4LW1mDgOHDnP8K4jJW" Location="../../include/Nodes.vl" />
   <DocumentDependency Id="Emq50C06u5SMq1kn4ML1fC" Location="../../VL.TheBigBang.vl" />
 </Document>

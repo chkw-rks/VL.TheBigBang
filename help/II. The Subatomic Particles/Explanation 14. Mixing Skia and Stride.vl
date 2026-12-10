@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<Document xmlns:p="property" xmlns:r="reflection" Id="B1y5m7MUXlyPVnbuJtEF3Y" LanguageVersion="2025.7.2" Version="0.128">
-  <NugetDependency Id="UMoe9l8tI6dPh7545hvloL" Location="VL.CoreLib" Version="2025.7.2" />
+<Document xmlns:p="property" xmlns:r="reflection" Id="B1y5m7MUXlyPVnbuJtEF3Y" LanguageVersion="2026.8.0" Version="0.128">
+  <NugetDependency Id="UMoe9l8tI6dPh7545hvloL" Location="VL.CoreLib" />
   <Patch Id="KwSh7UM9sxiNLbciPo4zVS">
     <Canvas Id="UBsROYmZbNYOhlf9jNrHmH" DefaultCategory="Main" BordersChecked="false" CanvasType="FullCategory" />
     <!--
@@ -42,7 +42,7 @@
             <Pin Id="F50Xd27SlXANRKgusWam0N" Name="Node Context" Kind="InputPin" IsHidden="true" />
             <Pin Id="MmdZVxcDqJnONSINkXM9H7" Name="Transformation" Kind="InputPin" />
             <Pin Id="U9nS85tBZyaPi2ptVeFZQf" Name="Input" Kind="InputPin" />
-            <Pin Id="NRVzuvuj2KVPGWZC92x7mU" Name="Render Stage" Kind="InputPin" DefaultValue="AfterScene" />
+            <Pin Id="NRVzuvuj2KVPGWZC92x7mU" Name="Render Stage" Kind="InputPin" />
             <Pin Id="PhRky4Q6ocxMFStRCgMdwW" Name="Single Call Per Frame" Kind="InputPin" />
             <Pin Id="INUz9vPsypfNpf3dPUuDR7" Name="Render Group" Kind="InputPin" />
             <Pin Id="OQivzWNOiYSPddwEm9L0hX" Name="Components" Kind="InputPin" />
@@ -276,7 +276,7 @@
               <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
               <Choice Kind="ProcessAppFlag" Name="SceneWindow" />
             </p:NodeReference>
-            <Pin Id="KS8dm5GrbQWMh6xyn8TRq8" Name="Bounds" Kind="InputPin" DefaultValue="14, 408, 532, 332" />
+            <Pin Id="KS8dm5GrbQWMh6xyn8TRq8" Name="Bounds" Kind="InputPin" DefaultValue="9, 285, 384, 240" />
             <Pin Id="SxaEVwXSgr4MfEEP0hAP4O" Name="Bound to Document" Kind="InputPin" IsHidden="true" />
             <Pin Id="Dpct8xH93KWNLN72llJbj0" Name="Dialog If Document Changed" Kind="InputPin" IsHidden="true" />
             <Pin Id="T2zjApdIuv9LWT32grYjfp" Name="Save Bounds" Kind="InputPin" IsHidden="true" />
@@ -333,11 +333,6 @@
             <Pin Id="CmYqVsISCbAMbMretD0jMM" Name="Enabled" Kind="InputPin" />
             <Pin Id="EbbQmfSjcVVMxHfcCWtkQV" Name="Output" Kind="OutputPin" />
           </Node>
-          <Pad Id="VKQ6hqzGsCWL97WrRlUf3V" Comment="Render Stage" Bounds="627,609,142,15" ShowValueBox="true" isIOBox="true" Value="AfterScene">
-            <p:TypeAnnotation LastCategoryFullName="VL.Stride.Rendering" LastDependency="VL.Stride.vl">
-              <Choice Kind="TypeFlag" Name="DrawerRenderStage" />
-            </p:TypeAnnotation>
-          </Pad>
           <Node Bounds="727,466,105,19" Id="TKTqt8tVB7TPf1ZuvR1SKy">
             <p:NodeReference LastCategoryFullName="Graphics.Skia.Paint" LastDependency="VL.Skia.vl">
               <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
@@ -601,7 +596,7 @@
               <Choice Kind="ProcessAppFlag" Name="TextureWindow" />
             </p:NodeReference>
             <Pin Id="GpE8mejvZ7mOj8PSVfywSc" Name="Node Context" Kind="InputPin" IsHidden="true" />
-            <Pin Id="MLqyjbNAWXyPCAtdWs6gWN" Name="Bounds" Kind="InputPin" DefaultValue="14.5, 41, 532.5, 331.5" IsHidden="true" />
+            <Pin Id="MLqyjbNAWXyPCAtdWs6gWN" Name="Bounds" Kind="InputPin" DefaultValue="9, 10, 384, 240" IsHidden="true" />
             <Pin Id="NjiddV97YsgPfsfp51qeMB" Name="Bound to Document" Kind="InputPin" IsHidden="true" />
             <Pin Id="EVhtI8Jwf0kMFIWKE0XfiU" Name="Dialog If Document Changed" Kind="InputPin" IsHidden="true" />
             <Pin Id="Ix3C8eygmJmNnAhPOakFNa" Name="Save Bounds" Kind="InputPin" IsHidden="true" />
@@ -687,7 +682,6 @@
         <Link Id="EJcKd4YCelrNkPBMIVLI0G" Ids="IDUAhYiT0TVPYzWvTh2aDN,JlQ5Z6dnui6L6NsLabxvQJ" />
         <Link Id="OnnxuYkyKWaQYmaXbtkTYO" Ids="Qb627fPz6IwOwRnpGqhp99,HzDyU7AaJiXL9L3QRGtXYK" />
         <Link Id="AXJ83XIs53NPT3h5hDDABD" Ids="EbbQmfSjcVVMxHfcCWtkQV,KdOgz7haaqQPxMDi0rbfV6" />
-        <Link Id="QzNf80J8r1UL4bOGU7K9iN" Ids="VKQ6hqzGsCWL97WrRlUf3V,NRVzuvuj2KVPGWZC92x7mU" />
         <Link Id="TuRml3reDEgNuGeKEHqNku" Ids="HinDslpC2Q0MNpx4lM0G3c,RAKGAvQOw5PMsdw73atBWC" />
         <Link Id="TkQQURUZPXoNj4sDZxT2Zj" Ids="Vr6kZpgz1clLmLRfzVkWeK,BtYtVdLgHy9NXHEbUNSGda" />
         <Link Id="PnLpON0lcu6LXSHFxcqqFB" Ids="DlUYtYwGVcVO5qwlvFDW4p,PMT66wLPF3qO6SHpMwlu4Q" />
@@ -719,9 +713,9 @@
       </Patch>
     </Node>
   </Patch>
-  <NugetDependency Id="NeDMqcIWGFlLlqBBXBkfKT" Location="VL.Skia" Version="2025.7.2" />
-  <NugetDependency Id="CvC0ppDng0aOvwj5fnrtGo" Location="VL.Stride" Version="2025.7.2" />
+  <NugetDependency Id="NeDMqcIWGFlLlqBBXBkfKT" Location="VL.Skia" />
+  <NugetDependency Id="CvC0ppDng0aOvwj5fnrtGo" Location="VL.Stride" />
   <DocumentDependency Id="PBNj9lZPIxQLrK2VA4DxTq" Location="../../include/Nodes.vl" />
   <DocumentDependency Id="Kn268V9bQbkL8eghnPAJKh" Location="../../VL.TheBigBang.vl" />
-  <NugetDependency Id="S0bC9bRmrUHM7KyVEXM2Rv" Location="VL.Stride.TextureFX" Version="2025.7.2" />
+  <NugetDependency Id="S0bC9bRmrUHM7KyVEXM2Rv" Location="VL.Stride.TextureFX" />
 </Document>

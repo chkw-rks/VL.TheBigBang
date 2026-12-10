@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<Document xmlns:p="property" xmlns:r="reflection" Id="HOdvq0s94tnOCA4s1OkynW" LanguageVersion="2025.7.2" Version="0.128">
-  <NugetDependency Id="UMoe9l8tI6dPh7545hvloL" Location="VL.CoreLib" Version="2025.7.2" />
+<Document xmlns:p="property" xmlns:r="reflection" Id="HOdvq0s94tnOCA4s1OkynW" LanguageVersion="2026.8.0" Version="0.128">
+  <NugetDependency Id="UMoe9l8tI6dPh7545hvloL" Location="VL.CoreLib" />
   <Patch Id="KwSh7UM9sxiNLbciPo4zVS">
     <Canvas Id="UBsROYmZbNYOhlf9jNrHmH" DefaultCategory="Main" BordersChecked="false" CanvasType="FullCategory" />
     <!--
@@ -376,7 +376,7 @@
               <Choice Kind="ProcessAppFlag" Name="Renderer" />
             </p:NodeReference>
             <Pin Id="EJukIH1ObHoNan4U2vEEm1" Name="Node Context" Kind="InputPin" IsHidden="true" />
-            <Pin Id="MVAacBWecjNM38lkoJDvdQ" Name="Bounds" Kind="InputPin" DefaultValue="17, 34, 613, 436" IsHidden="true" />
+            <Pin Id="MVAacBWecjNM38lkoJDvdQ" Name="Bounds" Kind="InputPin" DefaultValue="9, 10, 397, 276" IsHidden="true" />
             <Pin Id="Rs1zwL8GzX5LZhWhOJ8pSB" Name="Save Bounds" Kind="InputPin" IsHidden="true" />
             <Pin Id="LuJnZnjTVjILElgaMIZFZx" Name="Bound to Document" Kind="InputPin" IsHidden="true" />
             <Pin Id="GZ0FmsoHPVtOy8rmotLGvR" Name="Dialog If Document Changed" Kind="InputPin" IsHidden="true" />
@@ -553,7 +553,7 @@
               <Choice Kind="ProcessAppFlag" Name="Renderer" />
             </p:NodeReference>
             <Pin Id="DqmoGzKhyLXOhBcFFODutm" Name="Node Context" Kind="InputPin" IsHidden="true" />
-            <Pin Id="AWTbW96Hx86Ligsa43DTZo" Name="Bounds" Kind="InputPin" DefaultValue="18, 470, 613, 436" IsHidden="true" />
+            <Pin Id="AWTbW96Hx86Ligsa43DTZo" Name="Bounds" Kind="InputPin" DefaultValue="9, 285, 397, 276" IsHidden="true" />
             <Pin Id="PKjYho7KTu9LLRsCCHaqv7" Name="Save Bounds" Kind="InputPin" IsHidden="true" />
             <Pin Id="D1TCxxMeJ2gLYQaszsTyPT" Name="Bound to Document" Kind="InputPin" IsHidden="true" />
             <Pin Id="E8ZD8PswqkFMebKsICsTlv" Name="Dialog If Document Changed" Kind="InputPin" IsHidden="true" />
@@ -673,16 +673,14 @@
               <Choice Kind="TypeFlag" Name="SKTypefaceStyle" />
             </p:TypeAnnotation>
           </Pad>
-          <Node Bounds="171,1256,65,19" Id="CuBKGoRCbu2MuLYQuIjqNv">
+          <Node Bounds="171,1256,40,19" Id="CuBKGoRCbu2MuLYQuIjqNv">
             <p:NodeReference LastCategoryFullName="Main" LastDependency="Nodes.vl">
               <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
-              <Choice Kind="ProcessAppFlag" Name="Labels" />
+              <CategoryReference Kind="Category" Name="Main" NeedsToBeDirectParent="true" />
+              <Choice Kind="ProcessAppFlag" Name="Label" />
             </p:NodeReference>
             <Pin Id="FmFV25UpsbyQKsyAB9qOqj" Name="Node Context" Kind="InputPin" IsHidden="true" />
-            <Pin Id="F6bytwQw6jeP5acFbpfni8" Name="Headline" Kind="InputPin" DefaultValue="Line Breaks" />
             <Pin Id="Uq9qgOhIO1uP2aSuVpNw7d" Name="Description" Kind="InputPin" DefaultValue="Use a Rectangle data type to insert automatic line breaks." />
-            <Pin Id="V31PCgCxgZcPs7QIOKPrYW" Name="Text Color" Kind="InputPin" />
-            <Pin Id="LY1e9fkT6qvL0VKCInbkgk" Name="Line Color" Kind="InputPin" />
             <Pin Id="Of4YfeGAJHRMSw17iRXGhU" Name="Layer" Kind="OutputPin" />
             <Pin Id="Aw4q5C7CfE5MlW0TVJXYv0" Name="Entity" Kind="OutputPin" />
           </Node>
@@ -696,16 +694,14 @@
               <Choice Kind="TypeFlag" Name="RGBA" />
             </p:TypeAnnotation>
           </Pad>
-          <Node Bounds="150,547,65,19" Id="Fe7fouOl2MLPLcO7zuyb8h">
+          <Node Bounds="150,547,40,19" Id="Fe7fouOl2MLPLcO7zuyb8h">
             <p:NodeReference LastCategoryFullName="Main" LastDependency="Nodes.vl">
               <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
-              <Choice Kind="ProcessAppFlag" Name="Labels" />
+              <CategoryReference Kind="Category" Name="Main" NeedsToBeDirectParent="true" />
+              <Choice Kind="ProcessAppFlag" Name="Label" />
             </p:NodeReference>
             <Pin Id="BwaxB196EhdOdZZJGUTPLs" Name="Node Context" Kind="InputPin" IsHidden="true" />
-            <Pin Id="IjuOGdm2SvVP7zc3KrZE0l" Name="Headline" Kind="InputPin" DefaultValue="2D Text" />
             <Pin Id="L5VednIdmf3LRp2abqieJN" Name="Description" Kind="InputPin" DefaultValue="Simple text rendering in Skia." />
-            <Pin Id="KeKfyiatU5vNtmD5Wb6HbC" Name="Text Color" Kind="InputPin" />
-            <Pin Id="J913gLAmW96LfedfCSwBKk" Name="Line Color" Kind="InputPin" />
             <Pin Id="FCeWG2DECzTOhIaxv9eKX6" Name="Layer" Kind="OutputPin" />
             <Pin Id="ScjRM2QnJjaPeI9Vw8xxKV" Name="Entity" Kind="OutputPin" />
           </Node>
@@ -715,7 +711,7 @@
               <Choice Kind="ProcessAppFlag" Name="Renderer" />
             </p:NodeReference>
             <Pin Id="TELWzedWhfePSvdQYdPvay" Name="Node Context" Kind="InputPin" IsHidden="true" />
-            <Pin Id="Eg8cSn2pEziMP7S8gTMuI5" Name="Bounds" Kind="InputPin" DefaultValue="18, 906, 613, 436" IsHidden="true" />
+            <Pin Id="Eg8cSn2pEziMP7S8gTMuI5" Name="Bounds" Kind="InputPin" DefaultValue="9, 560, 397, 276" IsHidden="true" />
             <Pin Id="OUxGvHjkHmEOgVFjox5bjH" Name="Save Bounds" Kind="InputPin" IsHidden="true" />
             <Pin Id="FvS1KSJpCZiMCI5XwoH1H0" Name="Bound to Document" Kind="InputPin" IsHidden="true" />
             <Pin Id="VgpBeE5MT7FPlcQ0QWtG62" Name="Dialog If Document Changed" Kind="InputPin" IsHidden="true" />
@@ -742,16 +738,14 @@
               <Choice Kind="TypeFlag" Name="SKTypefaceStyle" />
             </p:TypeAnnotation>
           </Pad>
-          <Node Bounds="641,723,65,19" Id="PqLsdRzLK6VNPhdr4r6JtR">
+          <Node Bounds="641,723,40,19" Id="PqLsdRzLK6VNPhdr4r6JtR">
             <p:NodeReference LastCategoryFullName="Main" LastDependency="Nodes.vl">
               <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
-              <Choice Kind="ProcessAppFlag" Name="Labels" />
+              <CategoryReference Kind="Category" Name="Main" NeedsToBeDirectParent="true" />
+              <Choice Kind="ProcessAppFlag" Name="Label" />
             </p:NodeReference>
             <Pin Id="F45qYlxNhTlQD8QgHsR7LB" Name="Node Context" Kind="InputPin" IsHidden="true" />
-            <Pin Id="DNUNdXZmIDrOQ196H1u8ut" Name="Headline" Kind="InputPin" DefaultValue="Format Values" />
             <Pin Id="PP7peb9mwmONoCwSVbq2fh" Name="Description" Kind="InputPin" DefaultValue="A value that has four digits after the comma." />
-            <Pin Id="VcnbJtQbaO2LAwWh9UnLFY" Name="Text Color" Kind="InputPin" />
-            <Pin Id="IDdVjYZtNLJNu5ll1ZnmOB" Name="Line Color" Kind="InputPin" />
             <Pin Id="O0iKaIycJ7fPFGepNDlw8H" Name="Layer" Kind="OutputPin" />
             <Pin Id="AIsszYEbZDFM5CeNP4wR60" Name="Entity" Kind="OutputPin" />
           </Node>
@@ -888,9 +882,9 @@
       </Patch>
     </Node>
   </Patch>
-  <NugetDependency Id="OmPnNstlGeHMZd2oAju5gu" Location="VL.Skia" Version="2025.7.2" />
-  <NugetDependency Id="E1zaHVUQ6jBMGrTcXWUa0v" Location="VL.Stride" Version="2025.7.2" />
+  <NugetDependency Id="OmPnNstlGeHMZd2oAju5gu" Location="VL.Skia" />
+  <NugetDependency Id="E1zaHVUQ6jBMGrTcXWUa0v" Location="VL.Stride" />
   <DocumentDependency Id="P7JtMous17tLYR4FsdNwIB" Location="../../include/Nodes.vl" />
   <DocumentDependency Id="SCBjr2W5XswPTaIVpdFtq9" Location="../../VL.TheBigBang.vl" />
-  <NugetDependency Id="M6jDxOlmO9jLMh0kRL8sCQ" Location="VL.Stride.TextureFX" Version="2025.7.2" />
+  <NugetDependency Id="M6jDxOlmO9jLMh0kRL8sCQ" Location="VL.Stride.TextureFX" />
 </Document>

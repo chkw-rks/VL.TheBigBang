@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<Document xmlns:p="property" xmlns:r="reflection" Id="KdEMuQVr5MDLl8JaH39zFz" LanguageVersion="2025.7.2" Version="0.128">
-  <NugetDependency Id="UMoe9l8tI6dPh7545hvloL" Location="VL.CoreLib" Version="2025.7.2" />
+<Document xmlns:p="property" xmlns:r="reflection" Id="KdEMuQVr5MDLl8JaH39zFz" LanguageVersion="2026.8.0" Version="0.128">
+  <NugetDependency Id="UMoe9l8tI6dPh7545hvloL" Location="VL.CoreLib" />
   <Patch Id="KwSh7UM9sxiNLbciPo4zVS">
     <Canvas Id="UBsROYmZbNYOhlf9jNrHmH" DefaultCategory="Main" BordersChecked="false" CanvasType="FullCategory" />
     <!--
@@ -150,7 +150,7 @@
               <Choice Kind="ProcessAppFlag" Name="Renderer" />
             </p:NodeReference>
             <Pin Id="JF7JeWDrZ0wLvqRHTXxbOr" Name="Node Context" Kind="InputPin" IsHidden="true" />
-            <Pin Id="NRv0uZYawWnObWcHUcFHT6" Name="Bounds" Kind="InputPin" DefaultValue="623, 42, 614, 434" IsHidden="true" />
+            <Pin Id="NRv0uZYawWnObWcHUcFHT6" Name="Bounds" Kind="InputPin" DefaultValue="9, 560, 397, 276" IsHidden="true" />
             <Pin Id="Llve9ShiqfYLDhw9eiJf7q" Name="Save Bounds" Kind="InputPin" IsHidden="true" />
             <Pin Id="GpB4RiuON8aNlwEngUtJJb" Name="Bound to Document" Kind="InputPin" IsHidden="true" />
             <Pin Id="JyWeVLFggbSN1yNaOEtTXw" Name="Dialog If Document Changed" Kind="InputPin" IsHidden="true" />
@@ -513,7 +513,7 @@
               <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
               <Choice Kind="ProcessAppFlag" Name="SceneWindow" />
             </p:NodeReference>
-            <Pin Id="TYdSTcMEcYgN0EFrEB1kHa" Name="Bounds" Kind="InputPin" DefaultValue="16.5, 40.5, 597, 397.5" IsHidden="true" />
+            <Pin Id="TYdSTcMEcYgN0EFrEB1kHa" Name="Bounds" Kind="InputPin" DefaultValue="9, 10, 384, 240" IsHidden="true" />
             <Pin Id="S6kAPH2NmLtPFk6Y5qzjWF" Name="Bound to Document" Kind="InputPin" IsHidden="true" />
             <Pin Id="FdkpwiuIUQ9M1iAIQ4Lqhg" Name="Dialog If Document Changed" Kind="InputPin" IsHidden="true" />
             <Pin Id="S7XbBmsQPTtNuCQIUmMVgP" Name="Save Bounds" Kind="InputPin" IsHidden="true" />
@@ -1028,7 +1028,7 @@
               <Choice Kind="ProcessAppFlag" Name="Renderer" />
             </p:NodeReference>
             <Pin Id="RjmbQPASq8MNuJMb3bVk0y" Name="Node Context" Kind="InputPin" IsHidden="true" />
-            <Pin Id="IvRybLRuW1ZMEJtRljNjcY" Name="Bounds" Kind="InputPin" DefaultValue="16, 474, 610, 436" IsHidden="true" />
+            <Pin Id="IvRybLRuW1ZMEJtRljNjcY" Name="Bounds" Kind="InputPin" DefaultValue="9, 285, 397, 276" IsHidden="true" />
             <Pin Id="S42ftZ8iOXsO68BoHzm2sm" Name="Save Bounds" Kind="InputPin" IsHidden="true" />
             <Pin Id="KQjfwQ2IRmwNXtMG2QxjDx" Name="Bound to Document" Kind="InputPin" IsHidden="true" />
             <Pin Id="MfICdSP8wi0NKRjnW4HkOU" Name="Dialog If Document Changed" Kind="InputPin" IsHidden="true" />
@@ -1240,16 +1240,14 @@
               <p:stepsize p:Type="Single">0.01</p:stepsize>
             </p:ValueBoxSettings>
           </Pad>
-          <Node Bounds="610,1523,65,19" Id="Sd7ydYObYjnPRL63MkedGY">
+          <Node Bounds="610,1523,40,19" Id="Sd7ydYObYjnPRL63MkedGY">
             <p:NodeReference LastCategoryFullName="Main" LastDependency="Nodes.vl">
               <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
-              <Choice Kind="ProcessAppFlag" Name="Labels" />
+              <CategoryReference Kind="Category" Name="Main" NeedsToBeDirectParent="true" />
+              <Choice Kind="ProcessAppFlag" Name="Label" />
             </p:NodeReference>
             <Pin Id="L2L4BJIFZaiOtI40qhgTcR" Name="Node Context" Kind="InputPin" IsHidden="true" />
-            <Pin Id="MoSYZdTy5dZOZeFoSfictR" Name="Headline" Kind="InputPin" DefaultValue="Meter" />
             <Pin Id="Qo6QN5iPKqsQLGDZLNug3l" Name="Description" Kind="InputPin" DefaultValue="Play the audio file to see a visualization of the volume." />
-            <Pin Id="NLQ9AYpTBYCNZkfHUvQmGE" Name="Text Color" Kind="InputPin" />
-            <Pin Id="RwqsTq323RSLh9XqfpxPW5" Name="Line Color" Kind="InputPin" />
             <Pin Id="J5vgMb44a3rMNNtHraecKs" Name="Layer" Kind="OutputPin" />
             <Pin Id="Iz5rhbi0JukMAm6yoO51SS" Name="Entity" Kind="OutputPin" />
           </Node>
@@ -1266,16 +1264,14 @@
             <Pin Id="HemWjZhSyWPLy3e9SW5AJ7" Name="Enabled" Kind="InputPin" />
             <Pin Id="ATZ6TW66kktLMU8ObjPbAL" Name="Output" Kind="OutputPin" />
           </Node>
-          <Node Bounds="1108,1184,65,19" Id="Gw19u0RkOCiNcHs6cE6wbt">
+          <Node Bounds="1108,1184,40,19" Id="Gw19u0RkOCiNcHs6cE6wbt">
             <p:NodeReference LastCategoryFullName="Main" LastDependency="Nodes.vl">
               <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
-              <Choice Kind="ProcessAppFlag" Name="Labels" />
+              <CategoryReference Kind="Category" Name="Main" NeedsToBeDirectParent="true" />
+              <Choice Kind="ProcessAppFlag" Name="Label" />
             </p:NodeReference>
             <Pin Id="AcUO2OuSIpsPCXqg0NIn96" Name="Node Context" Kind="InputPin" IsHidden="true" />
-            <Pin Id="Lv5szigXY6UMDxStU0FV1i" Name="Headline" Kind="InputPin" DefaultValue="FFT" />
             <Pin Id="BxmsPDpzIX5QGG4DVAAgTV" Name="Description" Kind="InputPin" DefaultValue="Visualization of the audio signals frequencies." />
-            <Pin Id="JUoO85pJ2V4LiWTcZPemuN" Name="Text Color" Kind="InputPin" />
-            <Pin Id="ESTBZ6rMqshPQzxgUhrfWF" Name="Line Color" Kind="InputPin" />
             <Pin Id="SUolhqy2NdgOFOpGxCFLqt" Name="Layer" Kind="OutputPin" />
             <Pin Id="BoAYHbn3lO6Pd4PTS6ZPpG" Name="Entity" Kind="OutputPin" />
           </Node>
@@ -1292,16 +1288,14 @@
             <Pin Id="AkRX7zwSj7cMM2Av3ylpzI" Name="Enabled" Kind="InputPin" />
             <Pin Id="HhzLgc5Y8fHLzDvXkIsIWA" Name="Output" Kind="OutputPin" />
           </Node>
-          <Node Bounds="1143,1875,65,19" Id="VMd4DqOlia6LY8qTjMjnKq">
+          <Node Bounds="1143,1875,40,19" Id="VMd4DqOlia6LY8qTjMjnKq">
             <p:NodeReference LastCategoryFullName="Main" LastDependency="Nodes.vl">
               <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
-              <Choice Kind="ProcessAppFlag" Name="Labels" />
+              <CategoryReference Kind="Category" Name="Main" NeedsToBeDirectParent="true" />
+              <Choice Kind="ProcessAppFlag" Name="Label" />
             </p:NodeReference>
             <Pin Id="JzeLFCkGRGANYdgwCWS6Yv" Name="Node Context" Kind="InputPin" IsHidden="true" />
-            <Pin Id="E4pdcswcg8eLFXrLgMHImW" Name="Headline" Kind="InputPin" DefaultValue="A2V" />
             <Pin Id="JN6Ai8dsK8hOtd5kPG5Nvc" Name="Description" Kind="InputPin" DefaultValue="A spread of the amplitudes of the last 400 samples." />
-            <Pin Id="R475Z3ko1bKLXFVsNCK4Ij" Name="Text Color" Kind="InputPin" />
-            <Pin Id="AeR4h49ERtyOLId7CqzAOK" Name="Line Color" Kind="InputPin" />
             <Pin Id="HJGEpgtgpbJORMb3oKaSPA" Name="Layer" Kind="OutputPin" />
             <Pin Id="UAgQHedGBv6NbX1NCDa1iz" Name="Entity" Kind="OutputPin" />
           </Node>
@@ -1512,10 +1506,10 @@
       </Patch>
     </Node>
   </Patch>
-  <NugetDependency Id="S7jyX2EweQpQVQGexZcXC8" Location="VL.Stride" Version="2025.7.2" />
-  <NugetDependency Id="KCkzIQzTcsbPtVQmbO9jl3" Location="VL.Skia" Version="2025.7.2" />
-  <NugetDependency Id="NMwbrhiQkD3MVsRoBXkEKk" Location="VL.Audio" Version="1.9.19" />
+  <NugetDependency Id="S7jyX2EweQpQVQGexZcXC8" Location="VL.Stride" />
+  <NugetDependency Id="KCkzIQzTcsbPtVQmbO9jl3" Location="VL.Skia" />
+  <NugetDependency Id="NMwbrhiQkD3MVsRoBXkEKk" Location="VL.Audio" Version="1.9.21" />
   <DocumentDependency Id="HNuDHS6prFNOlDyeO0ojO3" Location="../../include/Nodes.vl" />
   <DocumentDependency Id="QK3HBjavqyBQLW755yc2TF" Location="../../VL.TheBigBang.vl" />
-  <NugetDependency Id="HiT8KpEAAbZNxQrU6tsLFF" Location="VL.Stride.TextureFX" Version="2025.7.2" />
+  <NugetDependency Id="HiT8KpEAAbZNxQrU6tsLFF" Location="VL.Stride.TextureFX" />
 </Document>
