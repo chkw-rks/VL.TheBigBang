@@ -46,7 +46,7 @@ In the example below, the ColoredCircle has an operation called Randomize, which
 
 Note, that besides Randomize the ColoredCircle has two more operations, Reset and Grow, each with a pin and a link color of its own - have a look at its definition to see how colorful a patch can get.
 
-**Patch:** Three ColoredCircle nodes placed in the Application, each with its own Bangs wired to its operation pins, all drawn into one renderer. ColoredCircle definition shown alongside with as many link colors as possible: Create (white), Update (gray), Randomize, Reset and Grow each in their own color (operation names provisional, chk to pick). Static, like all examples: shows the final result.
+**Patch:** Three ColoredCircle nodes placed in the Application, each with its own Bangs wired to its operation pins, all drawn into one renderer. ColoredCircle definition shown alongside with as many link colors as possible: Create (white), Update (gray), Randomize, Reset and Grow each in their own color (operation names provisional, chk to pick).
 
 ## Other Resources
 
@@ -61,7 +61,7 @@ Note, that besides Randomize the ColoredCircle has two more operations, Reset an
 - Confirmed (chk): a custom operation on a Process appears on the placed node as a boolean pin named after it, and runs on the frame it is true - but only if it has been added via the Patch Explorer and activated under "Process Node". With a State Output, a Process's operations can also be placed as nodes of their own, so never claim an operation on a Process can't be a node.
 - ColoredCircle internals: since ch. 24 (Update and Create) it has pads for Position and Size, set randomly on Create. Randomize, Reset and Grow write into these pads, so the ch. 39 version matches what the reader knows (the ch. 11 version with Update input pins would overwrite the changes every frame).
 - Split is the first member operation the reader builds: it keeps the promise from ch. 38, mirrors Vector2 Join/Split, gives a visible payoff (Thing in, values out) and is read-only, so State Output and changing a Record stay fresh for chapter 40.
-- White and gray are known from ch. 24. Dispose and its reserved dark red are not mentioned here; Dispose is first named in chapter 42 ("A Note on Dispose") and properly introduced in chapter 46.
+- White and gray are known from ch. 24. Dispose and its reserved dark red are not mentioned here; Dispose is left to chapter 46 (ch. 42's "A Note on Dispose" was dropped).
 - "Stateful & Stateless" is where the comparison static operation vs. Process happens AND where state is defined: the difference between the two IS state, and weight (lighter tool) follows from it. Also answers why static operations can't replace the Process (stateful nodes like LFO/FlipFlop can't live in them).
 - The chapter ends on operations, not on state: it closes on the colorful ColoredCircle, without a forward pointer. Chapter 40 makes the Process-vs-Record contrast after a short recap Intro. The "state as a value you manage yourself" thought lives in chapter 40's "Where a Record Lives".
 - "Static Operations" kept deliberately un-philosophical - no nodes-vs-links doctrine. (Technically values on links ARE instances/objects, and placed Processes are too.)

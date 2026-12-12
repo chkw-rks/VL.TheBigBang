@@ -4,9 +4,9 @@
 
 ## Intro
 
-You might remember how the chapter about Update and Create closed - VL is an object-oriented programming language, and back then the terms Record and Class came up for the first time. To see where they come from, we have to take a quick look under the hood: vvvv and VL are built on .NET, a programming platform maintained by Microsoft. 
+You might remember how the chapter about Update and Create closed - VL is an object-oriented programming language, and back then the terms Record and Class came up for the first time. To see where they come from, we have to take a quick look under the hood: vvvv and VL are built on .NET, a programming platform maintained by Microsoft.
 
-Many of the nodes you use in vvvv are in fact .NET types and operations that VL makes available to you - and it also works the other way round: everything you patch is compiled into C#, the main language of the .NET world, in real time. In other words, patching is real programming. The nodes and links you draw are turned into the same kind of code a C# programmer writes by hand. So it is only natural that VL and C# speak the same language, down to words like Record and Class. 
+Many of the nodes you use in vvvv are in fact .NET types and operations that VL makes available to you - and it also works the other way round: everything you patch is compiled into C#, the main language of the .NET world, in real time. In other words, patching is real programming. The nodes and links you draw are turned into the same kind of code a C# programmer writes by hand. So it is only natural that VL and C# speak the same language, down to words like Record and Class.
 
 In this part of the tutorial we pick up that thread - we will name what you have been doing all along, and then take it a lot further. From here on you will be able to define your own data types from the ground up, give them properties and behavior, and use them to keep your patches tidy, or to create new objects on the fly while your program is running.
 

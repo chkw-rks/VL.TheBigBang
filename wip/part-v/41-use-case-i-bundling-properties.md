@@ -4,9 +4,9 @@
 
 ## Parallel Spreads
 
-Imagine we want to draw a field of twenty circles, each with its own position, its own radius and its own color. Without a Record, you would do this with three separate spreads, one for each of them, generated with the techniques from the chapter about Spread Generators, and it works just fine.
+The example below draws a field of twenty circles, each with its own position, its own radius and its own color. It does so without a Record, with three separate spreads, one for each of them, generated with the techniques from the chapter about Spread Generators, and it works just fine.
 
-In the example below, the position, radius and color of each circle are kept apart, even though they belong together. Three links run side by side wherever the circles go, none of them says what it carries, and nothing but the index connects them, so each spread has to be managed on its own: sort the circles or remove one, and you have to do the same to all three, or every circle silently ends up with someone else's color. And as soon as you want a fourth property, like a rotation, you need a fourth spread, threaded through the whole patch.
+But the position, radius and color of each circle are kept apart, even though they belong together. Three links run side by side wherever the circles go, none of them says what it carries, and nothing but the index connects them, so each spread has to be managed on its own: sort the circles or remove one, and you have to do the same to all three, or every circle silently ends up with someone else's color. And as soon as you want a fourth property, like a rotation, you need a fourth spread, threaded through the whole patch.
 
 **Patch:** Three Spread Generator chains (Spread<Vector2> positions via grid, Spread<Float> for the Radius, Spread<Color> colors via HSV range), all feeding one ForEach. Inside: Circle drawn at position with radius and color. SkiaRenderer showing twenty circles. Point: visual congestion of three parallel paths.
 
@@ -24,6 +24,7 @@ The real difference, however, is how the circles are managed: all at once, inste
 
 ## Notes
 - Framing (chk): the payoff is that the values travel as one entity, the Particle. Collecting Particles in a Spread is only the next step, never the argument ("one Spread instead of three" dropped).
+- Opens on the example as it is ("The example below draws..."), not "Imagine", since the example is real (chk, as in ch. 42).
 - Opens directly on the example, no hook: the ch. 40 Intro already names this use case ("bundling values that belong together, so they travel through your patch as one"), and the old hook tied bundling to "collect them in a Spread".
 - Structure: no Intro (roadmap, "before chapter 40"); "Why This Is Better" merged into "Bundled Properties" (it repeated structure / Rotation). The rebuild shows where the bundling happens: once, at creation, via Create Particle in the generating ForEach.
 - Uses Particle (Position, Radius, Color) - same name as chapter 42 but static/organizational here. Chapter 42 introduces Update and the dynamic version.
