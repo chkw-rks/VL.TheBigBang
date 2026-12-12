@@ -1,16 +1,10 @@
 # Chapter 41 — Use Case I: Bundling Properties
 
-**Role:** First applied chapter, organizational case for Records. Build the same field of shapes twice - first with parallel spreads, then with a single Spread of a Record ("Particle"). The side-by-side comparison IS the argument. No new mechanics. Short chapter.
+**Role:** First applied chapter, organizational case for Records. Build the same field of shapes twice - first with one parallel spread per property, then with a Record ("Particle") that bundles them into one value, so from its creation on each Particle's properties travel as one. The side-by-side comparison IS the argument. No new mechanics. Short chapter. No Intro: opens directly on the field of circles.
 
-## Intro
+## Parallel Spreads
 
-Now that we know how to define a Record and give it properties, let's look at the first real reason you would reach for one. The case is simple but important - bundling related properties together so they travel as one thing through your patch.
-
-In this chapter we will build the same small application twice. First the way you might build it with what you already knew before chapter 40 - using parallel spreads, one for each property. Then we will rebuild it with a single spread of Records. The patches do exactly the same thing, but the second version is dramatically simpler to read, modify and extend.
-
-## The Old Way: Parallel Spreads
-
-Imagine we want to draw a field of circles. Each circle has its own position, its own radius and its own color. There are twenty of them, arranged in a spread.
+Imagine we want to draw a field of twenty circles, each with its own position, its own radius and its own color.
 
 Without a Record, you would do this with three separate spreads - one for positions, one for radii, one for colors. Each spread has twenty values. You would generate these spreads with the techniques from the chapter about Spread Generators, then iterate over all three at once with ForEach.
 
@@ -18,25 +12,17 @@ The patch below shows this approach. Notice how three separate spreads have to b
 
 **Patch:** Three Spread Generator chains (Spread<Vector2> positions via grid, Spread<Float> radii, Spread<Color> colors via HSV range), all feeding one ForEach. Inside: Circle drawn at position with radius and color. SkiaRenderer showing twenty circles. Point: visual congestion of three parallel paths.
 
-## The New Way: A Spread of Records
+## One Particle
 
-Now let's rebuild the same field using a single Record that bundles Position, Radius and Color together. We define a Record called Particle with these three properties. Then we generate a Spread<Particle> with twenty Particles in it. The ForEach iterates over the spread, and inside it we use Split to read each Particle's three properties at once.
+Now let's rebuild the same field with a Record called Particle, which bundles Position, Radius and Color into one value. The twenty positions, radii and colors are generated just like before, but this time they meet only once: a ForEach with Create Particle inside bundles them into twenty Particles, right where they are created. From there on, each Particle carries its own Position, Radius and Color wherever it goes, and inside the ForEach that draws them, Split hands you the three back.
 
-The result on screen is identical. But look at the patch. We have one data stream instead of three. The ForEach takes one input. The relationship between Position, Radius and Color is now structural - they live inside the same Record, so the patch literally cannot mix them up. If you ever need to add a fourth property, like Rotation, you add it to the Record once and every Particle has it.
+The result on screen is identical. But look at the patch: from the moment a Particle is created, its Position, Radius and Color travel together as one, with fewer links crossing the canvas and nothing left to keep aligned in your head. The relationship between them is now structural, since they live inside the same Record, so the patch literally cannot mix them up, and when you read it, you see Particles instead of three lists of values you have to put back together.
+
+And if you ever need to add a fourth property, like Rotation, you add it to the Record once and every Particle has it. In the parallel version, that would mean a fourth spread, threaded into the ForEach, with its length matching the other three.
 
 This is what bundling buys you. Related data stays related, in the patch as much as in your head.
 
-**Patch:** A Particle Record (Position, Radius, Color). A generator producing Spread<Particle>. One ForEach. Inside: Split Particle → Circle. Same SkiaRenderer, identical output. The new patch is visibly narrower with fewer crossing lines.
-
-## Why This Is Better
-
-The bundled version wins in three ways you can feel directly.
-
-First, the patch is smaller. One data stream instead of three. Fewer links crossing the canvas, fewer parallel structures to keep aligned in your head.
-
-Second, the structure mirrors the meaning. A Particle is one thing, and the patch treats it as one thing. When you read the patch, you do not have to mentally reassemble three parallel spreads into the concept of a "field of particles." The Record does that work for you.
-
-Third, the patch is easier to change. If you want every Particle to also have a Rotation, you add Rotation to the Record once. Every existing patch that uses Particles immediately has access to it. With the parallel-spread version, adding a Rotation means adding a fourth spread, threading it into the ForEach, and making sure its length matches the other three.
+**Patch:** A Particle Record (Position, Radius, Color). The same three generators feeding one ForEach with Create Particle inside, collecting the Particles. A second ForEach: Split Particle → Circle. Same SkiaRenderer, identical output. Point: from creation on, Position, Radius and Color travel as one Particle.
 
 ## When to Bundle
 
@@ -53,7 +39,10 @@ The opposite case - where you should not bundle - is when the values do not belo
 - [The Gray Book on Types](https://thegraybook.vvvv.org/reference/language/types.html)
 
 ## Notes
-- Pending: structure proposal in `41-use-case-i-bundling-properties.proposal.md` (no Intro, "Why This Is Better" merged, bundling at creation shown). Not decided yet - pick up here, then delete the proposal file.
+- Framing (chk): the payoff is that the values travel as one entity, the Particle. Collecting Particles in a Spread is only the next step, never the argument ("one Spread instead of three" dropped).
+- Opens directly on the example, no hook: the ch. 40 Intro already names this use case ("bundling values that belong together, so they travel through your patch as one"), and the old hook tied bundling to "collect them in a Spread".
+- Structure: no Intro (roadmap, "before chapter 40"); "Why This Is Better" merged into "One Particle" (it repeated structure / Rotation). The rebuild shows where the bundling happens: once, at creation, via Create Particle in the generating ForEach.
 - Uses Particle (Position, Radius, Color) - same name as chapter 42 but static/organizational here. Chapter 42 introduces Update and the dynamic version.
 - The side-by-side construction IS the argument. No abstract claims about clean code.
 - No new mechanics - purely applied use of chapters 38–40. Matches ch. 28 (Collision) as applied use of ch. 27.
+- Wording ("The honest answer", dashes etc.) left for the section passes.
