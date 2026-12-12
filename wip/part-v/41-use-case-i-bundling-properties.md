@@ -1,38 +1,22 @@
 # Chapter 41 — Use Case I: Bundling Properties
 
-**Role:** First applied chapter, organizational case for Records. Build the same field of shapes twice - first with one parallel spread per property, then with a Record ("Particle") that bundles them into one value, so from its creation on each Particle's properties travel as one. The side-by-side comparison IS the argument. No new mechanics. Short chapter. No Intro: opens directly on the field of circles.
+**Role:** First applied chapter, organizational case for Records. Build the same field of shapes twice - first with one parallel spread per property, then with a Record ("Particle") that bundles them into one data type, so from its creation on each Particle's properties travel as one. The side-by-side comparison IS the argument. No new mechanics. Short chapter. No Intro: opens directly on the field of circles.
 
 ## Parallel Spreads
 
-Imagine we want to draw a field of twenty circles, each with its own position, its own radius and its own color.
+Imagine we want to draw a field of twenty circles, each with its own position, its own radius and its own color. Without a Record, you would do this with three separate spreads, one for each of them, generated with the techniques from the chapter about Spread Generators, and it works just fine.
 
-Without a Record, you would do this with three separate spreads - one for positions, one for radii, one for colors. Each spread has twenty values. You would generate these spreads with the techniques from the chapter about Spread Generators, then iterate over all three at once with ForEach.
+In the example below, the position, radius and color of each circle are kept apart, even though they belong together. Three links run side by side wherever the circles go, none of them says what it carries, and nothing but the index connects them, so each spread has to be managed on its own: sort the circles or remove one, and you have to do the same to all three, or every circle silently ends up with someone else's color. And as soon as you want a fourth property, like a rotation, you need a fourth spread, threaded through the whole patch.
 
-The patch below shows this approach. Notice how three separate spreads have to be generated, fed in parallel into a ForEach region, and then drawn together. The Position, Radius and Color of each circle live in three completely different parts of the patch, even though they belong together.
-
-**Patch:** Three Spread Generator chains (Spread<Vector2> positions via grid, Spread<Float> radii, Spread<Color> colors via HSV range), all feeding one ForEach. Inside: Circle drawn at position with radius and color. SkiaRenderer showing twenty circles. Point: visual congestion of three parallel paths.
+**Patch:** Three Spread Generator chains (Spread<Vector2> positions via grid, Spread<Float> for the Radius, Spread<Color> colors via HSV range), all feeding one ForEach. Inside: Circle drawn at position with radius and color. SkiaRenderer showing twenty circles. Point: visual congestion of three parallel paths.
 
 ## One Particle
 
-Now let's rebuild the same field with a Record called Particle, which bundles Position, Radius and Color into one value. The twenty positions, radii and colors are generated just like before, but this time they meet only once: a ForEach with Create Particle inside bundles them into twenty Particles, right where they are created. From there on, each Particle carries its own Position, Radius and Color wherever it goes, and inside the ForEach that draws them, Split hands you the three back.
+Now let's rebuild the same field with a Record called Particle, which bundles Position, Radius and Color into one data type. The three spreads are generated just like before, but this time they are bundled into twenty Particles right away. From there on, each Particle carries everything that belongs to it wherever it goes. The result on screen is identical, but look at the patch: one link runs where there were three, and when you read it, you see Particles instead of three spreads you have to put back together.
 
-The result on screen is identical. But look at the patch: from the moment a Particle is created, its Position, Radius and Color travel together as one, with fewer links crossing the canvas and nothing left to keep aligned in your head. The relationship between them is now structural, since they live inside the same Record, so the patch literally cannot mix them up, and when you read it, you see Particles instead of three lists of values you have to put back together.
-
-And if you ever need to add a fourth property, like Rotation, you add it to the Record once and every Particle has it. In the parallel version, that would mean a fourth spread, threaded into the ForEach, with its length matching the other three.
-
-This is what bundling buys you. Related data stays related, in the patch as much as in your head.
+The real difference, however, is how the circles are managed: all at once, instead of three times over. Sort the Particles or remove one, and each Particle's Position, Radius and Color go along with it, since they live inside the same Record and the patch literally cannot mix them up. And if you ever need a fourth property, like Rotation, you add it to the Record once and every Particle has it. This is what bundling buys you: related data stays related, in the patch as much as in your head.
 
 **Patch:** A Particle Record (Position, Radius, Color). The same three generators feeding one ForEach with Create Particle inside, collecting the Particles. A second ForEach: Split Particle → Circle. Same SkiaRenderer, identical output. Point: from creation on, Position, Radius and Color travel as one Particle.
-
-## When to Bundle
-
-The honest answer is - almost always, if the values belong together.
-
-A good Record bundles properties that conceptually describe one thing. A Particle has a Position, a Radius and a Color because every single particle has its own. A character in a game has Health, Position and Inventory because each character has its own.
-
-The test is simple. If you find yourself maintaining several parallel spreads where the values at each index belong to the same conceptual thing, those values want to be a Record. Bundle them and the parallel structure disappears.
-
-The opposite case - where you should not bundle - is when the values do not belong to one thing. The current time, the mouse position and the application's frame count are all values, but they do not describe one entity. They describe the global state of the world. Bundling them into a Record would be artificial and would make the patch harder to read, not easier.
 
 ## Other Resources
 
@@ -45,4 +29,9 @@ The opposite case - where you should not bundle - is when the values do not belo
 - Uses Particle (Position, Radius, Color) - same name as chapter 42 but static/organizational here. Chapter 42 introduces Update and the dynamic version.
 - The side-by-side construction IS the argument. No abstract claims about clean code.
 - No new mechanics - purely applied use of chapters 38–40. Matches ch. 28 (Collision) as applied use of ch. 27.
-- Wording ("The honest answer", dashes etc.) left for the section passes.
+- Section pass done: repetition cut at phrase level (twenty values, generate/ForEach restated, Position/Radius/Color traveling as one said twice in "One Particle", "The honest answer"), sentences and paragraphs kept.
+- Text names no nodes where the patch shows them (chk): "bundled into twenty Particles right away"; Split before drawing is only in the patch. Node details stay in the Patch notes.
+- Management is phrased as "all at once, instead of three times over", not "one spread instead of three", to keep the Spread out of the argument.
+- "Parallel Spreads" names the problems, "One Particle" only shows them gone: three links side by side (cleaner patch), unnamed (Particle names them), only the index connects them (sorting/removing must hit all three, silently wrong otherwise; removing sets up ch. 42), a fourth property means a fourth spread. Left out on purpose: ForEach running by the shortest spread (unverified), plumbing of pins/pads, behavior and reuse (ch. 42).
+- The real difference is management (chk): parallel spreads each have to be managed on their own, the Particles are managed at once. "Parallel Spreads" sets up "managed on its own", "One Particle" pays it off in its own paragraph after the readability gain.
+- "When to Bundle" dropped (chk): an abstract claim after the comparison had made the point, and its test ("parallel spreads whose values belong together want to be a Record") restated the chapter. The chapter now ends on "related data stays related". Only new content lost: the counter-case, don't bundle global state (current time, mouse position, frame count), which could come back elsewhere if needed.
