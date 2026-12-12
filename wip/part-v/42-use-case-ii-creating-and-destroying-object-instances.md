@@ -1,84 +1,37 @@
 # Chapter 42 — Use Case II: Creating & Destroying Object Instances
 
-**Role:** Second applied chapter, the capability case - the thing Process nodes can't do (create instances at runtime). The Particle arrives here as a Record. Mouse-button trio: left-click creates, right-click destroys, middle-click clears. Dispose introduced softly (forward pointer to chapter 46). Longest chapter in Part V.
+**Role:** Second applied chapter, the capability case: objects created and destroyed while the patch is running, which Process nodes can't do. A separate example, not a continuation of ch. 41. Mouse-button trio in the renderer: left click creates, right click destroys, middle click clears. The text names the idea and the payoff, the patch shows the build; chk adds comments in the patch for the steps, as in the chapters about 2D drawing in Skia and 3D drawing in Stride. "Objects at Runtime" states the problem and how a Record solves it, like "Parallel Spreads" does in ch. 41. No new mechanics: the pad loop and Apply from ch. 40, hit testing from ch. 28 Collision, changing spreads from ch. 25 Managing Spreads.
 
-## Intro
+## Objects at Runtime
 
-The first use case showed that Records make patches cleaner. The second use case shows that Records make patches capable of things they could not do before. In this chapter we will build an interactive application where objects appear and disappear during runtime, in response to user input.
+The first use case was about bundling values that belong together, so you can manage them all at once. The second one goes a step further, and it is what this part of the tutorial has been leading up to: Records allow you to create and remove objects in your application while it is running. The example in this chapter is a field of circles that appear wherever you click and disappear again when you click on them, and while they exist, each of them gently oscillates on its own.
 
-This is something a Process node cannot do. Placing a Process is patching - it is you changing the program, not the program acting on its own. Nothing in your patch's logic can create another Process in response to a mouse click. But a Record is data. You can create a new one any time, drop it into a spread, and it lives there until something removes it. That difference is what makes Records and Classes a different kind of tool from Process nodes.
+In the chapter about Process Nodes, the ColoredCircle was exactly that kind of object, a circle with behavior of its own: placed once, it drew itself every frame. But a Process node only exists when it is placed in the patch, and that is something only you can do while patching, never your running patch in response to a mouse click. With a little more setup on your side, a Record can have the same kind of behavior as a Process, with one feature on top: your running patch can create and destroy it whenever needed.
 
-Throughout the rest of Part V we will keep working with the Particle from chapter 41 - but now we give it real behavior. We add Update (which animates Position) and Draw, and we manage a collection of them that grows and shrinks individually at runtime. In chapter 43 we will meet Classes and see the difference mutability makes. In chapter 44 we will compare the two directly on this very Particle.
+## Managing a Spread of Particles
 
-## The Particle
+The Particle in this example is a Record with a Position, a Radius, and three operations: Create makes a new one with a given Position and Radius, Update animates its Radius, and Draw turns it into a circle on screen. All created Particles are stored just like you learned back then in the chapter about Managing Spreads, only that the Spread now holds a data type that you defined - if you inspect the pad, you can see that its type is fixed to Spread<Particle>, set via the configuration menu.
 
-We define a Record called Particle. For this chapter it has two properties - a Position (Vector2) and a Radius (Float). Position is where the Particle is on screen. Radius is its size for drawing and for hit testing.
+The pad is placed twice: from the top one you read the Spread, change it on the way and store the result in the other. And as the pad starts out empty, there is nothing to draw until you click into the renderer. From top to bottom between the two pads, a left click first creates a new Particle at the mouse position and adds it to the Spread. Then, every frame, each Particle is updated, so the animation carries on in the next frame. Below that, a right click finds the Particle under the cursor and removes it from the Spread. And at the very bottom, a middle click replaces the whole Spread with an empty one.
 
-We also give it operations. Create makes a new Particle at a starting Position with a chosen Radius. Update contains an LFO fed through a Sine that animates the Position - a gentle oscillation that makes the field feel alive. Draw renders the Particle to a SkiaRenderer as a small circle.
+Finally, after the bottom pad, every Particle in the Spread is drawn. Note that Draw sits outside the two pads on purpose: it only reads the properties and turns them into a Skia layer, but doesn't change the Particle, so there is nothing to store back. It simply takes whatever was created, updated and removed further up. None of these Particles was patched by you, though: each one came from a click in the renderer, and lives until another click removes it.
 
-Open the Particle definition in the Patch Explorer to see all of this in one place.
-
-**Patch:** Particle definition referenced in Patch Explorer. Small inspection patch: Create Particle with two input IOBoxes (Position, Radius) and one output carrying a Particle.
-
-## A Spread of Particles
-
-A single Particle is not much of an application. We want a collection of them, where the collection can grow and shrink at runtime. We store the collection in a pad - a Spread<Particle> that persists across frames.
-
-This pattern should feel familiar from the chapter about Managing Spreads, where we managed spreads of values that changed over time. The same approach works here, just with our own data type instead of a built-in one. The pad starts empty - Spread<Particle> with zero elements. When you click, we add a new Particle to the spread. When you click on an existing one, we remove it. The spread changes, and the next frame draws what is currently in the spread.
-
-**Patch:** A pad containing Spread<Particle>, labeled. IOBox showing current count. Initial state empty.
-
-## Left Click: Create
-
-When you left-click, we want a new Particle to appear at the mouse position. We use a Mouse node (from the chapter about Mouse Input) to get the click event and the position. On the click trigger, we call Create Particle with that position and a random Radius. Then we Add the new Particle to the spread in the pad.
-
-The pattern is: read the current spread from the pad, add the new Particle to it, store the result back into the pad. This is the same explicit-store pattern we have been using since the chapter about Pads - read, modify, store - applied to our own data type.
-
-**Patch:** Mouse node, left button filtered to click. Create Particle fed by mouse position + randomized Radius. Spread read from pad, Particle added via Add, stored back. Counter IOBox.
-
-## Right Click: Destroy
-
-When you right-click, we want to remove the Particle under the cursor - if there is one. This requires two steps: figure out which Particle the click was inside, then remove it from the spread.
-
-For each Particle in the spread, we check whether the mouse position falls inside it. This uses CircleContainsPoint - the same Hit Test approach from the chapter about Collision. If we find a hit, we get its index in the spread, then use RemoveSliceAt to take it out.
-
-If the click misses all Particles, nothing happens. The spread is unchanged.
-
-**Patch:** Right click event. Per-Particle distance check vs Radius. Find index of first hit. RemoveSliceAt, store back. Spread count drops by one on a hit.
-
-## Middle Click: Clear
-
-The simplest of the three. On middle-click, we replace the spread in the pad with an empty spread. All Particles disappear at once.
-
-This is a useful pattern to know: sometimes the right move is not to remove a specific item, but to discard the entire collection and start fresh. In a sketch, in a demo, in any application where you want a quick reset, replacing the spread with an empty one is the cleanest way to do it.
-
-**Patch:** Middle click event. Writes empty Spread<Particle> to pad. Count drops to zero, all Particles vanish.
-
-## Update Each Frame
-
-The mouse input handles creation and destruction. We also need every Particle to update and draw every frame.
-
-We read the spread from the pad, ForEach over it, and inside the ForEach we call Update Particle (the gentle oscillation from the first column) and then Draw Particle (which renders it to a SkiaRenderer). After the ForEach, we store the updated spread back into the pad. Without the store, the updates would be lost between frames - the spread in the pad would always be the original positions.
-
-This is the explicit-store pattern again. Read, modify each item, store back. The Records have to be put back where they came from for the changes to persist.
-
-**Patch:** Read spread from pad. ForEach: Update Particle → Draw Particle (Skia layer). Updated Particles collected to new spread, stored back. Layers grouped and rendered.
-
-## A Note on Dispose
-
-Records and Classes can have a third reserved-color operation called Dispose. It runs automatically once vvvv determines an instance is no longer in use. In our application, that means a Particle removed from the spread via RemoveSliceAt gets its Dispose called (if defined) once nothing in the patch holds on to it anymore.
-
-This is useful when an object owns something that needs to be cleaned up - a file handle, a network connection, a sound that should fade out. For our simple Particle there is nothing to clean up, so we leave Dispose out for now.
-
-We will come back to Dispose in chapter 46, where we look at it more carefully - including the subtle question of when exactly it fires for Records versus Classes.
+**Patch:** The Particle definition: Position and Radius pads, Create, Update (LFO animating the Radius), Draw (circle in a Skia layer). In the Application: pad of type Spread<Particle> placed twice, initially empty, read once and written once per frame. Mouse in the renderer, left/right/middle button filtered to clicks. In the chain between the two pads, top to bottom: Add (Create Particle at mouse position, random Radius) with Apply on left click; ForEach: Update Particle, Particles collected; hit test per Particle, index of the first hit, RemoveSliceAt with Apply on right click; empty Spread with Apply on middle click; into the second pad. After the second pad: ForEach: Draw Particle, layers grouped and rendered. Count IOBox rises and drops.
 
 ## Other Resources
 
 - [The Gray Book on Operations](https://thegraybook.vvvv.org/reference/language/operations.html)
 
 ## Notes
-- The Particle arrives here as a Record - Records-first commitment holds through chapter 42.
-- Mouse-button trio is the centerpiece. Particle is Position+Radius only; Update animates Position via an LFO run through a Sine (stateful node, per-iteration in ForEach).
-- Dispose introduced softly, forward-pointed to chapter 46.
-- The explicit-store pattern named (not labored) - primes the reader for its disappearance with Classes in chapter 43.
-- Apply pin on Record operations introduced in chapter 40 as the read-modify-store pattern.
+- Separate example (chk): no "we keep working with the Particle from ch. 41", no forward pointers to 43/44. The Particle shares its name with ch. 41 but is defined on its own here (Position, Radius, no Color).
+- "Objects at Runtime" opens by referring back to use case I (bundling, managed all at once) and marks this one as the most important to grasp (chk). This refers back to the use case, not to ch. 41's example, which stays separate.
+- Old Intro replaced (chk): it was a roadmap ("In this chapter we will build...", 43/44 preview). The new one states the problem (circles created and removed by clicks, each with behavior of its own; a Process like the ColoredCircle has the behavior but can only be placed while patching) and how a Record solves it (with a little more setup on your side, the same kind of behavior as a Process, plus your running patch can create and destroy it; chk's framing as a trade-off, tying in with ch. 40's Update section). "Records make patches cleaner" dropped, since ch. 41's argument is about managing, not cleanliness.
+- Dispose dropped (chk), left to ch. 46. The claim that a Record removed from the Spread gets its Dispose called was unverified.
+- No step walkthrough in the text (chk): Mouse, Create Particle, Add, CircleContainsPoint, RemoveSliceAt, ForEach only in the Patch descriptions. chk adds comments in the patch.
+- The pad placed twice is called back once, to ch. 25 Managing Spreads (chk): the same management, now for a data type of your own. Not explained three times as before.
+- One section after "Objects at Runtime" (chk): "The Particle", "A Spread of Particles" and the three click sections are all folded into "Managing a Spread of Particles", since everything happens in the one chain between the two pads. Headings in the use case chapters are for structuring the drafts only; the patches will likely have none. "Middle Click: Clear"'s general paragraph about resets and the single-Particle inspection patch dropped.
+- Order within the section: the Particle and the two pads, empty at first → the chain between the pads, top to bottom as in the patch (chk): left click creates and adds, Update every frame, right click hit-tests and removes, middle click clears; Draw after the bottom pad, since it only reads the Particles and has nothing to store back (chk) → closing line, concrete instead of abstract (chk): "None of these Particles was patched by you, though...", ending the Draw paragraph (not "placed by you": you do place them, by clicking in the renderer; the difference is patching vs. interacting), answering the problem sentence in "Objects at Runtime" through the example. The earlier "decided by you while patching, but by your patch while it is running" dropped (chk). The Apply pin is left to the patch (comment), not named in the text.
+- Decided (chk): the opening stays text-only, under the heading "Objects at Runtime" (not "Intro"); the Particle keeps Position and Radius only, no Color, same name as in ch. 41.
+- The Particle is a Record here - the Records-first commitment holds through chapter 42. Ch. 44 rebuilds this Particle as a Class.
+- Knock-ons in later chapters: ch. 46 says twice that Dispose was "mentioned in chapter 42 as the third reserved-color operation" - no longer true. Ch. 43 speaks of the "explicit-store pattern" disappearing, a term ch. 42 no longer names (ch. 40 shows the pattern without the name).
+- To check in vvvv (chk): where each Particle's oscillation state lives. If Update contains a stateful node (LFO), and its state sits in the ForEach slot rather than in the Particle, removing a Particle shifts the others' phases. And the pad: clicks and per-frame Update form one chain between the two pads, read once and written once per frame, so neither write overwrites the other.
