@@ -20,7 +20,7 @@ Each of those three circles was already an object, we just didn't call it that b
 
 In fact, not only Process nodes are objects: everything flowing through your patch is one, too. Even a plain Float comes with operations of its own, like turning itself into a String. The simple values you have used since the very first chapters, the Floats, Integers and Booleans, are just the smallest objects available.
 
-By bundling these so-called primitive objects, you can build more complex types on top of them. A Vector2 is a really good example of this - Vector2 (Join) takes an X and a Y and bundles them into one Vector2, and Vector2 (Split) takes that bundle apart again. The two values travel together as one thing along a link, with a name of its own in the patch.
+By bundling these so-called primitive objects, you can build more complex types on top of them. A Vector2 is a good example of this - Vector2 (Join) takes an X and a Y and bundles them into one Vector2, and Vector2 (Split) takes that bundle apart again. In between, the two values travel together along one link, as one Vector2.
 
 The Circle from the chapter about Complex Types does the same on a slightly larger scale. It bundles a Center and a Radius into one type that describes a mathematical circle, and since the Center is a Vector2, that makes it a bundle inside a bundle. And just like the Float, it comes with operations of its own and other nodes that work with it, like CircleContainsPoint for simple hit detection.
 
@@ -38,7 +38,7 @@ You might be missing the counterpart to Create here, a Split like Vector2 (Split
 
 ## Inspecting Types and Nodes
 
-One of the nicest things about defining your own data type is that you can inspect it from anywhere in the patch, just like any built-in type. Hover over a link carrying a Thing and you will see the type name in the tooltip. As you go through the rest of this tutorial, this becomes one of the main ways to understand what is happening in your patch.
+Just like any built-in type, your own can be inspected anywhere in your patch: hover over a link carrying a Thing, and you will see the type name in the tooltip. As you go through the rest of this tutorial, this becomes one of the main ways to understand what is happening in your patch.
 
 Since much of vvvv is built in VL itself, you can open many built-in nodes the same way you opened the Thing, and see how they were defined. Enable Browsable Packages in Quad Menu > Settings, then right-click a node and choose Definition > Open. I highly recommend this as a way to learn: start with nodes you already know well, like the LFO or the Damper, and have a look at how they are built. Just don't start with something like the SceneWindow, which can be quite overwhelming - and yes, now that I've said it, I know exactly which node you will open first. By the end of this tutorial you will know enough of the building blocks to find your way around even in there.
 
@@ -46,7 +46,7 @@ Since much of vvvv is built in VL itself, you can open many built-in nodes the s
 
 ## Records, Classes, and What's Coming
 
-So this is the Record. In the next chapters we will give our types real behavior, and see how defining our own operations turns a bundle of properties into something properly useful. As mentioned at the beginning, there is also a second flavor called Class, which we will take a closer look at later. Until then, every new type we define will be a Record.
+In the next chapters we will give our types real behavior, and see how defining our own operations turns a bundle of properties into something properly useful. As mentioned at the beginning, there is also a second flavor called Class, which we will take a closer look at later. Until then, every new type we define will be a Record.
 
 A side note before we move on, about a common cause of messy documents. When you define a Record, the definition lands wherever you happen to create it - in the Application patch or on the Definitions side of your document. It has been a while since the chapter about Process Nodes introduced that distinction, so here is the short reminder: the Application is the front side of your document, the one vvvv executes. The Definitions side is the back, where your custom data types, processes and operations live, which is also where your Record definitions normally belong. We only break this convention in the tutorial patches, so you can see the definitions right next to the examples.
 
