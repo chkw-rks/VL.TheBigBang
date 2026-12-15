@@ -14,7 +14,7 @@ With immutable data, you can always tell whether something has changed. The Chan
 
 A Class, on the other hand, is mutable, so a change to any of its properties happens inside the very same instance. As a link carrying a Class only carries a reference to that instance, Changed receives the same reference even when the properties of the Class change. So with the MutableThing, Changed stays silent: as far as it can tell, nothing has happened at all.
 
-**Patch:** Left: the Thing in its pad (placed twice), SetSize on a Bang, the Thing branched into Changed, which flashes a Toggle on every click. Right: the MutableThing in its pad (placed once), SetSize on a Bang, branched into Changed, which never fires. Annotated: "fires on every change" / "same instance, nothing changed as far as Changed can tell".
+**Patch:** Left: the Thing in its pad (placed twice), SetSize driven by triggerable nodes in the patch, the Thing branched into Changed, which flashes a Toggle on every change. Right: the MutableThing in its pad (placed once), SetSize driven the same way, branched into Changed, which never fires. Annotated: "fires on every change" / "same instance, nothing changed as far as Changed can tell".
 
 ## Undo and Redo
 
