@@ -1,10 +1,10 @@
 # VL.TheBigBang - Part V: The Origin of Life - Chapter Drafts
 
-> Text and patch descriptions for all nine chapters. Build the `.vl` patches by hand in vvvv. See `../part-v-context.md` for the reasoning behind the structure.
+> Text and patch descriptions for all eight chapters. Build the `.vl` patches by hand in vvvv. See `../part-v-context.md` for the reasoning behind the structure.
 >
 > Each chapter file: **Role**, then the sections in reading order (`## Intro` only where a chapter has one, then one `##` per section, named by its heading in the patch), each with its text and, where there is one, a **Patch:** description. **Notes** at the end are for us, not the reader.
 
-**Structure (9 chapters, 38–46):**
+**Structure (8 chapters, 38–45):**
 
 ```
 38. Object-Oriented Patching
@@ -14,8 +14,7 @@
 42. Use Case II: Creating & Destroying Object Instances
 43. Classes & Mutability
 44. Records vs Classes
-45. Mutable Collections
-46. Objects as Process Nodes
+45. Objects as Process Nodes
 ```
 
 **Format reminders:**
@@ -26,4 +25,4 @@
 ## Final reconciliation checklist
 
 - [ ] Gray Book URLs and per-tutorial TobyK YouTube links verified. (chk to review before publishing)
-- [ ] Counter example in chapter 46 to be replaced - example TBD (chk to decide).
+- [ ] Counter example in chapter 45 to be replaced - example TBD (chk to decide).

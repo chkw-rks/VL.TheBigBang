@@ -1,10 +1,10 @@
-# Chapter 46 — Objects as Process Nodes
+# Chapter 45 — Objects as Process Nodes
 
 **Role:** The synthesis closer. The "Enable as Process" toggle. Process/Record/Class revealed as one family. The Counter example (Process-enabled Record running by itself). Dispose finally demonstrated visibly (Logger). Closes with a look back across Part V. Dry placeholder examples.
 
 ## Intro
 
-We have come a long way in Part V. We started with the recognition that our Process nodes were already objects - we just had not called them that. We then learned to define our own - Records first, then Classes - and built complete applications with both. We also learned when to choose each, and how to think about collections separately.
+We have come a long way in Part V. We started with the recognition that our Process nodes were already objects - we just had not called them that. We then learned to define our own - Records first, then Classes - and built complete applications with both. We also learned when to choose each.
 
 In this final chapter of Part V we close the circle. Records and Classes can themselves become Process nodes, with a single setting in the Patch Explorer. When you flip it, your type can be placed directly in the patch, its Create runs on placement, its Update runs each frame, and its Dispose runs when removed. This was always available - we just did not use it, because the rest of Part V was about types as data, managed by hand.
 
@@ -80,7 +80,7 @@ The three names that seemed like three different things at the start of Part V a
 
 Part V started with the recognition that you had been using objects almost from the beginning and defining them since your first Process node. It ends with the recognition that Process, Record and Class are one family.
 
-In between you learned to define your own data types from the ground up. You gave them properties and custom operations. You used them to bundle related data into clean spreads. You created and destroyed instances at runtime in response to user input. You met the mutability fork and learned to choose between Records and Classes deliberately. You met the collection question and learned to separate it from the object question.
+In between you learned to define your own data types from the ground up. You gave them properties and custom operations. You used them to bundle related data into clean spreads. You created and destroyed instances at runtime in response to user input. You met the mutability fork and learned to choose between Records and Classes deliberately.
 
 That is a lot. If you absorbed even half of it, you have moved from being a patcher who uses what vvvv provides to being one who extends vvvv with your own building blocks. The next part of the tutorial picks up from here and looks at how your applications begin to interact with everything outside themselves.
 

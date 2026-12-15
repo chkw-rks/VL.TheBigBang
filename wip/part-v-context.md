@@ -67,14 +67,14 @@ Part VI onward covers topics that take the program outside itself: time, memory,
 - Update & Create (ch. 24) — operations conceptually. Ch. 24 explicitly calls operations "the base for many further concepts, especially when defining your own data types" — a promissory note for Part V.
 - Complex Types (ch. 10) — Circle, Rectangle, Matrix, Entity as types they didn't define.
 - Spreads (ch. 19), Iteration (ch. 20), Spread Generators (ch. 21), Managing Spreads (ch. 25).
-- Dictionaries (ch. 26) — ch. 26 explicitly promises the mutability/OOP payoff "in the last chapters of this tutorial." Chapter "Mutable Collections" lands this.
+- Dictionaries (ch. 26) — ch. 26 explicitly promises the mutability/OOP payoff "in the last chapters of this tutorial." The chapter "Mutable Collections" that was to land this moved to a later part (after interfaces); the promise says "in the last chapters of this tutorial", so it still holds.
 - Mouse Input (ch. 27), Collision (ch. 28), Triggers & Flops (ch. 29), Ranges (ch. 34), Algorithms (ch. 37).
 
 Key insight: the reader has been doing class-shaped patching for many chapters — pad with state, member operations chained via Apply pins (chs. 23, 25, 26). Part V names what they've been doing rather than introducing something alien.
 
 ## What the reader knows after chapters 38–40
 
-Chapters 41–46 can use these as known, with a short callback at most:
+Chapters 41–45 can use these as known, with a short callback at most:
 
 - 38: object, instance, data type as a blueprint, property, Record as the default data type, primitive objects bundled into complex types.
 - 39: operation, static and member operation, state, stateful and stateless (the bars on stateful nodes), Patch Explorer, Assign, link colors (Create white, Update gray, own color per operation), the boolean operation pin activated under "Process Node".
@@ -84,7 +84,7 @@ Still new for later chapters: Class, mutable, Dispose (and its dark red), dashed
 
 ---
 
-## THE STRUCTURE (current — 9 chapters, 38–46)
+## THE STRUCTURE (current — 8 chapters, 38–45)
 
 ```
 V. The Origin of Life
@@ -95,8 +95,7 @@ V. The Origin of Life
 42. Use Case II: Creating & Destroying Object Instances
 43. Classes & Mutability
 44. Records vs Classes
-45. Mutable Collections
-46. Objects as Process Nodes
+45. Objects as Process Nodes
 ```
 
 Note on title punctuation: chapters 0–37 use spelled-out "and" (e.g. "Types and IOBoxes"). Decide whether Part V uses "and" for consistency or "&" as a stylization. The drafts currently mix; pick one.
@@ -106,7 +105,7 @@ Note on title punctuation: chapters 0–37 use spelled-out "and" (e.g. "Types an
 - Machinery (39 Operations, 40 Records) — split, see below
 - Use cases (41 Bundling, 42 Dynamic instances) — both Records-only
 - The fork (43 Classes & Mutability, 44 Records vs Classes) — split, see below
-- Expansion (45 Mutable Collections, 46 Objects as Process Nodes)
+- Closer (45 Objects as Process Nodes)
 
 ---
 
@@ -123,13 +122,13 @@ Note on title punctuation: chapters 0–37 use spelled-out "and" (e.g. "Types an
 
 **The Process→Record bridge (the spine of 39→40).** Chapter 39 recognizes Create/Update as member operations running inside the ColoredCircle Process, then builds Split on the Thing, which shows up as a node. Chapter 40 explains the difference: a Record does not run on its own, so its operations can only be nodes you place and drive yourself, with State Input/State Output as the mechanism for passing state through, and the pad as the place the Record's state lives between frames. This contrast explains *why* Records work the way they do, rather than presenting it as an arbitrary mechanic. It also resolves the State-pin tension: by teaching the Record's State In/Out as the answer to "where does a Record's state live if it doesn't run?", the reader meets the State pins in their canonical Record form, so the Class variation in chapter 43 is a single clean delta.
 
-**Known before new, Process before Record (the recurring move).** Every concept is first recognized in something the reader already knows, then built new. For Part V that mostly means: first in a Process, then in a Record. 38: the ColoredCircle as an object, then the Thing as a Record. 39: the math nodes as static operations, then a static operation of your own; Create/Update as member operations of the ColoredCircle, then Split on the Thing. 40: the Process as a one-clause contrast (runs, keeps its state, calls its operations for you), then what you take over yourself with a Record. Chapter 46 closes the loop the other way round (a Record becoming a Process) - a Process-enabled ColoredCircle there would make the ColoredCircle the Process side of the pattern across the whole part. Keep this move when rewriting chapters.
+**Known before new, Process before Record (the recurring move).** Every concept is first recognized in something the reader already knows, then built new. For Part V that mostly means: first in a Process, then in a Record. 38: the ColoredCircle as an object, then the Thing as a Record. 39: the math nodes as static operations, then a static operation of your own; Create/Update as member operations of the ColoredCircle, then Split on the Thing. 40: the Process as a one-clause contrast (runs, keeps its state, calls its operations for you), then what you take over yourself with a Record. Chapter 45 closes the loop the other way round (a Record becoming a Process) - a Process-enabled ColoredCircle there would make the ColoredCircle the Process side of the pattern across the whole part. Keep this move when rewriting chapters.
 
 **Classes & Mutability (43) and Records vs Classes (44) SPLIT.** Originally one "Mutability vs Immutability" chapter. Split because introducing the mechanic (what a Class is, State Output pin, solid/dashed links, the side-by-side demo) and helping the reader choose (decision tree, trade-offs, Particle rebuilt as Class) are two different rhetorical jobs.
 
 **Mechanics-then-application pattern.** Matches Part IV's rhythm (Mouse Input → Collision; Triggers & Flops → Counting). Chapters 39–40 teach machinery; 41–42 apply it.
 
-**44 → 45 ordering (Mutable Collections before the closer).** Mutable Collections is a focused functional chapter (the performance tool). Objects as Process Nodes is the synthesis closer. Collections stays tight so the closer can do real closing work.
+**Mutable Collections moved out of Part V (chk, Dec 2026).** Readers aren't ready for it after ch. 44 and have nothing to apply it to yet (ch. 44 has just told them they most likely don't have a performance problem), and SpreadBuilder can't be explained properly without Sequence, an interface. It moves to the next part, after interfaces; the parked draft is `part-vi/mutable-collections.md`. Ch. 44's Performance now ends with "another story" instead of a handover. Objects as Process Nodes is the closer at 45.
 
 **"Objects as Process Nodes" as the closer title** (chosen over "Enabling Process Behavior"). Names the insight — objects can become Process nodes; Process/Record/Class are one family — rather than the mechanic. Also makes the chapter discoverable as reference.
 
@@ -144,8 +143,7 @@ Note on title punctuation: chapters 0–37 use spelled-out "and" (e.g. "Types an
   - 41 (bundling): "Particle" (Position, Radius, Color — static, no Update/Draw yet)
 - Arrives in chapter 42 (Use Case II) as a Record (Position, Radius). Update animates Position via an LFO run through a Sine node placed inside the Update operation. The LFO is a stateful node and holds its own state independently — it does not need to be a declared property. Each Particle gets independent oscillation because the LFO runs per-iteration inside the ForEach. This does not need to be explained in the chapter text.
 - Rebuilt as a Class in chapter 44 for comparison.
-- Referenced conceptually in chapter 45.
-- Chapters 43, 45, 46 use dry placeholders (MyRecord/MyClass, Counter, Logger) — no carrying example, by explicit decision.
+- Chapters 43 and 45 use dry placeholders (MyRecord/MyClass, Counter, Logger) — no carrying example, by explicit decision.
 
 **Why not the Particle from chapter 38?** Chapter 38's job is recognition, not construction; a flat placeholder keeps attention on the concept. The Particle should arrive with intent as a carrying example, and its narrative freshness shouldn't be spent on chapters that don't need it. Each early chapter wants a dry example matched to its specific job (bundling wants a static "Spot", not a moving "Particle"). The Particle is behavioral (it moves/lives/dies), and chapters 38–41 aren't about behavior. Caveat: this is defensible, not the only choice — if the placeholder-switching (Thing→ColoredCircle→Thing→Spot→Particle) feels choppy when building, reconsider a single carrying example earlier.
 
@@ -206,18 +204,18 @@ TobyK video link used in resources: https://youtu.be/zGufG64WSF4 (verify exact p
 
 ## OPEN ITEMS / VERIFY BEFORE PUBLISHING
 
-1. Update the GitHub README and forum post with the new 9-chapter structure and titles (public commitment was 6 chapters with different titles).
+1. Update the GitHub README and forum post with the new 8-chapter structure and titles (public commitment was 6 chapters with different titles).
 2. Decide "&" vs "and" in titles for consistency with chapters 0–37 (which use "and").
 3. Verify VL `=` behavior on Records (reference vs value) before relying on identity/equality anywhere.
 4. Verify exact Gray Book URLs (the reference structure shifts) and per-tutorial TobyK YouTube links.
 5. Decide whether the closer's "two reasons Dispose fires" nuance (Class: last reference goes away; Record: placement removed) stays or simplifies to "fires when the type leaves the patch."
 6. Decide final Particle property set (Position/Velocity/Radius vs simpler Position/Radius).
-7. Replace the Counter example in chapter 46 (chapter 39 no longer has a Counter to thread back to). Candidate: a Process-enabled ColoredCircle Record, threading back to 39.
-8. Resolve Update's identity across the 39/40 split — introduced as a reserved color on the Process in 39; on a Record without Process behavior it's just another triggerable operation; its automatic-running role returns in the closer (46).
+7. Replace the Counter example in chapter 45 (chapter 39 no longer has a Counter to thread back to). Candidate: a Process-enabled ColoredCircle Record, threading back to 39.
+8. Resolve Update's identity across the 39/40 split — introduced as a reserved color on the Process in 39; on a Record without Process behavior it's just another triggerable operation; its automatic-running role returns in the closer (45).
 
 ---
 
 ## DRAFTING STATUS
 
-All nine chapters have been drafted at least once. The current paste-ready drafts are in `part-v/` (one file per chapter, plus `00-overview.md`).
-The immediate next task is reconciling all cross-references and forward/backward pointers to the final 38–46 numbering across every chapter.
+All eight chapters have been drafted at least once. The current paste-ready drafts are in `part-v/` (one file per chapter, plus `00-overview.md`).
+The immediate next task is reconciling all cross-references and forward/backward pointers to the final 38–45 numbering across every chapter.
