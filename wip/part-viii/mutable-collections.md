@@ -1,6 +1,6 @@
 # Mutable Collections (parked from Part V)
 
-**Status:** Moved out of Part V (chk, Dec 2026): readers aren't ready for it after ch. 44 and have nothing to apply it to yet, and SpreadBuilder needs Sequence, an interface, to be explained properly. Planned for the next part, after interfaces. Draft below is the old Part V version (early style, not reworked); its callback to ch. 26 is wrong: ch. 26 promises "MutableArray, IReadOnlyList, Sequence, SpreadBuilder", not that "collections become more interesting once you have your own data types".
+**Status:** Moved out of Part V (chk, Dec 2026): readers aren't ready for it after ch. 44 and have nothing to apply it to yet, and SpreadBuilder needs Sequence, an interface, to be explained properly. Planned for Part VIII (A Fractal Cosmology, the developer block), after interfaces. Draft below is the old Part V version (early style, not reworked); its callback to ch. 26 is wrong: ch. 26 promises "MutableArray, IReadOnlyList, Sequence, SpreadBuilder", not that "collections become more interesting once you have your own data types".
 
 **Role:** The collection chapter. The independence of the two axes (object mutability vs collection mutability) is the lead point. SpreadBuilder, MutableDictionary, ObservableCollection. Performance argument located at the collection level. Lands chapter 26's promise. Dry placeholder examples only.
 

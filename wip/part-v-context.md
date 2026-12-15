@@ -23,11 +23,37 @@ A cosmological/evolutionary narrative, each section named for a real scientific 
 - III. The Cosmic Inflation (inflationary theory)
 - IV. The Primordial Soup (Oparin-Haldane hypothesis)
 - V. The Origin of Life (abiogenesis) — **this is the part being written**
-- VI. The Emergent Mind (emergentism / philosophy of mind) — planned
+- VI. The Foundations of Culture — planned
 - VII. The Search for Extraterrestrial Intelligence (SETI) — planned
-- VIII. A Fractal Cosmology (fractal self-similarity, as a closing reframe) — planned
+- VIII. A Fractal Cosmology (fractal self-similarity, as a closing reframe) — planned, the developer block
 
-Part VI onward covers topics that take the program outside itself: time, memory, logging, UI, send/receive, paths and files, MIDI, network protocols. "The Emergent Mind" was chosen because every topic in that section is about the program gaining mind-like properties — perception, memory, communication. With SETI as the eventual ending, "Emergent Mind" lands precisely (mind reaching outward for other minds). "A Fractal Cosmology" closes by reframing the whole arc as a self-similar pattern recurring at every scale, including the reader's own patches. ("A" not "The" — an offered lens, not a claimed theory.)
+### Rough plan for Parts VI–VIII (chk, Dec 2026)
+
+**Part VI: The Foundations of Culture** (chk, Dec 2026. Considered before: "The Emergent Mind", "The Emergence of Mind", "The Cradle of Civilization" / "Cradles", see https://en.wikipedia.org/wiki/Cradle_of_civilization)
+- 6.1. Date and Time
+- 6.2. File Access
+- 6.3. Serialization
+- 6.4. Data Structures (JSON, XML)
+- 6.5. Channels / Global Channels
+- 6.6. Building User Interfaces (ImGui)
+- 6.7. MIDI & Serial Communication
+- 6.8. Networking Protocols
+
+**Part VII: The Search for Extraterrestrial Intelligence**
+- 7.1. Project Structure
+- 7.2. VL and Git
+- 7.3. State Management
+- 7.4. Important Libraries (Addons, Fuse, Kairos, Elementa, AutomataUI, MediaPipe, OpenCV)
+- 7.5. Creating a Library / Extending vvvv (Editor Windows)
+- 7.6. GammaLauncher / Commandline Arguments
+
+**Part VIII: A Fractal Cosmology** (the developer block)
+- Reactive Programming
+- Interfaces
+- Design Patterns
+- Also promised by ch. 44: mutable collections (SpreadBuilder, MutableDictionary, needs Sequence from Interfaces; parked draft in `part-viii/`) and delegates.
+
+Part VI takes the program outside itself: time, files, data formats, UI, hardware and network communication. Part VII is about working on real projects: structure, version control, libraries, extending vvvv. "The Foundations of Culture" replaced "The Emergent Mind" because the topics are what a culture adds on top of a mind: keeping time, storing things outside yourself, agreeing on shared formats, building interfaces for others and communicating over distance. "Foundations" because these are the groundwork everything later builds on; "Culture" rather than "Civilization" because it fits creative coders (music, art, interfaces). SETI follows naturally, as what it listens for are cultural artefacts: signals and transmissions. "A Fractal Cosmology" closes by reframing the whole arc as a self-similar pattern recurring at every scale, including the reader's own patches. ("A" not "The" — an offered lens, not a claimed theory.)
 
 ---
 
@@ -67,7 +93,7 @@ Part VI onward covers topics that take the program outside itself: time, memory,
 - Update & Create (ch. 24) — operations conceptually. Ch. 24 explicitly calls operations "the base for many further concepts, especially when defining your own data types" — a promissory note for Part V.
 - Complex Types (ch. 10) — Circle, Rectangle, Matrix, Entity as types they didn't define.
 - Spreads (ch. 19), Iteration (ch. 20), Spread Generators (ch. 21), Managing Spreads (ch. 25).
-- Dictionaries (ch. 26) — ch. 26 explicitly promises the mutability/OOP payoff "in the last chapters of this tutorial." The chapter "Mutable Collections" that was to land this moved to a later part (after interfaces); the promise says "in the last chapters of this tutorial", so it still holds.
+- Dictionaries (ch. 26) — ch. 26 explicitly promises the mutability/OOP payoff "in the last chapters of this tutorial." The chapter "Mutable Collections" that was to land this moved to Part VIII (after interfaces); the promise says "in the last chapters of this tutorial", so it still holds.
 - Mouse Input (ch. 27), Collision (ch. 28), Triggers & Flops (ch. 29), Ranges (ch. 34), Algorithms (ch. 37).
 
 Key insight: the reader has been doing class-shaped patching for many chapters — pad with state, member operations chained via Apply pins (chs. 23, 25, 26). Part V names what they've been doing rather than introducing something alien.
@@ -128,7 +154,7 @@ Note on title punctuation: chapters 0–37 use spelled-out "and" (e.g. "Types an
 
 **Mechanics-then-application pattern.** Matches Part IV's rhythm (Mouse Input → Collision; Triggers & Flops → Counting). Chapters 39–40 teach machinery; 41–42 apply it.
 
-**Mutable Collections moved out of Part V (chk, Dec 2026).** Readers aren't ready for it after ch. 44 and have nothing to apply it to yet (ch. 44 has just told them they most likely don't have a performance problem), and SpreadBuilder can't be explained properly without Sequence, an interface. It moves to the next part, after interfaces; the parked draft is `part-vi/mutable-collections.md`. Ch. 44's Performance now ends with "another story" instead of a handover. Objects as Process Nodes is the closer at 45.
+**Mutable Collections moved out of Part V (chk, Dec 2026).** Readers aren't ready for it after ch. 44 and have nothing to apply it to yet (ch. 44 has just told them that for their own types the difference is hardly noticeable), and SpreadBuilder can't be explained properly without Sequence, an interface. It moves to Part VIII, the developer block, after interfaces; the parked draft is `part-viii/mutable-collections.md`. Ch. 44's "A Word on Performance" now ends on mutable collections as an advanced topic that will be added later on, along with interfaces, delegates and reactive programming. Objects as Process Nodes is the closer at 45.
 
 **"Objects as Process Nodes" as the closer title** (chosen over "Enabling Process Behavior"). Names the insight — objects can become Process nodes; Process/Record/Class are one family — rather than the mechanic. Also makes the chapter discoverable as reference.
 
