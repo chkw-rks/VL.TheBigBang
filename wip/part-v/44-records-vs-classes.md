@@ -1,64 +1,40 @@
 # Chapter 44 — Records vs Classes
 
-**Role:** The decision chapter. The decision tree as a DERIVATION (Records-as-default → two reasons to switch → what you give up → concrete example), not a memorized list. The Particle from chapter 42 rebuilt as a Class for comparison.
+**Role:** The decision chapter, built on the forum post "When to pick a Process, a Record or a Class" (chk). Intro (chk): what the chapter shows (examples that depend on the mutability underneath); the Process as the starting point and the reasons to leave it for a Record or a Class (collected from chs. 39–42); then immutable as the default, and that in most cases it doesn't matter until you need something only one of them offers, which lands on the four differences. Then the four key differences as headlines, the first three with an example (chk); Intro and Performance without a patch: Detecting Changes and Undo and Redo for the Record, Changing from Several Places and Performance for the Class. Each Record section shows what a Class can't do; each Class section names its price. The two common mistakes are folded into the Class sections, and Performance hands over to ch. 45. Uses the Thing and the MutableThing from ch. 43.
 
 ## Intro
 
-The last chapter showed the mechanic. This chapter helps you choose. When should you reach for a Class instead of a Record? The honest answer is - less often than you might think. Records are the default for almost everything you will build in VL, and the cases where Classes are the right move are specific and worth recognizing.
+This chapter shows you a few examples in which the choice between a Record and a Class matters. But first, let's review when you need a custom data type at all. Whenever you want to tidy up your patch, use the same functionality in several places, or split your application into several documents, a Process node does the job just fine, and you don't even have to care what kind of data type it is underneath, since the Process decides that for itself. As the two use cases have shown you, it only reaches its limits once you want to bundle properties, or create and destroy objects while your patch is running, and that is where Records and Classes come in.
 
-We will look at the genuine reasons to choose a Class, the real costs of that choice and how to recognize the cases where it matters. By the end of this chapter you will be able to make the call confidently, instead of switching based on a hunch.
+As you already know, immutable data is the default in vvvv - but in fact, in most cases it doesn't really matter which of the two you pick. Bundling a Position and a Size, or creating and destroying Things at runtime, works just as well with a Class as with a Record. Still, it is generally a good idea to stay with the Record and follow the default. The choice starts to matter once you need something only one of them offers, and that comes down to four key differences.
 
-## Records as Default
+## Detecting Changes
 
-VL is a functional environment at its core. Values flow through your patch from one operation to the next, each step producing a new result, and the language is designed around that flow. Records fit this design naturally. They are values. They behave the way numbers, strings and built-in types behave - passed through operations, transformed, copied along the way.
+With immutable data, you can always tell whether something has changed. The Changed node from the chapter about Triggers and Flops works with Floats, Vector2s and Spreads alike, because they are all immutable: every change gives you a new value, and Changed fires whenever that value differs from the one in the frame before. As Records are immutable as well, they work the same way: a change to any of their properties gives you a new Record underneath, so Changed detects every change to the Thing too.
 
-This is why Record is the default choice for almost any custom data type. The functional model is not just a style - it is how the rest of the language works. Change detection assumes values flow through the patch and that new ones differ from old ones. Caching assumes the same. Snapshots and history rely on the fact that each value is preserved at the moment it existed.
+A Class, on the other hand, is mutable, so a change to any of its properties happens inside the very same instance. As a link carrying a Class only carries a reference to that instance, Changed receives the same reference even when the properties of the Class change. So with the MutableThing, Changed stays silent: as far as it can tell, nothing has happened at all.
 
-When you use a Record, you get all of this automatically. You can detect when the Record changed. You can cache results. You can hold a snapshot and compare it later. None of this requires extra work - it is what the language does when you let values flow through it.
+**Patch:** Left: the Thing in its pad (placed twice), SetSize on a Bang, the Thing branched into Changed, which flashes a Toggle on every click. Right: the MutableThing in its pad (placed once), SetSize on a Bang, branched into Changed, which never fires. Annotated: "fires on every change" / "same instance, nothing changed as far as Changed can tell".
 
-The starting question is therefore not "should I use a Class?" The starting question is "do I have a specific reason not to use a Record?" If you cannot point at one, you almost certainly want a Record.
+## Undo and Redo
 
-## When to Switch to Class
+For the same reason, immutable data allows you to implement undo and redo. As every change to a Record hands you a changed copy, while the one before stays as it was, you can store every state of the Thing, and the Undo node is already set up for exactly that: push the Thing into it whenever it changes, and Undo and Redo take you back and forth between the stored states. With the MutableThing, however, every push stores a reference to the very same instance you keep changing, so whichever step you go back to, it shows the latest Size.
 
-There are two reasons that are worth recognizing as a beginner.
+**Patch:** Left: the Thing in its pad, SetSize from an IOBox on a Bang, the same Bang pushing the Thing into an Undo node; Undo and Redo on Bangs, Split after Result showing the Size of the current step. Right: the same with the MutableThing; Result always shows the latest Size.
 
-The first is access from multiple locations. Suppose you have an object that needs to be modified from several different places in your patch - one part changes its Position, another changes its Color, a third changes its State. With a Record, each modification has to read the current Record from its pad, apply the change, and store it back. If three places are doing this in the same frame, you have to be careful about which one runs first, and the wiring gets dense. With a Class, each location simply calls the appropriate operation directly. The Class modifies itself, and every part of the patch sees the change immediately. The wiring disappears.
+## Changing from Several Places
 
-The second is performance. A Record copies itself on every modification. For a single Record this cost is invisible. For a thousand Records all updating every frame, the cost can add up. A Class has no such cost - it modifies itself in place. If you have measured a performance problem and traced it to object copying, switching to a Class is one tool that can help.
+Every change to a Record has to pass through the one chain between its two pads. So if one part of your patch changes the Thing's Position and another one its Size, both have to be routed into that chain - even if they sit far apart, or are deeply nested inside Process nodes. Mutable data offers an alternative here: the MutableThing can simply be changed wherever you need it, and wherever else you read it, you see the change.
 
-Notice the qualifier on the second reason - if you have measured. We will come back to this under Common Mistakes below.
+This saves you a lot of wiring, especially in larger applications. But keep in mind that when several places change the same instance within one frame, your patch doesn't show you in which order that happens: if two of them change the same property, you can't see which one wins. With a Record, the chain between the two pads shows you exactly where and in which order your data changes, which makes it easier to follow.
 
-## What You Give Up
+**Patch:** Left: the Thing's pad placed twice, SetPosition and SetSize (each on its own Bang) chained between the pads. Right: the MutableThing's pad placed once, read in two places far apart in the patch, SetPosition on one Bang here, SetSize on another Bang there, nothing stored back. IOBoxes on both sides showing Position and Size.
 
-The relief of not wiring back to a pad comes at a price. The features that Records give you automatically do not work the same way with Classes.
+## Performance
 
-The most visible loss is change detection. The Changed node and Cache regions watch a link for changes. With a Record link, every modification produces a new value, and Changed fires. With a Class link, the link carries the same reference even when the underlying object is modified, and Changed does not fire. TobyK's mutability series (linked below) puts it well: Changed could really be called ChangedReference. It detects when a new Class instance arrives, not when the existing one is modified.
+Finally, mutable data can be faster in certain situations. Every change to a Record gives you a new one underneath, which for a single Thing costs next to nothing, but with thousands of them changing every frame, it can add up. A Class, on the other hand, simply changes in place without creating anything new.
 
-Snapshots and Undo work similarly. With Records, holding a snapshot of a value means holding that value - the Record will not change because it cannot. With Classes, holding a "snapshot" means holding a reference, and the referenced Class can be modified between when you took the snapshot and when you tried to use it. SampleHold has the same issue.
-
-Order of operations becomes less obvious too. With Records, modifications happen serially because you explicitly wire them. With Classes, two parts of the patch can both modify the same Class instance in the same frame, and the order is sometimes determined by the execution order rather than anything visible in the patch.
-
-You can work around all of these - patterns using BehaviourSubject, ticket counters and explicit Clone operations. But the workarounds are advanced material, and they exist to recover what Records give you for free.
-
-**Patch:** Changed-not-firing demo. A Record in a pad with SetColor on button click → Changed fires each click. A Class in a pad with SetColor on click → Changed does not fire (reference unchanged). Labeled IOBoxes making the contrast unmissable.
-
-## Common Mistakes
-
-The Particle from chapter 42 works equally well as a Record or a Class - either choice produces the same result, and neither reveals a meaningful difference. That is not a failure of the example - it is the point. The Particle does not need the things a Class offers, so the choice is genuinely interchangeable there. The cases where it is not interchangeable are the ones described in the columns above.
-
-Two patterns to watch for, both common when patchers first discover Classes.
-
-Reaching for a Class because the Record wiring feels verbose. The wiring is not noise - it is the patch making the data flow explicit. Verbosity that you can read is more valuable than terseness that hides behavior. Switch to a Class when you have a specific reason from the columns above, not because the Record version "feels" heavier than it should.
-
-Reaching for a Class for performance without measuring. The cost of Record copying is usually negligible. If you are unsure whether you have a performance problem, you do not have one. If you do have one, measure first - find out where the cost actually is. The answer is often a different patch structure or a mutable collection (chapter 45), not a switch from Record to Class.
-
-## Collections Are a Separate Question
-
-One last thing worth naming before the next chapter. The choice between Record and Class is about individual objects. There is a separate choice about collections - whether to use Spread (immutable) or SpreadBuilder (mutable) for the container that holds many of them. These two questions are independent.
-
-You can have an immutable Spread of mutable Classes. You can have a mutable SpreadBuilder of immutable Records. Both are sensible patterns for different reasons. Chapter 45 looks at the collection question on its own terms - when to use mutable collection types, what they cost, and how they relate to object mutability.
-
-For now, just notice that "I need performance" rarely means "I should switch from Records to Classes." It often means "I should use a mutable collection." The distinction matters.
+But as Changed can't tell when a MutableThing has changed, you can't use it to recompute only when needed, so you may end up doing more work than you save. Also, if you are not sure whether you have a performance problem, you most likely don't have one, and if you do, the Records are often not the ones to blame. In many cases, the collection holding your objects is the better place to start, and that is where the chapter about Mutable Collections picks up.
 
 ## Other Resources
 
@@ -66,10 +42,17 @@ For now, just notice that "I need performance" rarely means "I should switch fro
 - [When to pick a Process, a Record or a Class](https://forum.vvvv.org/t/when-to-pick-a-process-a-record-or-a-class/21624)
 
 ## Notes
-- Decision tree as derivation, not a numbered list. "Records as Default" does the heavy lifting.
-- Particle rebuild dropped - the Particle works equally as Record or Class, so the comparison reveals nothing. Brief acknowledgement placed in Common Mistakes instead.
-- "What You Give Up" is the most important content - name the losses specifically (Changed, Cache, Snapshots, SampleHold, order).
-- Two common mistakes only - tight and memorable.
-- Beginner caveat: keep the Class section to the two reasons. Don't add stateful-internal-logic / resources / identity (intermediate+).
-- Title stays "Records vs Classes" (chk), after weighing "Process, Record or Class" and "A Matter of Choice". The chapter still names the step from Process to Record or Class, as in the forum post's tree: the Process is where you start, and the reasons to leave it (bundling, all operations as nodes, creating and destroying at runtime, serialization) are collected from chs. 39–42, not taught anew. Fixes the draft's "Records are the default for almost everything": the Record is the default only once you need a data type of your own.
-- Opening (chk): pick up where ch. 43 ends, with its branching example (1/2/3 vs. 3/3/3) and the restated point that immutable data is the default in vvvv, the Class the exception you choose on purpose. Ch. 43's last sentence ("when to choose it is another story, told in the chapter about Records vs Classes") hands over directly to this. To settle in the rework: how this callback and the step from Process to Record or Class share the opening.
+- Structure (chk): keeps the structure of the forum post. The Process step and the step to Record or Class are in the Intro; the four key differences are the headlines, because each of them stands out on its own and the first three come with an example (chk): Detecting Changes, Undo and Redo (Record), Changing from Several Places, Performance (Class). The draft's "Records as Default" and "What You Give Up" named change detection, caching and snapshots twice; now each Record section shows what a Class can't do, and each Class section names its own price.
+- Title stays "Records vs Classes" (chk), after weighing "Process, Record or Class" and "A Matter of Choice". The Process step is named, not taught anew: its reasons are collected from chs. 39–42 (bundling, operations as nodes, creating and destroying at runtime). The Intro names the two use cases first (chk): bundling properties into a data type of your own (ch. 41) and creating and destroying objects at runtime (ch. 42); "every operation as a node of its own" is left out as part of bundling. Serialization was planned as one line, then removed by chk in the Intro. The Record is the default only once you need a data type of your own; the draft's "Records are the default for almost everything" is gone.
+- Opening (chk): one sentence on what the chapter shows, then the review of when to use a custom data type instead of a Process, then "in most cases it doesn't really matter", so the four differences read as the cases where it does and the Intro hands straight over to Detecting Changes. Ch. 43's branching example (1/2/3 vs. 3/3/3) is no longer recalled. The old opener "The last chapter showed the mechanic" and the roadmap are gone.
+- Performance names its price like Changing from Several Places (chk): without change detection a Class can't skip work, so it may recompute more than it saves. Hence "can be better at", not "is better at".
+- Common Mistakes folded into the Class sections (chk): "Class for less wiring" closes Changing from Several Places, presented as a trade-off rather than a warning (chk): the saved wiring against the overview of where and in which order data changes, left to the reader, "Class for unmeasured performance" closes Performance, which then hands over to ch. 45.
+- Confirmed (chk): Changed doesn't fire when a Class instance is changed in place; a Cache region doesn't re-run either; SampleHold, stored snapshots and undo histories only hold a reference to a Class; every change to a Record creates a new instance (a cost that only adds up with many of them per frame). With a Record, changes from several places all have to be routed through the one chain between the pads; with a Class, changes from several places within a frame happen in execution order, which isn't visible in the patch.
+- Known nodes (dogma 3: no node that hasn't been explained): Changed is known from ch. 29 Triggers and Flops; the Undo node is new and explained where it appears. The Cache region never appears in chs. 0–37, so it is left out of the text, even though its behavior with Classes is confirmed.
+- Detecting Changes (chk): the first paragraph grounds Changed in immutability, the default from ch. 40 (Floats, Vector2s, Spreads), which the Record follows; the second paragraph gives the MutableThing's silence and its reason, the reference from ch. 43. "Under the hood a Record is a reference too" was tried and dropped: it would contradict ch. 40/43's "every link carries its own value" (Changed only sees reference changes, see part-v-context.md).
+- Undo and Redo (chk), renamed from "Undo and Snapshots": "snapshot" dropped from heading and text, as the Undo node stores states, not snapshots, and the term only came with the S+H. Built on the Undo node (CoreLib, Control: Item, Push, Undo, Redo in; Result out), introduced in the text in one clause; S+H dropped, since it holds only one value like a pad and shows no history. Workarounds (BehaviourSubject, ticket counters, Clone) no longer mentioned (chk): Detecting Changes doesn't name its workarounds either, and Part V never picks them up.
+- "Collections Are a Separate Question" folded into the one-line handover at the end of Performance (chk); ch. 45's "A Separate Axis" does the rest.
+- Dropped: the Particle paragraph and "the columns above" (there were no columns); "VL is a functional environment at its core" (contradicts ch. 43's "VL combines both worlds"); "Records are values... copied along the way" and any claim that Records are value types (under the hood they are immutable .NET classes, see the equality note in part-v-context.md); the draft's claim that with Records "you have to be careful about which one runs first", which contradicted the order-of-operations price of Classes.
+- Demos switched to the Thing and the MutableThing from ch. 43, SetSize instead of SetColor.
+- Beginner caveat: keep the Class to the two reasons. Don't add stateful internal logic, resources or identity (intermediate+).
+- No patch in the Intro and in Performance (chk): the Intro's reasons point back to chapters with their own examples, and Performance only hands over to ch. 45, which is the place for the performance topic.
