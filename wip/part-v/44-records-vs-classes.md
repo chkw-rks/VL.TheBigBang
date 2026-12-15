@@ -4,7 +4,7 @@
 
 ## Intro
 
-This chapter shows you a few examples in which the choice between a Record and a Class matters. But first, let's review when you need a custom data type at all. Whenever you want to tidy up your patch, use the same functionality in several places, or split your application into several documents, a Process node does the job just fine, and you don't even have to care what kind of data type it is underneath, since the Process decides that for itself. As the two use cases have shown you, it only reaches its limits once you want to bundle properties, or create and destroy objects while your patch is running, and that is where Records and Classes come in.
+This chapter shows you a few examples in which the choice between a Record and a Class matters. But first, let's review when you need a custom data type at all. Whenever you want to tidy up your patch, use the same functionality in several places, or split your application into several documents, a Process node does the job just fine, and you don't even have to care what kind of data type it is underneath, since the Process decides that for itself. It only reaches its limits in the two use cases: once you want to bundle properties so they travel through your patch as one, or create and destroy objects while your patch is running. That is where Records and Classes come in.
 
 As you already know, immutable data is the default in vvvv - but in fact, in most cases it doesn't really matter which of the two you pick. Bundling a Position and a Size, or creating and destroying Things at runtime, works just as well with a Class as with a Record. Still, it is generally a good idea to stay with the Record and follow the default. The choice starts to matter once you need something only one of them offers, and that comes down to four key differences.
 
@@ -18,7 +18,7 @@ A Class, on the other hand, is mutable, so a change to any of its properties hap
 
 ## Undo and Redo
 
-For the same reason, immutable data allows you to implement undo and redo. As every change to a Record hands you a changed copy, while the one before stays as it was, you can store every state of the Thing, and the Undo node is already set up for exactly that: push the Thing into it whenever it changes, and Undo and Redo take you back and forth between the stored states. With the MutableThing, however, every push stores a reference to the very same instance you keep changing, so whichever step you go back to, it shows the latest Size.
+For the same reason, immutable data allows you to implement undo and redo. As every change to a Record hands you a new one with the change applied, while the one before stays as it was, you can store every state of the Thing, and the Undo node is already set up for exactly that: push the Thing into it whenever it changes, and Undo and Redo take you back and forth between the stored states. With the MutableThing, however, every push stores a reference to the very same instance you keep changing, so whichever step you go back to, it shows the latest Size.
 
 **Patch:** Left: the Thing in its pad, SetSize from an IOBox on a Bang, the same Bang pushing the Thing into an Undo node; Undo and Redo on Bangs, Split after Result showing the Size of the current step. Right: the same with the MutableThing; Result always shows the latest Size.
 

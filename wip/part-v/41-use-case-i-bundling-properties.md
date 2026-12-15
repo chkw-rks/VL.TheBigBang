@@ -4,15 +4,15 @@
 
 ## Parallel Spreads
 
-The example below draws a field of twenty circles, each with its own position, its own radius and its own color. It does so without a Record, with three separate spreads, one for each of them, generated with the techniques from the chapter about Spread Generators, and it works just fine.
+The example below draws a field of twenty circles, each with its own position, its own radius and its own color. It does so without a Record: three separate Spreads, generated with the techniques from the chapter about Spread Generators, hold one property each, and that works just fine.
 
-But the position, radius and color of each circle are kept apart, even though they belong together. Three links run side by side wherever the circles go, none of them says what it carries, and nothing but the index connects them, so each spread has to be managed on its own: sort the circles or remove one, and you have to do the same to all three, or every circle silently ends up with someone else's color. And as soon as you want a fourth property, like a rotation, you need a fourth spread, threaded through the whole patch.
+But each circle is split across three Spreads, even though its properties belong together. Three links run side by side wherever the circles go, none of them says what it carries, and nothing but the index connects them. So each Spread has to be managed on its own: sort the circles or remove one, and you have to do the same to all three, or every circle silently ends up with someone else's color. And as soon as you want a fourth property, like a rotation, you need a fourth Spread, threaded through the whole patch.
 
 **Patch:** Three Spread Generator chains (Spread<Vector2> positions via grid, Spread<Float> for the Radius, Spread<Color> colors via HSV range), all feeding one ForEach. Inside: Circle drawn at position with radius and color. SkiaRenderer showing twenty circles. Point: visual congestion of three parallel paths.
 
 ## Bundled Properties
 
-Now let's rebuild the same field with a Record called Particle, which bundles Position, Radius and Color into one data type. The three spreads are generated just like before, but this time they are bundled into twenty Particles right away. From there on, each Particle carries everything that belongs to it wherever it goes. The result on screen is identical, but look at the patch: one link runs where there were three, and when you read it, you see Particles instead of three spreads you have to put back together.
+Now let's rebuild the same field with a Record called Particle, which bundles Position, Radius and Color into one data type. The three Spreads are generated just like before, but this time they are bundled into twenty Particles right away. From there on, each Particle carries everything that belongs to it wherever it goes. The result on screen is identical, but look at the patch: one link runs where there were three, and when you read it, you see Particles instead of three Spreads you have to put back together.
 
 The real difference, however, is how the circles are managed: all at once, instead of three times over. Sort the Particles or remove one, and each Particle's Position, Radius and Color go along with it, since they live inside the same Record and the patch literally cannot mix them up. And if you ever need a fourth property, like Rotation, you add it to the Record once and every Particle has it. This is what bundling buys you: related data stays related, in the patch as much as in your head.
 

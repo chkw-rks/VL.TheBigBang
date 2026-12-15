@@ -4,15 +4,13 @@
 
 ## Intro
 
-A data type is a blueprint of what something is made of and what it does - and while our Thing from the last chapter already has its properties, it can't do anything yet apart from being created.
-
-That is what operations are for - little named building blocks that do one specific job whenever they are called. You have met two of them already: Create and Update, the two every vvvv document and every Process node comes with automatically. Besides these, you can define operations of your own, and they come in two kinds: static operations, which stand on their own, and member operations, which belong to one of your types. Let's start with the simpler one.
+Our Thing from the last chapter already has its properties, but apart from being created, it can't do anything yet. That is what operations are for - named building blocks that do one specific job whenever they are called. You already know Create and Update, which every vvvv document and every Process node comes with. Besides these, you can define your own, either as static operations, which stand on their own, or as member operations, which belong to one of your types.
 
 ## Static Operations
 
 A static operation simply takes inputs and produces outputs. You have been using them since the chapter about Simple Math - Add, Multiply and Sin, for instance, are all static operations. A static operation may remind you of a Process node, as both abstract some functionality into a reusable node that you can place from the Node Browser.
 
-Defining one of your own is quick: simply type the name you want into the Node Browser and choose "Operation", define its inputs and outputs, and patch the computation inside. Once defined, it appears in the Node Browser just like any built-in node, ready to use anywhere in your patch. In the example below, the Area operation takes a Radius and hands you the area of the circle: the Radius to the power of two, multiplied by Pi - a small addition to the standard library that you can reuse in other documents and projects as well.
+Defining a static operation is quick: simply type the name you want into the Node Browser and choose "Operation", define its inputs and outputs, and patch the computation inside. Once defined, it appears in the Node Browser just like any built-in node, ready to use anywhere in your patch. In the example below, the Area operation takes a Radius and hands you the area of the circle: the Radius to the power of two, multiplied by Pi - a small addition to the standard library that you can reuse in other documents and projects as well.
 
 **Patch:** The static operation Area opened: Radius → Pow (Exponent 2) → multiplied by Pi → Output, all links gray. In the Application: a Radius IOBox (2.00) → Area → IOBox showing 12.57. Built (chk).
 
