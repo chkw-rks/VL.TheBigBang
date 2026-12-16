@@ -36,15 +36,13 @@ Back in the Application, Split shows up in the Node Browser right next to Create
 
 **Patch:** The Thing definition opened: two pads with their Create inputs (white links), links from the pads to Split's outputs (Split's own color, annotated). Patch Explorer listing Create and Split. In the application: Create Thing with two input IOBoxes (Position, Size) → Split → two IOBoxes showing the values again.
 
-## Operations on Process Nodes
+## Dispose
 
-Your Process nodes can have operations of their own as well, and you add them to the type the same way as Split. A Process just offers one more step: activate the operation under "Process Node" in the Patch Explorer, and it is made available right on the placed node itself, as a boolean pin named after it, which runs the operation when it is true.
+Besides Create and Update, there is one more operation with a color reserved for it: Dispose, whose links are dark red. It is the counterpart to Create and runs exactly once, at the end of a Process node's life: when you delete the node, close the patch, or stop your application. That makes it the place for anything that should be cleaned up before a node is gone, like closing a file or stopping a sound - and if there is nothing to clean up, you simply leave it out.
 
-In the example below, the ColoredCircle has an operation called Randomize, which sets a new random Position and Size on its pads. Each of the three ColoredCircles has its own Bang on the Randomize pin, and each Bang only changes its own circle: a member operation always works on the state of the object it is called on.
+In the example below, a small Process called Logger writes "Logger started" to the console in its Create, and "Logger stopped" in its Dispose. Delete the Logger node and watch the console.
 
-Note, that besides Randomize the ColoredCircle has two more operations, Reset and Grow, each with a pin and a link color of its own - have a look at its definition to see how colorful a patch can get.
-
-**Patch:** Three ColoredCircle nodes placed in the Application, each with its own Bangs wired to its operation pins, all drawn into one renderer. ColoredCircle definition shown alongside with as many link colors as possible: Create (white), Update (gray), Randomize, Reset and Grow each in their own color (operation names provisional, chk to pick).
+**Patch:** The Logger definition: Create (white) and Dispose (dark red), each writing its message to the console. In the Application: one Logger placed, annotated "Delete the Logger and watch the console."
 
 ## Other Resources
 
@@ -53,14 +51,12 @@ Note, that besides Randomize the ColoredCircle has two more operations, Reset an
 ## Notes
 - Area (Radius in, area out) is the first own static operation: a computation every reader knows, not shipped by vvvv. One version only; it also sets up the contrast in "Member Operations": a static operation gets values handed in, a member operation lives inside the type.
 - Static operations taught BEFORE member operations: the atom first (recognition via the math nodes), then the composite (state + belonging).
-- Member operations first recognized, not built, on the Process: Create and Update named as member operations, white and gray taken as known from ch. 24, the colorful links of further operations only named (SceneWindow callback). "Member Operations" and "Adding Split" merged into one section: recognition and the first own operation share one patch, and the reader's first own color is Split. The colorful showcase is the ColoredCircle with several operations at the end of the chapter. The SceneWindow callback picks up the joke from ch. 38.
-- Operations on Process Nodes closes the chapter: the gesture learned on Split transferred to the ColoredCircle (Randomize), where the operation shows up as a trigger pin on the placed node. Three circles make "works on the instance it is called on" visible. The node-vs-pin contrast is the hook for chapter 40.
-- The "one more step" (activating an operation under "Process Node") is the same move chapter 45 makes with a Record ("Enable as Process"): keep the wording compatible so chapter 45 can call back to it. No forward pointer in the text.
-- Confirmed (chk): a custom operation on a Process appears on the placed node as a boolean pin named after it, and runs on the frame it is true - but only if it has been added via the Patch Explorer and activated under "Process Node". With a State Output, a Process's operations can also be placed as nodes of their own, so never claim an operation on a Process can't be a node.
-- ColoredCircle internals: since ch. 24 (Update and Create) it has pads for Position and Size, set randomly on Create. Randomize, Reset and Grow write into these pads, so the ch. 39 version matches what the reader knows (the ch. 11 version with Update input pins would overwrite the changes every frame).
+- Member operations first recognized, not built, on the Process: Create and Update named as member operations, white and gray taken as known from ch. 24, the colorful links of further operations only named (SceneWindow callback). "Member Operations" and "Adding Split" merged into one section: recognition and the first own operation share one patch, and the reader's first own color is Split. The SceneWindow callback picks up the joke from ch. 38.
+- "Operations on Process Nodes" moved to chapter 45 (chk): it introduces the Process Node section of the Patch Explorer, which is the setting chapter 45 uses for a whole Record or Class.
+- Dispose closes the chapter as a section of its own (chk), with a distinct example, probably a Logger Process writing to the console (example not final). Confirmed (chk): vvvv calls a Process's Dispose as soon as it has one, no activation under "Process Node" needed. That a Record's Dispose is not called for you is said in chapter 40's Update section, not here (chk).
 - Split is the first member operation the reader builds: it keeps the promise from ch. 38, mirrors Vector2 Join/Split, gives a visible payoff (Thing in, values out) and is read-only, so State Output and changing a Record stay fresh for chapter 40.
-- White and gray are known from ch. 24. Dispose and its reserved dark red are not mentioned here; Dispose is left to chapter 45 (ch. 42's "A Note on Dispose" was dropped).
+- White and gray are known from ch. 24, Dispose and its reserved dark red are introduced in the last section (ch. 42's "A Note on Dispose" was dropped).
 - "Stateful & Stateless" is where the comparison static operation vs. Process happens AND where state is defined: the difference between the two IS state, and weight (lighter tool) follows from it. Also answers why static operations can't replace the Process (stateful nodes like LFO/FlipFlop can't live in them).
-- The chapter ends on operations, not on state: it closes on the colorful ColoredCircle, without a forward pointer. Chapter 40 makes the Process-vs-Record contrast after a short recap Intro. The "state as a value you manage yourself" thought lives in chapter 40's "Where a Record Lives".
+- The chapter ends on operations, not on state: it closes on Dispose, without a forward pointer. Chapter 40 makes the Process-vs-Record contrast after a short recap Intro. The "state as a value you manage yourself" thought lives in chapter 40's "Where a Record Lives".
 - "Static Operations" kept deliberately un-philosophical - no nodes-vs-links doctrine. (Technically values on links ARE instances/objects, and placed Processes are too.)
 - Confirmed (chk): links inside a static operation stay gray, only member operations get their own colors; stateful nodes can't be used inside a static operation.

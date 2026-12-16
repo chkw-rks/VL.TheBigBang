@@ -44,7 +44,7 @@ You don't have to build either of them by hand: select the pads in the Record de
 
 A setter changes one property at a time, with the value you hand it. Often, though, a Record should move on by its own rules, like the Thing in the example below, which drifts a little further every frame, and for that it can have an Update, just like a Process node. A new Record doesn't come with one by default, so you add it yourself.
 
-Even though its links are gray like those of the Update you know, nobody calls it for you. A Process node is a convenience in that respect, since vvvv sets up its Update and runs it every frame, all by itself. With a Record, that part is in your hands: its Update is an operation like any other, so it only runs where you place it as a node, usually between the two pads, and from there once every frame along with the rest of your patch. Leave it out, and your Thing simply stands still.
+Even though its links are gray like those of the Update you know, nobody calls it for you. A Process node is a convenience in that respect, since vvvv sets up its Update and runs it every frame, all by itself. With a Record, that part is in your hands: its Update is an operation like any other, so it only runs where you place it as a node, usually between the two pads, and from there once every frame along with the rest of your patch. Leave it out, and your Thing simply stands still. The same goes for Dispose: on a Record, nobody calls it for you either.
 
 **Patch:** The Thing definition with an Update operation (gray links) that adds a small offset to the Position. In the Application: the pad placed twice with Update Thing in between, Split + IOBoxes after the pad showing the Position changing every frame.
 
