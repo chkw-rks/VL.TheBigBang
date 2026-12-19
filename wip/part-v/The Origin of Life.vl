@@ -1413,7 +1413,7 @@
             <Pin Id="JHEOTqUbMyXPZflO7ApK3p" Name="Output" Kind="StateOutputPin" />
           </Node>
           <Node Bounds="2765,20633,85,26" Id="OaHGh3KrnALM2OzsnFtQoa">
-            <p:NodeReference LastCategoryFullName="Main.MyRecord" LastDependency="Presentation All.vl">
+            <p:NodeReference LastCategoryFullName="Main.MyRecord" LastDependency="The Origin of Life.vl">
               <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
               <CategoryReference Kind="RecordType" Name="MyRecord" NeedsToBeDirectParent="true" />
               <Choice Kind="OperationCallFlag" Name="SetColor" />
@@ -1465,7 +1465,7 @@
             </p:ValueBoxSettings>
           </Pad>
           <Node Bounds="2592,20630,85,26" Id="UFXrQKbp4b7NPfFCUTjIN8">
-            <p:NodeReference LastCategoryFullName="Main.MyRecord" LastDependency="Presentation All.vl">
+            <p:NodeReference LastCategoryFullName="Main.MyRecord" LastDependency="The Origin of Life.vl">
               <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
               <CategoryReference Kind="RecordType" Name="MyRecord" NeedsToBeDirectParent="true" />
               <Choice Kind="OperationCallFlag" Name="SetColor" />
@@ -1493,7 +1493,7 @@
           <Pad Id="KObZWtHpI0MP0ev9NCEYxH" Comment="Color" Bounds="2594,20752,136,15" ShowValueBox="true" isIOBox="true" />
           <Pad Id="CmVdqYcmNrUL2MytoxW5Ky" SlotId="UubHdVnlMTbNqWFeaB1sCd" Bounds="2594,20682" />
           <Node Bounds="3152,20658,55,26" Id="JnusTflskcbMdLajAB4O2Y">
-            <p:NodeReference LastCategoryFullName="Main.MyClass" LastDependency="Presentation All.vl">
+            <p:NodeReference LastCategoryFullName="Main.MyClass" LastDependency="The Origin of Life.vl">
               <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
               <CategoryReference Kind="ClassType" Name="MyClass" NeedsToBeDirectParent="true" />
               <Choice Kind="OperationCallFlag" Name="SetColor" />
@@ -1517,7 +1517,7 @@
             </p:TypeAnnotation>
           </Pad>
           <Node Bounds="2979,20632,55,26" Id="GR1OhAdxkp9OLLEUegywS7">
-            <p:NodeReference LastCategoryFullName="Main.MyClass" LastDependency="Presentation All.vl">
+            <p:NodeReference LastCategoryFullName="Main.MyClass" LastDependency="The Origin of Life.vl">
               <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
               <CategoryReference Kind="ClassType" Name="MyClass" NeedsToBeDirectParent="true" />
               <Choice Kind="OperationCallFlag" Name="SetColor" />
@@ -1623,7 +1623,7 @@
             </p:ValueBoxSettings>
           </Pad>
           <Node Bounds="1870,20735,51,26" Id="BnDkqwdE9ZYNxED6S9wzv3">
-            <p:NodeReference LastCategoryFullName="Main.MyRecord" LastDependency="Presentation All.vl">
+            <p:NodeReference LastCategoryFullName="Main.MyRecord" LastDependency="The Origin of Life.vl">
               <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
               <CategoryReference Kind="RecordType" Name="MyRecord" NeedsToBeDirectParent="true" />
               <Choice Kind="OperationCallFlag" Name="Color" />
@@ -7995,6 +7995,6 @@
   </Patch>
   <NugetDependency Id="EZdGbqCvI5zOibxplZ9p8T" Location="VL.Skia" Version="2025.7.3" />
   <NugetDependency Id="Gb4f3LMkZN5PZI8JYG1OJa" Location="VL.Stride" Version="2025.7.3" />
-  <DocumentDependency Id="GwnCqvP8tcYMjafLj4vHc7" Location="../Include/Nodes.vl" />
+  <DocumentDependency Id="GwnCqvP8tcYMjafLj4vHc7" Location="../../Include/Nodes.vl" />
   <NugetDependency Id="RkEv9pYvNBxLl9iZmRfEIq" Location="VL.Stride.TextureFX" Version="2025.7.3" />
 </Document>

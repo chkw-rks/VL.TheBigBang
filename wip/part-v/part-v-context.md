@@ -1,6 +1,6 @@
 # VL.TheBigBang — Part V — Project Context & Handover
 
-> This document carries the full reasoning, decisions, and conventions worked out while planning Part V ("The Origin of Life"). Drop it into the project so the thinking behind the structure is preserved. The actual paste-ready chapter drafts live in `part-v/` (one file per chapter, plus `00-overview.md`).
+> This document carries the full reasoning, decisions, and conventions worked out while planning Part V ("The Origin of Life"). Drop it into the project so the thinking behind the structure is preserved. The actual paste-ready chapter drafts live next to it in this folder (one file per chapter, plus `00-overview.md`).
 
 ---
 
@@ -51,7 +51,7 @@ A cosmological/evolutionary narrative, each section named for a real scientific 
 - Reactive Programming
 - Interfaces
 - Design Patterns
-- Also promised by ch. 44: mutable collections (SpreadBuilder, MutableDictionary, needs Sequence from Interfaces; parked draft in `part-viii/`) and delegates.
+- Also promised by ch. 44: mutable collections (SpreadBuilder, MutableDictionary, needs Sequence from Interfaces; parked draft in `../part-viii/`) and delegates.
 
 Part VI takes the program outside itself: time, files, data formats, UI, hardware and network communication. Part VII is about working on real projects: structure, version control, libraries, extending vvvv. "The Foundations of Culture" replaced "The Emergent Mind" because the topics are what a culture adds on top of a mind: keeping time, storing things outside yourself, agreeing on shared formats, building interfaces for others and communicating over distance. "Foundations" because these are the groundwork everything later builds on; "Culture" rather than "Civilization" because it fits creative coders (music, art, interfaces). SETI follows naturally, as what it listens for are cultural artefacts: signals and transmissions. "A Fractal Cosmology" closes by reframing the whole arc as a self-similar pattern recurring at every scale, including the reader's own patches. ("A" not "The" — an offered lens, not a claimed theory.)
 
@@ -154,7 +154,7 @@ Note on title punctuation: chapters 0–37 use spelled-out "and" (e.g. "Types an
 
 **Mechanics-then-application pattern.** Matches Part IV's rhythm (Mouse Input → Collision; Triggers & Flops → Counting). Chapters 39–40 teach machinery; 41–42 apply it.
 
-**Mutable Collections moved out of Part V (chk, Dec 2026).** Readers aren't ready for it after ch. 44 and have nothing to apply it to yet (ch. 44 has just told them that for their own types the difference is hardly noticeable), and SpreadBuilder can't be explained properly without Sequence, an interface. It moves to Part VIII, the developer block, after interfaces; the parked draft is `part-viii/mutable-collections.md`. Ch. 44's "A Word on Performance" now ends on mutable collections as an advanced topic that will be added later on, along with interfaces, delegates and reactive programming. Objects as Process Nodes is the closer at 45.
+**Mutable Collections moved out of Part V (chk, Dec 2026).** Readers aren't ready for it after ch. 44 and have nothing to apply it to yet (ch. 44 has just told them that for their own types the difference is hardly noticeable), and SpreadBuilder can't be explained properly without Sequence, an interface. It moves to Part VIII, the developer block, after interfaces; the parked draft is `../part-viii/mutable-collections.md`. Ch. 44's "A Word on Performance" now ends on mutable collections as an advanced topic that will be added later on, along with interfaces, delegates and reactive programming. Objects as Process Nodes is the closer at 45.
 
 **"Objects as Process Nodes" as the closer title** (chosen over "Enabling Process Behavior"). Names the insight — objects can become Process nodes; Process/Record/Class are one family — rather than the mechanic. Also makes the chapter discoverable as reference.
 
@@ -238,10 +238,11 @@ TobyK video link used in resources: https://youtu.be/zGufG64WSF4 (verify exact p
 6. Check in vvvv: are Create and Update already shown as activated under "Process Node" for a Process like the ColoredCircle? (Ch. 45 says so.)
 7. Check in vvvv: setting properties downstream through the State Output of a Record or a Class enabled as a Process. Expected to change the instance inside the node only with a Class, unconfirmed. The patch for ch. 45's "Closing the Circle" waits for this.
 8. The Logger example for Dispose in ch. 39 is not final (chk).
+9. Open `The Origin of Life.vl` (moved into `part-v/`) and `The Foundations of Culture.vl` (moved into `../part-vi/` with its `.pc`) in vvvv on Windows: check that `../../Include/Nodes.vl` resolves and the MyClass public channel is still there.
 
 ---
 
 ## DRAFTING STATUS
 
-All eight chapters have been drafted at least once. The current paste-ready drafts are in `part-v/` (one file per chapter, plus `00-overview.md`).
+All eight chapters have been drafted at least once. The current paste-ready drafts are in this folder (one file per chapter, plus `00-overview.md`).
 Chapters 38–45 have been reviewed, and Dispose and Operations on Process Nodes have switched places (Dispose closes ch. 39, Operations on Process Nodes opens ch. 45). What remains are the open items above.

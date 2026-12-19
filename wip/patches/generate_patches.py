@@ -463,7 +463,7 @@ def emit_chapter(ch):
     if hv_canvas:
         pads.append(comment_pad(
             92, bottom + 110, 400, 44,
-            "Prototype patches below - harvested from wip/The Origin of Life.vl. "
+            "Prototype patches below - harvested from wip/part-v/The Origin of Life.vl. "
             "Arrange them into the live-element slots marked above.", 12))
         canvas_extra = (canvas_extra + "\n" + hv_canvas) if canvas_extra else hv_canvas
         patch_extra = (patch_extra + "\n" + hv_patch) if patch_extra else hv_patch

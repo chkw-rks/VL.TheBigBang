@@ -1,6 +1,6 @@
 # VL.TheBigBang - Part V: The Origin of Life - Chapter Drafts
 
-> Text and patch descriptions for all eight chapters. Build the `.vl` patches by hand in vvvv. See `../part-v-context.md` for the reasoning behind the structure.
+> Text and patch descriptions for all eight chapters. Build the `.vl` patches by hand in vvvv. See `part-v-context.md` for the reasoning behind the structure.
 >
 > Each chapter file: **Role**, then the sections in reading order (`## Intro` only where a chapter has one, then one `##` per section, named by its heading in the patch), each with its text and, where there is one, a **Patch:** description. **Notes** at the end are for us, not the reader.
 

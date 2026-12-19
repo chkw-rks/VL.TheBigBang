@@ -1,4 +1,4 @@
-"""Harvest live-element subgraphs from wip/The Origin of Life.vl.
+"""Harvest live-element subgraphs from wip/part-v/The Origin of Life.vl.
 
 The prototype document contains one hand-built demo zone per (old-structure)
 chapter, stacked vertically on the Application canvas, plus the type
@@ -16,7 +16,7 @@ import re
 import uuid
 from pathlib import Path
 
-SRC = Path(__file__).resolve().parent.parent / "The Origin of Life.vl"
+SRC = Path(__file__).resolve().parent.parent / "part-v" / "The Origin of Life.vl"
 
 # prototype zones by canvas y (from the per-chapter "Role:" pads);
 # 39 and 40 split what was one combined mechanics chapter in the prototype
