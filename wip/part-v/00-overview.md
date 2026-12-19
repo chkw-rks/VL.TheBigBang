@@ -25,4 +25,3 @@
 ## Final reconciliation checklist
 
 - [ ] Gray Book URLs and per-tutorial TobyK YouTube links verified. (chk to review before publishing)
-- [ ] Counter example in chapter 45 to be replaced - example TBD (chk to decide).
