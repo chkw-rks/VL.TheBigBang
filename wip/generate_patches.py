@@ -19,7 +19,6 @@ import argparse
 import os
 import re
 import sys
-import textwrap
 import uuid
 from pathlib import Path
 
@@ -32,7 +31,20 @@ COL_X = 72
 COL_STEP = 480
 TOP_Y = 196
 BODY_W = 400
-CHARS_PER_LINE = 64
+LINE_UNITS = 29650
+LINE_HEIGHT = 18.4
+
+GLYPH_UNITS = {
+    **dict(zip(" abcdefghijklmnopqrstuvwxyz", [
+        278, 556, 556, 500, 556, 556, 278, 556, 556, 222, 222, 500, 222, 833,
+        556, 556, 556, 556, 333, 500, 278, 556, 500, 722, 500, 500, 500])),
+    **dict(zip("ABCDEFGHIJKLMNOPQRSTUVWXYZ", [
+        667, 667, 722, 722, 667, 611, 778, 722, 278, 500, 667, 556, 833, 722,
+        778, 667, 778, 722, 667, 611, 722, 667, 944, 667, 667, 611])),
+    **dict.fromkeys(".,:;!/", 278),
+    **dict.fromkeys("-()", 333),
+    '"': 355, "'": 191,
+}
 GAP = 40
 
 HEADER = re.compile(r"^# Chapter (\d+)\s*[—–-]\s*(.+?)\s*$")
@@ -67,11 +79,24 @@ def esc(text: str) -> str:
     return text.replace("\n", "&#xD;&#xA;")
 
 
+def units(text: str) -> int:
+    return sum(GLYPH_UNITS.get(c, 556) for c in text)
+
+
+def wrapped_lines(para: str) -> int:
+    lines, width = 1, 0
+    for word in para.split():
+        w = units(word)
+        if width and width + GLYPH_UNITS[" "] + w > LINE_UNITS:
+            lines, width = lines + 1, w
+        else:
+            width += (GLYPH_UNITS[" "] if width else 0) + w
+    return lines
+
+
 def body_height(text: str) -> int:
-    lines = 0
-    for para in text.split("\n"):
-        lines += max(1, len(textwrap.wrap(para, CHARS_PER_LINE))) if para.strip() else 1
-    return lines * 19 + 6
+    lines = sum(wrapped_lines(para) for para in text.split("\n"))
+    return round(lines * LINE_HEIGHT) + 8
 
 
 def pad(x, y, w, h, text, font, stringtype="Comment", showvalue=False):
