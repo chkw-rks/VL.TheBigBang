@@ -1,16 +1,16 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Document xmlns:p="property" xmlns:r="reflection" Id="TzizSzPCXivNje96YNuWA4" LanguageVersion="2026.8.0" Version="0.128">
-  <NugetDependency Id="5AL3aPQ3ed7szObKI0bs4f" Location="VL.CoreLib" />
-  <Patch Id="7X1jicokl6TB7dvSzinnbV">
-    <Canvas Id="7XaXCmfYPlEqZ6sEB9sppK" DefaultCategory="Main" BordersChecked="false" CanvasType="FullCategory" />
-    <Node Name="Application" Bounds="100,100" Id="2eSNsUx0eFiSeFefN1Jc2B">
+  <NugetDependency Id="1t9H5UfFx9uAFnA8Sz5x6g" Location="VL.CoreLib" />
+  <Patch Id="2i7zPiOMEAPlRxIe1TdApm">
+    <Canvas Id="5b4wV2sFId9ZFQrZf9zSqZ" DefaultCategory="Main" BordersChecked="false" CanvasType="FullCategory" />
+    <Node Name="Application" Bounds="100,100" Id="0wirvIKgLMWdEniIVmQ9vS">
       <p:NodeReference>
         <Choice Kind="ContainerDefinition" Name="Process" />
         <CategoryReference Kind="Category" Name="Primitive" />
       </p:NodeReference>
-      <Patch Id="7TorvF4ivmOdF2dFpkFzD8">
-        <Canvas Id="440mm9fQLmotFROk2FQjXy" CanvasType="Group">
-          <Pad Id="5lCtvFdxP5L49AODklC13W" Bounds="72,113,602,46" ShowValueBox="true" isIOBox="true" Value="41. Use Case I: Bundling Properties">
+      <Patch Id="6a0EDE1TLilwMrZJqtN5wU">
+        <Canvas Id="2OjhqgyvpSxxUJczbtgHpE" CanvasType="Group">
+          <Pad Id="2WN95YkiFoNZA0BiDW188x" Bounds="72,113,602,46" ShowValueBox="true" isIOBox="true" Value="41. Use Case I: Bundling Properties">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -19,7 +19,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="5Y9eoPpvbah1ZCLQx5TKXM" Bounds="72,86,325,25" ShowValueBox="true" isIOBox="true" Value="VL.TheBigBang">
+          <Pad Id="5IvTqRQeApnlyiq0NToiHu" Bounds="72,86,325,25" ShowValueBox="true" isIOBox="true" Value="VL.TheBigBang">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -29,7 +29,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="3rHoICDVUlLzUUgDK4kojh" Bounds="552,86,66,15" ShowValueBox="true" isIOBox="true" Value="Made by chk">
+          <Pad Id="0ZK886Sul5LuFPo0yK3j0z" Bounds="552,86,66,15" ShowValueBox="true" isIOBox="true" Value="Made by chk">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -38,25 +38,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="74Ijc17U7PLxrdk48b6wjA" Bounds="617,86,140,19" ShowValueBox="true" isIOBox="true" Value="https://www.3e8.studio">
-            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
-              <Choice Kind="TypeFlag" Name="String" />
-            </p:TypeAnnotation>
-            <p:ValueBoxSettings>
-              <p:fontsize p:Type="Int32">7</p:fontsize>
-              <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Link</p:stringtype>
-            </p:ValueBoxSettings>
-          </Pad>
-          <Pad Id="5UfLWRPyJUTT5Jiw0nG9AT" Bounds="792,86,369,15" ShowValueBox="true" isIOBox="true" Value="If you find this material helpful, please consider supporting its development via">
-            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
-              <Choice Kind="TypeFlag" Name="String" />
-            </p:TypeAnnotation>
-            <p:ValueBoxSettings>
-              <p:fontsize p:Type="Int32">7</p:fontsize>
-              <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
-            </p:ValueBoxSettings>
-          </Pad>
-          <Pad Id="1BHNbokRtU0NbplT7zoVN4" Bounds="1160,86,140,19" ShowValueBox="true" isIOBox="true" Value="https://www.ko-fi.com/chk">
+          <Pad Id="0oUWgdte8FTAuqe3jtGXtU" Bounds="617,86,140,19" ShowValueBox="true" isIOBox="true" Value="https://www.3e8.studio">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -65,7 +47,25 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Link</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="6N9dveOJhZu5rvwDqCZDc4" Bounds="72,196,216,31" ShowValueBox="true" isIOBox="true" Value="Parallel Spreads">
+          <Pad Id="7hQA3uza30oxWiar3FOiX2" Bounds="792,86,369,15" ShowValueBox="true" isIOBox="true" Value="If you find this material helpful, please consider supporting its development via">
+            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
+              <Choice Kind="TypeFlag" Name="String" />
+            </p:TypeAnnotation>
+            <p:ValueBoxSettings>
+              <p:fontsize p:Type="Int32">7</p:fontsize>
+              <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
+            </p:ValueBoxSettings>
+          </Pad>
+          <Pad Id="1TFzomkAqAdqtdnZXX4NpS" Bounds="1160,86,140,19" ShowValueBox="true" isIOBox="true" Value="https://www.ko-fi.com/chk">
+            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
+              <Choice Kind="TypeFlag" Name="String" />
+            </p:TypeAnnotation>
+            <p:ValueBoxSettings>
+              <p:fontsize p:Type="Int32">7</p:fontsize>
+              <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Link</p:stringtype>
+            </p:ValueBoxSettings>
+          </Pad>
+          <Pad Id="2qIDEwjo9cVuUwf9U4ZZNM" Bounds="72,196,216,31" ShowValueBox="true" isIOBox="true" Value="Parallel Spreads">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -74,7 +74,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="2gzuT9r77gbNb6IJxq81rb" Bounds="72,233,400,284" ShowValueBox="true" isIOBox="true" Value="The example below draws a field of twenty circles, each with its own position, its own radius and its own color. It does so without a Record: three separate Spreads, generated with the techniques from the chapter about Spread Generators, hold one property each, and that works just fine.&#xD;&#xA;&#xD;&#xA;But each circle is split across three Spreads, even though its properties belong together. Three links run side by side wherever the circles go, none of them says what it carries, and nothing but the index connects them. So each Spread has to be managed on its own: sort the circles or remove one, and you have to do the same to all three, or every circle silently ends up with someone else's color. And as soon as you want a fourth property, like a rotation, you need a fourth Spread, threaded through the whole patch.">
+          <Pad Id="5l7kqP4FlP2WhnZjBu7AKc" Bounds="72,233,400,284" ShowValueBox="true" isIOBox="true" Value="The example below draws a field of twenty circles, each with its own position, its own radius and its own color. It does so without a Record: three separate Spreads, generated with the techniques from the chapter about Spread Generators, hold one property each, and that works just fine.&#xD;&#xA;&#xD;&#xA;But each circle is split across three Spreads, even though its properties belong together. Three links run side by side wherever the circles go, none of them says what it carries, and nothing but the index connects them. So each Spread has to be managed on its own: sort the circles or remove one, and you have to do the same to all three, or every circle silently ends up with someone else's color. And as soon as you want a fourth property, like a rotation, you need a fourth Spread, threaded through the whole patch.">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -83,7 +83,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="3IJVoTqxcb7xf7na2HCwq0" Bounds="72,557,400,118" ShowValueBox="true" isIOBox="true" Value="PATCH, build by hand:&#xD;&#xA;Three Spread Generator chains (Spread&lt;Vector2&gt; positions via grid, Spread&lt;Float&gt; for the Radius, Spread&lt;Color&gt; colors via HSV range), all feeding one ForEach. Inside: Circle drawn at position with radius and color. SkiaRenderer showing twenty circles. Point: visual congestion of three parallel paths.">
+          <Pad Id="6KMZQCertxcTSEteOCrmSD" Bounds="72,557,400,118" ShowValueBox="true" isIOBox="true" Value="PATCH, build by hand:&#xD;&#xA;Three Spread Generator chains (Spread&lt;Vector2&gt; positions via grid, Spread&lt;Float&gt; for the Radius, Spread&lt;Color&gt; colors via HSV range), all feeding one ForEach. Inside: Circle drawn at position with radius and color. SkiaRenderer showing twenty circles. Point: visual congestion of three parallel paths.">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -92,7 +92,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="4DIRf07W2nN5D6GgZFrQpx" Bounds="552,196,238,31" ShowValueBox="true" isIOBox="true" Value="Bundled Properties">
+          <Pad Id="2bwMqOanQtOLdauMTHct7y" Bounds="552,196,238,31" ShowValueBox="true" isIOBox="true" Value="Bundled Properties">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -101,7 +101,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="6jhVAQ95I0Bzh8XBDQg6za" Bounds="552,233,400,302" ShowValueBox="true" isIOBox="true" Value="Now let's rebuild the same field with a Record called Particle, which bundles Position, Radius and Color into one data type. The three Spreads are generated just like before, but this time they are bundled into twenty Particles right away. From there on, each Particle carries everything that belongs to it wherever it goes. The result on screen is identical, but look at the patch: one link runs where there were three, and when you read it, you see Particles instead of three Spreads you have to put back together.&#xD;&#xA;&#xD;&#xA;The real difference, however, is how the circles are managed: all at once, instead of three times over. Sort the Particles or remove one, and each Particle's Position, Radius and Color go along with it, since they live inside the same Record and the patch literally cannot mix them up. And if you ever need a fourth property, like Rotation, you add it to the Record once and every Particle has it, so related data stays together.">
+          <Pad Id="4TCIOAYacMc8LwHttSJEdV" Bounds="552,233,400,302" ShowValueBox="true" isIOBox="true" Value="Now let's rebuild the same field with a Record called Particle, which bundles Position, Radius and Color into one data type. The three Spreads are generated just like before, but this time they are bundled into twenty Particles right away. From there on, each Particle carries everything that belongs to it wherever it goes. The result on screen is identical, but look at the patch: one link runs where there were three, and when you read it, you see Particles instead of three Spreads you have to put back together.&#xD;&#xA;&#xD;&#xA;The real difference, however, is how the circles are managed: all at once, instead of three times over. Sort the Particles or remove one, and each Particle's Position, Radius and Color go along with it, since they live inside the same Record and the patch literally cannot mix them up. And if you ever need a fourth property, like Rotation, you add it to the Record once and every Particle has it, so related data stays together.">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -110,7 +110,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="43D7Uswo7pHnT6RJbkc0WS" Bounds="552,575,400,118" ShowValueBox="true" isIOBox="true" Value="PATCH, build by hand:&#xD;&#xA;A Particle Record (Position, Radius, Color). The same three generators feeding one ForEach with Create Particle inside, collecting the Particles. A second ForEach: Split Particle → Circle. Same SkiaRenderer, identical output. Point: from creation on, Position, Radius and Color travel as one Particle.">
+          <Pad Id="0bjNkROnQ0Q27eY0TFhPrH" Bounds="552,575,400,118" ShowValueBox="true" isIOBox="true" Value="PATCH, build by hand:&#xD;&#xA;A Particle Record (Position, Radius, Color). The same three generators feeding one ForEach with Create Particle inside, collecting the Particles. A second ForEach: Split Particle → Circle. Same SkiaRenderer, identical output. Point: from creation on, Position, Radius and Color travel as one Particle.">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -119,10 +119,10 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Overlay Id="4pijNUXISuPIn1QnHHkFPl" Bounds="560,735,395,108">
+          <Overlay Id="6O0ir20CgDL8QdPCtFgNb4" Bounds="560,735,395,108">
             <p:ColorIndex p:Type="Int32">10</p:ColorIndex>
           </Overlay>
-          <Pad Id="0ipeMkBclrl0OPcN1hZsEl" Bounds="561,753,216,25" ShowValueBox="true" isIOBox="true" Value="Other Resources">
+          <Pad Id="2HYrdC9sBFA3UUdSDDFf6a" Bounds="561,753,216,25" ShowValueBox="true" isIOBox="true" Value="Other Resources">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -131,7 +131,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="7OmIZ6QkVMRFhFnunreJ7p" Bounds="561,784,197,19" ShowValueBox="true" isIOBox="true" Value="The Gray Book on Types">
+          <Pad Id="4ep3ogGvx4Toidi1aBT50x" Bounds="561,784,197,19" ShowValueBox="true" isIOBox="true" Value="The Gray Book on Types">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -140,7 +140,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="7lOLleRTeSQoklUmPgJ05f" Bounds="561,803,378,19" ShowValueBox="true" isIOBox="true" Value="https://thegraybook.vvvv.org/reference/language/types.html">
+          <Pad Id="7EzqhgJgIpFe6l7O99FzOC" Bounds="561,803,378,19" ShowValueBox="true" isIOBox="true" Value="https://thegraybook.vvvv.org/reference/language/types.html">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -150,18 +150,18 @@
             </p:ValueBoxSettings>
           </Pad>
         </Canvas>
-        <Patch Id="3YLBgGZqSxsuto7Hb1BBlF" Name="Create" />
-        <Patch Id="6IpyPfbvsatJAZC6fV5Jaj" Name="Update" />
-        <ProcessDefinition Id="2rzNBq7OWGagL3fW3e6JcB">
-          <Fragment Id="5g8YW94KnRqHfa5zGY1tyc" Patch="3YLBgGZqSxsuto7Hb1BBlF" Enabled="true" />
-          <Fragment Id="2JkF5akowy2XmgCg5wdsV3" Patch="6IpyPfbvsatJAZC6fV5Jaj" Enabled="true" />
+        <Patch Id="2MqMQ5DKqDR6qRaWkxnFFo" Name="Create" />
+        <Patch Id="3s8Xq1N9WMQUvqeIomxNdW" Name="Update" />
+        <ProcessDefinition Id="0X3mcdHEyEchavlhKbcREg">
+          <Fragment Id="4Fz5Q4sSMNQyC3SStqfwZE" Patch="2MqMQ5DKqDR6qRaWkxnFFo" Enabled="true" />
+          <Fragment Id="7YlRwFuTZwZreaKqMkn0JS" Patch="3s8Xq1N9WMQUvqeIomxNdW" Enabled="true" />
         </ProcessDefinition>
       </Patch>
     </Node>
   </Patch>
-  <NugetDependency Id="1m8gbaSJRXeizgRvEOy9zb" Location="VL.Stride" />
-  <NugetDependency Id="1ttPsn3lLexMidnPFOZ7gn" Location="VL.Skia" />
-  <DocumentDependency Id="1eFKjoQFLX5lNVwQcCXn2j" Location="../../include/Nodes.vl" />
-  <DocumentDependency Id="20ow0JrMmSnD9C9cFUbc2l" Location="../../VL.TheBigBang.vl" />
-  <NugetDependency Id="6WR0O5UfMlds7R0I10EZFr" Location="VL.Stride.TextureFX" />
+  <NugetDependency Id="4LGnF3kEuY1gib8qPrb7oS" Location="VL.Stride" />
+  <NugetDependency Id="6pG9gWA6uq37y2dpnv1P3t" Location="VL.Skia" />
+  <DocumentDependency Id="442AW2Y4c1gubzK7kX2DBW" Location="../../include/Nodes.vl" />
+  <DocumentDependency Id="48ed467qA8GalzG2qU8tRi" Location="../../VL.TheBigBang.vl" />
+  <NugetDependency Id="6ryvFvqyC6dZ9ZQKjrxMP8" Location="VL.Stride.TextureFX" />
 </Document>
