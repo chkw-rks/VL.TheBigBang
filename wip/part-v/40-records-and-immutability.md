@@ -83,5 +83,5 @@ That is also why, when changing a Record, you store it back into the pad: every 
 - Confirmed (chk): Split shows only a State Input by default; a State Output can be enabled via right-click > Configure. So the State Input is recognized from Split, and the State Output is what's new on the setter. Never claim Split can't have one.
 - Confirmed (chk): Record operations placed in the patch offer an Apply pin (right-click > Configure), and pass the Record through untouched while it is false. Apply was introduced in ch. 23 (Pads, "Shortcut: The Apply Pin").
 - Chapter 42 builds on the pad loop with a Spread of Particles; chapter 41 uses no pad and no Apply.
-- "compared" deliberately left out of the gain list: VL's = on Records seems to compare by reference (open item #3).
+- "compared" deliberately left out of the gain list: VL's = on Records seems to compare by reference (open item #2).
 - Reserved colors and static/member NOT repeated - taught in chapter 39.

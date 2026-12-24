@@ -124,7 +124,7 @@ V. The Origin of Life
 45. Objects as Process Nodes
 ```
 
-Note on title punctuation: chapters 0–37 use spelled-out "and" (e.g. "Types and IOBoxes"). Decide whether Part V uses "and" for consistency or "&" as a stylization. The drafts currently mix; pick one.
+Title punctuation, as in chapters 0–37: titles in the patch and the README use "&" ("Update & Create"), file names spell out "and" and replace ":" with " -" ("Explanation 24. Update and Create.vl"), and running text says "the chapter about Update and Create".
 
 **Shape:**
 - Concept (38)
@@ -231,14 +231,13 @@ TobyK video link used in resources: https://youtu.be/zGufG64WSF4 (verify exact p
 ## OPEN ITEMS / VERIFY BEFORE PUBLISHING
 
 1. Update the GitHub README and forum post with the new 8-chapter structure and titles (public commitment was 6 chapters with different titles).
-2. Decide "&" vs "and" in titles for consistency with chapters 0–37 (which use "and").
-3. Verify VL `=` behavior on Records (reference vs value) before relying on identity/equality anywhere.
-4. Verify exact Gray Book URLs (the reference structure shifts) and per-tutorial TobyK YouTube links.
-5. Decide final Particle property set (Position/Velocity/Radius vs simpler Position/Radius).
-6. Check in vvvv: are Create and Update already shown as activated under "Process Node" for a Process like the ColoredCircle? (Ch. 45 says so.)
-7. Check in vvvv: setting properties downstream through the State Output of a Record or a Class enabled as a Process. Expected to change the instance inside the node only with a Class, unconfirmed. The patch for ch. 45's "Closing the Circle" waits for this.
-8. The Logger example for Dispose in ch. 39 is not final (chk).
-9. Open `The Origin of Life.vl` (moved into `part-v/`) and `The Foundations of Culture.vl` (moved into `../part-vi/` with its `.pc`) in vvvv on Windows: check that `../../Include/Nodes.vl` resolves and the MyClass public channel is still there.
+2. Verify VL `=` behavior on Records (reference vs value) before relying on identity/equality anywhere.
+3. Verify exact Gray Book URLs (the reference structure shifts) and per-tutorial TobyK YouTube links.
+4. Decide final Particle property set (Position/Velocity/Radius vs simpler Position/Radius).
+5. Check in vvvv: are Create and Update already shown as activated under "Process Node" for a Process like the ColoredCircle? (Ch. 45 says so.)
+6. Check in vvvv: setting properties downstream through the State Output of a Record or a Class enabled as a Process. Expected to change the instance inside the node only with a Class, unconfirmed. The patch for ch. 45's "Closing the Circle" waits for this.
+7. The Logger example for Dispose in ch. 39 is not final (chk).
+8. Open `The Origin of Life.vl` (moved into `part-v/`) and `The Foundations of Culture.vl` (moved into `../part-vi/` with its `.pc`) in vvvv on Windows: check that `../../Include/Nodes.vl` resolves and the MyClass public channel is still there.
 
 ---
 

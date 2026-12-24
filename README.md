@@ -36,7 +36,7 @@ When the package is successfully installed, hit F1 to open the Help Browser and 
 9. 3D Rendering
 10. Complex Types
 11. Process Nodes
-12. Video and Camera Input
+12. Video & Camera Input
 13. Texture Sources & Effects
 14. Mixing Skia & Stride
 15. Controlling Patches
