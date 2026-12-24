@@ -1,16 +1,16 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Document xmlns:p="property" xmlns:r="reflection" Id="MSETjm0loAJPevrnIwGvX3" LanguageVersion="2026.8.0" Version="0.128">
-  <NugetDependency Id="796Vb8ySQ1Q4zvpIoWULh5" Location="VL.CoreLib" />
-  <Patch Id="6JD4BIN4grs7JDxjEtdxpn">
-    <Canvas Id="0YPID51fAs5JZ3WtQCKILx" DefaultCategory="Main" BordersChecked="false" CanvasType="FullCategory" />
-    <Node Name="Application" Bounds="100,100" Id="2dpHlMX9rk1rc9LbL7AGji">
+  <NugetDependency Id="575P7qsuKR9aoEvoVDMxpB" Location="VL.CoreLib" />
+  <Patch Id="7QUDUFYWLtlT5wRiu9vRZl">
+    <Canvas Id="0e3MIKM63VRtUX3IBARhPD" DefaultCategory="Main" BordersChecked="false" CanvasType="FullCategory" />
+    <Node Name="Application" Bounds="100,100" Id="5g3NGzqvWsUkixXgkggmmn">
       <p:NodeReference>
         <Choice Kind="ContainerDefinition" Name="Process" />
         <CategoryReference Kind="Category" Name="Primitive" />
       </p:NodeReference>
-      <Patch Id="2v0FjFBVn4izey5dy0LSev">
-        <Canvas Id="4VqPztV8cbzYth7bQNvtIb" CanvasType="Group">
-          <Pad Id="1ZOUgyjRgTGdm5CKVqEjVa" Bounds="72,113,361,46" ShowValueBox="true" isIOBox="true" Value="39. Custom Operations">
+      <Patch Id="36J1CEnJ7YY4HAn61a8ZUW">
+        <Canvas Id="7bOwvwe4GgOyEIqQeJxya6" CanvasType="Group">
+          <Pad Id="0ziMZoWRaP3lXSVaBzkiRN" Bounds="72,113,361,46" ShowValueBox="true" isIOBox="true" Value="39. Custom Operations">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -19,7 +19,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="133JMb7fQSdipgxhGnffBR" Bounds="72,86,325,25" ShowValueBox="true" isIOBox="true" Value="VL.TheBigBang">
+          <Pad Id="37wIUylRrjxrdIi23nFvCq" Bounds="72,86,325,25" ShowValueBox="true" isIOBox="true" Value="VL.TheBigBang">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -29,7 +29,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="0GXwQTA8LPFyhg1x2oBG4u" Bounds="552,86,66,15" ShowValueBox="true" isIOBox="true" Value="Made by chk">
+          <Pad Id="6R4t21NBVYSdbSPUWGvj8d" Bounds="552,86,66,15" ShowValueBox="true" isIOBox="true" Value="Made by chk">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -38,25 +38,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="1iUA2Z2yMNv5ealDRDA8JN" Bounds="617,86,140,19" ShowValueBox="true" isIOBox="true" Value="https://www.3e8.studio">
-            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
-              <Choice Kind="TypeFlag" Name="String" />
-            </p:TypeAnnotation>
-            <p:ValueBoxSettings>
-              <p:fontsize p:Type="Int32">7</p:fontsize>
-              <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Link</p:stringtype>
-            </p:ValueBoxSettings>
-          </Pad>
-          <Pad Id="6Wx0HuXLbbvYm0TFVUj3vJ" Bounds="792,86,369,15" ShowValueBox="true" isIOBox="true" Value="If you find this material helpful, please consider supporting its development via">
-            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
-              <Choice Kind="TypeFlag" Name="String" />
-            </p:TypeAnnotation>
-            <p:ValueBoxSettings>
-              <p:fontsize p:Type="Int32">7</p:fontsize>
-              <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
-            </p:ValueBoxSettings>
-          </Pad>
-          <Pad Id="2aodoeHNFWH98XhlYKoc14" Bounds="1160,86,140,19" ShowValueBox="true" isIOBox="true" Value="https://www.ko-fi.com/chk">
+          <Pad Id="5sVqFbxikxudUM03exSh3e" Bounds="617,86,140,19" ShowValueBox="true" isIOBox="true" Value="https://www.3e8.studio">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -65,7 +47,25 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Link</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="7PrpX8qNK06ec7zHf3JGC4" Bounds="72,196,400,155" ShowValueBox="true" isIOBox="true" Value="Our Thing from the last chapter already has its properties, but apart from being created, it can't do anything yet. That is what operations are for - named building blocks that do one specific job whenever they are called. You already know Create and Update, which every vvvv document and every Process node comes with. Besides these, you can define your own, either as static operations, which stand on their own, or as member operations, which belong to one of your types.">
+          <Pad Id="5tGIKvABYOjt6fC1H3qkSr" Bounds="792,86,369,15" ShowValueBox="true" isIOBox="true" Value="If you find this material helpful, please consider supporting its development via">
+            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
+              <Choice Kind="TypeFlag" Name="String" />
+            </p:TypeAnnotation>
+            <p:ValueBoxSettings>
+              <p:fontsize p:Type="Int32">7</p:fontsize>
+              <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
+            </p:ValueBoxSettings>
+          </Pad>
+          <Pad Id="66g2pNpFlkD8jcXna1wlxh" Bounds="1160,86,140,19" ShowValueBox="true" isIOBox="true" Value="https://www.ko-fi.com/chk">
+            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
+              <Choice Kind="TypeFlag" Name="String" />
+            </p:TypeAnnotation>
+            <p:ValueBoxSettings>
+              <p:fontsize p:Type="Int32">7</p:fontsize>
+              <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Link</p:stringtype>
+            </p:ValueBoxSettings>
+          </Pad>
+          <Pad Id="2cXw1e951ZUjgvIkJyo4ms" Bounds="72,196,400,155" ShowValueBox="true" isIOBox="true" Value="Our Thing from the last chapter already has its properties, but apart from being created, it can't do anything yet. That is what operations are for - named building blocks that do one specific job whenever they are called. You already know Create and Update, which every vvvv document and every Process node comes with. Besides these, you can define your own, either as static operations, which stand on their own, or as member operations, which belong to one of your types.">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -74,7 +74,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="7FT8cIZIekTolMGTgYcf1C" Bounds="72,391,227,31" ShowValueBox="true" isIOBox="true" Value="Static Operations">
+          <Pad Id="4EsWNwpUEFf08ucvGOAJUJ" Bounds="72,391,227,31" ShowValueBox="true" isIOBox="true" Value="Static Operations">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -83,7 +83,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="6yuQ3Twc2LRxlJzmPF7nkC" Bounds="72,428,400,302" ShowValueBox="true" isIOBox="true" Value="A static operation simply takes inputs and produces outputs. You have been using them since the chapter about Simple Math - Add, Multiply and Sin, for instance, are all static operations. A static operation may remind you of a Process node, as both abstract some functionality into a reusable node that you can place from the Node Browser.&#xD;&#xA;&#xD;&#xA;Defining a static operation is quick: simply type the name you want into the Node Browser and choose &quot;Operation&quot;, define its inputs and outputs, and patch the computation inside. Once defined, it appears in the Node Browser just like any built-in node, ready to use anywhere in your patch. In the example below, the Area operation takes a Radius and hands you the area of the circle: the Radius to the power of two, multiplied by Pi - a small addition to the standard library that you can reuse in other documents and projects as well.">
+          <Pad Id="0QYkgu14x01ijYUn4rDJho" Bounds="72,428,400,302" ShowValueBox="true" isIOBox="true" Value="A static operation simply takes inputs and produces outputs. You have been using them since the chapter about Simple Math - Add, Multiply and Sin, for instance, are all static operations. A static operation may remind you of a Process node, as both abstract some functionality into a reusable node that you can place from the Node Browser.&#xD;&#xA;&#xD;&#xA;Defining a static operation is quick: simply type the name you want into the Node Browser and choose &quot;Operation&quot;, define its inputs and outputs, and patch the computation inside. Once defined, it appears in the Node Browser just like any built-in node, ready to use anywhere in your patch. In the example below, the Area operation takes a Radius and hands you the area of the circle: the Radius to the power of two, multiplied by Pi - a small addition to the standard library that you can reuse in other documents and projects as well.">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -92,7 +92,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="55lhzAFRQk4M94z6M5tcS9" Bounds="72,770,400,82" ShowValueBox="true" isIOBox="true" Value="PATCH, build by hand:&#xD;&#xA;The static operation Area opened: Radius → Pow (Exponent 2) → multiplied by Pi → Output, all links gray. In the Application: a Radius IOBox (2.00) → Area → IOBox showing 12.57. Built (chk).">
+          <Pad Id="7FCv42I6bKL984GX76gsB1" Bounds="72,770,400,82" ShowValueBox="true" isIOBox="true" Value="PATCH, build by hand:&#xD;&#xA;The static operation Area opened: Radius → Pow (Exponent 2) → multiplied by Pi → Output, all links gray. In the Application: a Radius IOBox (2.00) → Area → IOBox showing 12.57. Built (chk).">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -101,7 +101,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="2V43PnORF0RaYiubg9dgFH" Bounds="552,196,260,31" ShowValueBox="true" isIOBox="true" Value="Stateful &amp; Stateless">
+          <Pad Id="6SPzLwEa2MfElfv5wnTqup" Bounds="552,196,260,31" ShowValueBox="true" isIOBox="true" Value="Stateful &amp; Stateless">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -110,7 +110,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="0Tym5ODaDpl6UFvn1rvCk1" Bounds="552,233,400,413" ShowValueBox="true" isIOBox="true" Value="You might ask yourself: why bother with static operations, when a Process has served you fine so far? The difference is state - a Process lives in your patch as an object and remembers the values in its pads from one frame to the next. These remembered values are what we call its state, and something that remembers is called stateful. A static operation remembers nothing: it just computes, the same inputs always giving the same outputs. It is stateless, and that makes it the lighter tool. For a quick computation, that is all you need.&#xD;&#xA;&#xD;&#xA;Still, static operations can't replace the Process everywhere, because a lot of what you patch has to remember something. An LFO needs to know where it was in the last frame, a FlipFlop whether it is on or off, a SceneWindow its current setup. These are stateful nodes, and you can easily spot them in your patch: they have a little bar at their top and bottom edge, which stateless nodes like Add - or your own Area operation - don't.&#xD;&#xA;&#xD;&#xA;Also, since a static operation can't hold any state itself, you can't use stateful nodes inside it either - vvvv warns you if you try. So as soon as something has to be carried from one frame to the next, reach for a Process, which sets up its state for you automatically.">
+          <Pad Id="1CnO3NONp8u6nkNDdlPrsl" Bounds="552,233,400,413" ShowValueBox="true" isIOBox="true" Value="You might ask yourself: why bother with static operations, when a Process has served you fine so far? The difference is state - a Process lives in your patch as an object and remembers the values in its pads from one frame to the next. These remembered values are what we call its state, and something that remembers is called stateful. A static operation remembers nothing: it just computes, the same inputs always giving the same outputs. It is stateless, and that makes it the lighter tool. For a quick computation, that is all you need.&#xD;&#xA;&#xD;&#xA;Still, static operations can't replace the Process everywhere, because a lot of what you patch has to remember something. An LFO needs to know where it was in the last frame, a FlipFlop whether it is on or off, a SceneWindow its current setup. These are stateful nodes, and you can easily spot them in your patch: they have a little bar at their top and bottom edge, which stateless nodes like Add - or your own Area operation - don't.&#xD;&#xA;&#xD;&#xA;Also, since a static operation can't hold any state itself, you can't use stateful nodes inside it either - vvvv warns you if you try. So as soon as something has to be carried from one frame to the next, reach for a Process, which sets up its state for you automatically.">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -119,7 +119,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="64QUv5E4W8lDcBAeojZqQ5" Bounds="552,686,400,63" ShowValueBox="true" isIOBox="true" Value="PATCH, build by hand:&#xD;&#xA;Two nodes side by side, no wiring: an LFO (bars at top and bottom edge) and an Add (no bars).">
+          <Pad Id="1CAGviAZZfzMLoMD6EAPMB" Bounds="552,686,400,63" ShowValueBox="true" isIOBox="true" Value="PATCH, build by hand:&#xD;&#xA;Two nodes side by side, no wiring: an LFO (bars at top and bottom edge) and an Add (no bars).">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -128,7 +128,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="3ADZUzGL2IIxahIUJADxU9" Bounds="1032,196,227,31" ShowValueBox="true" isIOBox="true" Value="Member Operations">
+          <Pad Id="3zffXJrax2HV1afnE8m9M3" Bounds="1032,196,227,31" ShowValueBox="true" isIOBox="true" Value="Member Operations">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -137,7 +137,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="6I9LdKheyEKRkvNtAsIa75" Bounds="1032,233,400,468" ShowValueBox="true" isIOBox="true" Value="The second kind is the member operation, and you have in fact already defined some: Create and Update of the ColoredCircle, like those of every Process node, are member operations. A member operation lives inside the type itself and works on the state of its objects - unlike Area, which only gets a Radius handed in.&#xD;&#xA;&#xD;&#xA;Just like the links of Create are white and those of Update gray, every member operation gets a color of its own. And if you opened the SceneWindow after the last chapter (of course you did), you have probably seen links in all kinds of colors in there. Now you know what they mean.&#xD;&#xA;&#xD;&#xA;So let's add a member operation of our own and keep the promise from the last chapter: a Split for the Thing. You add it via the Patch Explorer in the top left corner of the definition, which lists the Thing's properties and operations. Inside the Thing, each of the two pads is connected to an output of Split, and those links are assigned to Split - select them, right-click and choose Assign, just like with Create. That is why they show up in Split's own color.&#xD;&#xA;&#xD;&#xA;Back in the Application, Split shows up in the Node Browser right next to Create, and the two work just like Vector2 (Join) and Vector2 (Split). Split only reads, it never changes the Thing - from now on you can look inside any Thing at any point in your patch.">
+          <Pad Id="4TRvo7Rw9d9M04mKmBrIbb" Bounds="1032,233,400,468" ShowValueBox="true" isIOBox="true" Value="The second kind is the member operation, and you have in fact already defined some: Create and Update of the ColoredCircle, like those of every Process node, are member operations. A member operation lives inside the type itself and works on the state of its objects - unlike Area, which only gets a Radius handed in.&#xD;&#xA;&#xD;&#xA;Just like the links of Create are white and those of Update gray, every member operation gets a color of its own. And if you opened the SceneWindow after the last chapter (of course you did), you have probably seen links in all kinds of colors in there. Now you know what they mean.&#xD;&#xA;&#xD;&#xA;So let's add a member operation of our own and keep the promise from the last chapter: a Split for the Thing. You add it via the Patch Explorer in the top left corner of the definition, which lists the Thing's properties and operations. Inside the Thing, each of the two pads is connected to an output of Split, and those links are assigned to Split - select them, right-click and choose Assign, just like with Create. That is why they show up in Split's own color.&#xD;&#xA;&#xD;&#xA;Back in the Application, Split shows up in the Node Browser right next to Create, and the two work just like Vector2 (Join) and Vector2 (Split). Split only reads, it never changes the Thing - from now on you can look inside any Thing at any point in your patch.">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -146,7 +146,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="5UfrpXaAGcZK0Zm5rDduwO" Bounds="1032,741,400,118" ShowValueBox="true" isIOBox="true" Value="PATCH, build by hand:&#xD;&#xA;The Thing definition opened: two pads with their Create inputs (white links), links from the pads to Split's outputs (Split's own color, annotated). Patch Explorer listing Create and Split. In the application: Create Thing with two input IOBoxes (Position, Size) → Split → two IOBoxes showing the values again.">
+          <Pad Id="0TBeXiPE2q396oIww16nJb" Bounds="1032,741,400,118" ShowValueBox="true" isIOBox="true" Value="PATCH, build by hand:&#xD;&#xA;The Thing definition opened: two pads with their Create inputs (white links), links from the pads to Split's outputs (Split's own color, annotated). Patch Explorer listing Create and Split. In the application: Create Thing with two input IOBoxes (Position, Size) → Split → two IOBoxes showing the values again.">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -155,7 +155,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="0PuoWyG8TUV3GvThQtVjLW" Bounds="1512,196,150,31" ShowValueBox="true" isIOBox="true" Value="Dispose">
+          <Pad Id="1r73qM1BFu6BPpLePp3dod" Bounds="1512,196,150,31" ShowValueBox="true" isIOBox="true" Value="Dispose">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -164,7 +164,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="1XcwBB8F3SulVxYi2uVqU3" Bounds="1512,233,400,229" ShowValueBox="true" isIOBox="true" Value="Besides Create and Update, there is one more operation with a color reserved for it: Dispose, whose links are dark red. It is the counterpart to Create and runs exactly once, at the end of a Process node's life: when you delete the node, close the patch, or stop your application. That makes it the place for anything that should be cleaned up before a node is gone, like closing a file or stopping a sound - and if there is nothing to clean up, you simply leave it out.&#xD;&#xA;&#xD;&#xA;In the example below, a small Process called Logger writes &quot;Logger started&quot; to the console in its Create, and &quot;Logger stopped&quot; in its Dispose. Delete the Logger node and watch the console.">
+          <Pad Id="3BnWVrztzVhbXyogPjyeaG" Bounds="1512,233,400,229" ShowValueBox="true" isIOBox="true" Value="Besides Create and Update, there is one more operation with a color reserved for it: Dispose, whose links are dark red. It is the counterpart to Create and runs exactly once, at the end of a Process node's life: when you delete the node, close the patch, or stop your application. That makes it the place for anything that should be cleaned up before a node is gone, like closing a file or stopping a sound - and if there is nothing to clean up, you simply leave it out.&#xD;&#xA;&#xD;&#xA;In the example below, a small Process called Logger writes &quot;Logger started&quot; to the console in its Create, and &quot;Logger stopped&quot; in its Dispose. Delete the Logger node and watch the console.">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -173,7 +173,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="6pNpsTtONgBIgVirErgMv7" Bounds="1512,502,400,82" ShowValueBox="true" isIOBox="true" Value="PATCH, build by hand:&#xD;&#xA;The Logger definition: Create (white) and Dispose (dark red), each writing its message to the console. In the Application: one Logger placed, annotated &quot;Delete the Logger and watch the console.&quot;">
+          <Pad Id="0JFbdw4pK73ccBIumhFcPJ" Bounds="1512,502,400,82" ShowValueBox="true" isIOBox="true" Value="PATCH, build by hand:&#xD;&#xA;The Logger definition: Create (white) and Dispose (dark red), each writing its message to the console. In the Application: one Logger placed, annotated &quot;Delete the Logger and watch the console.&quot;">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -182,10 +182,10 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Overlay Id="4KSDJYQ8NBYFSHyIy5kkX8" Bounds="1520,626,425,108">
+          <Overlay Id="4vzMiQw0x4NcNz5jqxwqLb" Bounds="1520,626,425,108">
             <p:ColorIndex p:Type="Int32">10</p:ColorIndex>
           </Overlay>
-          <Pad Id="5Hsyb6kSHgsDSATPY6IaXK" Bounds="1521,644,216,25" ShowValueBox="true" isIOBox="true" Value="Other Resources">
+          <Pad Id="36KmXxLdnXlhodMOIMJzir" Bounds="1521,644,216,25" ShowValueBox="true" isIOBox="true" Value="Other Resources">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -194,7 +194,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="4h93wipXguLuucB4Ryiy8d" Bounds="1521,675,209,19" ShowValueBox="true" isIOBox="true" Value="The Gray Book on Operations">
+          <Pad Id="6xObDBVTYoxPwCIsedqiS4" Bounds="1521,675,209,19" ShowValueBox="true" isIOBox="true" Value="The Gray Book on Operations">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -203,7 +203,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="4BIaSr8eWBfxG4XdXsterb" Bounds="1521,694,408,19" ShowValueBox="true" isIOBox="true" Value="https://thegraybook.vvvv.org/reference/language/operations.html">
+          <Pad Id="3vIexFVE6IP3RBWMNSzF2E" Bounds="1521,694,408,19" ShowValueBox="true" isIOBox="true" Value="https://thegraybook.vvvv.org/reference/language/operations.html">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -213,18 +213,18 @@
             </p:ValueBoxSettings>
           </Pad>
         </Canvas>
-        <Patch Id="3osgXbxtHhfNvnD5EYdoIr" Name="Create" />
-        <Patch Id="41ifpYOTftasjF587gifFZ" Name="Update" />
-        <ProcessDefinition Id="5VJohcRPH676Y3u9DUgGOq">
-          <Fragment Id="6QcTJAXKwQlwOe7BvTIlez" Patch="3osgXbxtHhfNvnD5EYdoIr" Enabled="true" />
-          <Fragment Id="0oJsQzsFm8VpdoO9iA4xbb" Patch="41ifpYOTftasjF587gifFZ" Enabled="true" />
+        <Patch Id="0KjXQo6sbjCOVpWUZCpOal" Name="Create" />
+        <Patch Id="6xT2hVUSAk90z7Jjq0wsw5" Name="Update" />
+        <ProcessDefinition Id="1uNAHUxMwS7S6RQYRivv29">
+          <Fragment Id="4VsD4VT0rFukYiNm5RWGYc" Patch="0KjXQo6sbjCOVpWUZCpOal" Enabled="true" />
+          <Fragment Id="3co45CVqqmSx4bt997KaEj" Patch="6xT2hVUSAk90z7Jjq0wsw5" Enabled="true" />
         </ProcessDefinition>
       </Patch>
     </Node>
   </Patch>
-  <NugetDependency Id="7HfTiQ8nGmSxkg6vx2qa3e" Location="VL.Stride" />
-  <NugetDependency Id="0IacCkKRQmRFiS2GhHx8sm" Location="VL.Skia" />
-  <DocumentDependency Id="53FoV8uXNTknWwW4wleiMN" Location="../../include/Nodes.vl" />
-  <DocumentDependency Id="3yKH4NlxfKbBExJPLXAmh9" Location="../../VL.TheBigBang.vl" />
-  <NugetDependency Id="5MfXCamobQDwut1mxb0bwM" Location="VL.Stride.TextureFX" />
+  <NugetDependency Id="5X9VCQDygEdmsYx0tdtWu5" Location="VL.Stride" />
+  <NugetDependency Id="4nYt8htA2nrNdx2D8dprkI" Location="VL.Skia" />
+  <DocumentDependency Id="0F2s7oDQN5qvlGrEOU6sVw" Location="../../include/Nodes.vl" />
+  <DocumentDependency Id="3mUqsH0vIDDTuikTmLDcg6" Location="../../VL.TheBigBang.vl" />
+  <NugetDependency Id="723tfcbYVOin7CMljp1tkW" Location="VL.Stride.TextureFX" />
 </Document>

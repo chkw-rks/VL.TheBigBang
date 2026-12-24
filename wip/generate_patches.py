@@ -8,11 +8,11 @@ A draft is a chapter when its first line reads "# Chapter NN — Title". Then:
 "**Patch:** <description>", "## Other Resources" with "- [title](url)" lines,
 and "## Notes" (or "**Notes**"), after which nothing is read.
 
-A chapter document that already holds nodes or links is skipped unless --force
-is given. Moving a chapter into help/<Part>/ means dropping one "../" from its
-two DocumentDependency paths.
+With --into-help the documents go straight into the part's folder in help/,
+found by the chapters already there. An existing document keeps its Id; one
+that already holds nodes or links is skipped unless --force is given.
 
-Run:  python3 generate_patches.py [--part part-v] [--force] [chapter numbers...]
+Run:  python3 generate_patches.py [--part part-v] [--into-help] [--force] [chapter numbers...]
 """
 
 import argparse
@@ -328,7 +328,7 @@ def layout(chapter):
 def file_name(chapter) -> str:
     title = re.sub(r"\s*&\s*", " and ", chapter["title"])
     title = re.sub(r'[<>"/\\|?*]', "", re.sub(r"\s*:\s*", " - ", title)).strip(" .")
-    return f"Explanation {chapter['num']}. {title}.vl"
+    return f"Explanation {chapter['num']:02d}. {title}.vl"
 
 
 def holds_patch_work(text: str) -> bool:
@@ -339,15 +339,15 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("chapters", nargs="*", type=int)
     ap.add_argument("--part", default="part-v")
+    ap.add_argument("--into-help", action="store_true")
     ap.add_argument("--force", action="store_true")
     args = ap.parse_args()
 
     drafts = WIP / args.part
     if not drafts.is_dir():
         sys.exit(f"No drafts folder {drafts}")
-    outdir = drafts / "patches"
 
-    found = {}
+    found, chapters = {}, []
     for path in sorted(drafts.glob("*.md")):
         chapter, warnings = parse_draft(path)
         if chapter is None:
@@ -357,11 +357,28 @@ def main():
             print(f"  skipped {path.name}: chapter {chapter['num']} is already in {found[chapter['num']]}")
             continue
         found[chapter["num"]] = path.name
+        chapters.append((path, chapter, warnings))
+
+    if args.into_help:
+        folders = {doc.parent for num in found
+                   for doc in (REPO / "help").glob(f"*/Explanation {num:02d}. *.vl")}
+        if len(folders) != 1:
+            names = ", ".join(sorted(f.name for f in folders)) or "none"
+            sys.exit(f"No single help folder holds the chapters of {args.part} (found: {names})")
+        outdir = folders.pop()
+    else:
+        outdir = drafts / "patches"
+
+    for path, chapter, warnings in chapters:
         if args.chapters and chapter["num"] not in args.chapters:
             continue
 
         outdir.mkdir(exist_ok=True)
         target = outdir / file_name(chapter)
+        namesakes = [d for d in outdir.glob(f"Explanation {chapter['num']:02d}. *.vl") if d != target]
+        if namesakes:
+            print(f"  skipped {target.name}: {namesakes[0].name} has the same number, rename it first")
+            continue
         doc_id = new_id()
         if target.exists():
             existing = target.read_text(encoding="utf-8-sig")
