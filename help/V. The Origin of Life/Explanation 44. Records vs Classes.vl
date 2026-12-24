@@ -1,16 +1,16 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Document xmlns:p="property" xmlns:r="reflection" Id="SICueCKESubLUVuoQefdXt" LanguageVersion="2026.8.0" Version="0.128">
-  <NugetDependency Id="1mLV4p2FIThKvabhlRhqf7" Location="VL.CoreLib" />
-  <Patch Id="72HWYVAuSHAASh98sBBS92">
-    <Canvas Id="6cGZoVNJovNNUK4qnZyKR1" DefaultCategory="Main" BordersChecked="false" CanvasType="FullCategory" />
-    <Node Name="Application" Bounds="100,100" Id="1CV6I1rong7zT2MVAwVIba">
+  <NugetDependency Id="2jamrCHikLjSVeLE168igM" Location="VL.CoreLib" />
+  <Patch Id="2OjZ4c6iF4SLYjgly8NCaS">
+    <Canvas Id="5Ig4df3EH1SPAT42km5Uq2" DefaultCategory="Main" BordersChecked="false" CanvasType="FullCategory" />
+    <Node Name="Application" Bounds="100,100" Id="0PiPr42AGAwQBS76bN4XLB">
       <p:NodeReference>
         <Choice Kind="ContainerDefinition" Name="Process" />
         <CategoryReference Kind="Category" Name="Primitive" />
       </p:NodeReference>
-      <Patch Id="7UU1TWzyVL8cVwrtGuJBqT">
-        <Canvas Id="3wnuVOqQSaeDjuc7ItbfvM" CanvasType="Group">
-          <Pad Id="3beSc0mGY9NFNNxrRpQNQP" Bounds="72,113,378,46" ShowValueBox="true" isIOBox="true" Value="44. Records vs Classes">
+      <Patch Id="0TQq2V2tfRH61Ah9mviYFu">
+        <Canvas Id="6lWfWacao6bVUrQAqf35H7" CanvasType="Group">
+          <Pad Id="4Wd1vp3HgCGUdk61J12JSP" Bounds="72,113,378,46" ShowValueBox="true" isIOBox="true" Value="44. Records vs Classes">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -19,7 +19,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="3LkXe8xbOoY9I1wciFpbCD" Bounds="72,86,325,25" ShowValueBox="true" isIOBox="true" Value="VL.TheBigBang">
+          <Pad Id="3UZTuy5nzbelQRUtxNMLUH" Bounds="72,86,325,25" ShowValueBox="true" isIOBox="true" Value="VL.TheBigBang">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -29,7 +29,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="5WyA7o2eIXrz0SrIeuaWed" Bounds="552,86,66,15" ShowValueBox="true" isIOBox="true" Value="Made by chk">
+          <Pad Id="70nlzIKyF2cmnZRTK8aZTQ" Bounds="552,86,66,15" ShowValueBox="true" isIOBox="true" Value="Made by chk">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -38,25 +38,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="4bBWDo4uZFxDdeN1eDniuu" Bounds="617,86,140,19" ShowValueBox="true" isIOBox="true" Value="https://www.3e8.studio">
-            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
-              <Choice Kind="TypeFlag" Name="String" />
-            </p:TypeAnnotation>
-            <p:ValueBoxSettings>
-              <p:fontsize p:Type="Int32">7</p:fontsize>
-              <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Link</p:stringtype>
-            </p:ValueBoxSettings>
-          </Pad>
-          <Pad Id="37oShzRt6tfLPs0DXAjPHb" Bounds="792,86,369,15" ShowValueBox="true" isIOBox="true" Value="If you find this material helpful, please consider supporting its development via">
-            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
-              <Choice Kind="TypeFlag" Name="String" />
-            </p:TypeAnnotation>
-            <p:ValueBoxSettings>
-              <p:fontsize p:Type="Int32">7</p:fontsize>
-              <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
-            </p:ValueBoxSettings>
-          </Pad>
-          <Pad Id="4PXNU5PHrKlv1ikVqb5iXP" Bounds="1160,86,140,19" ShowValueBox="true" isIOBox="true" Value="https://www.ko-fi.com/chk">
+          <Pad Id="5qzmXVUOrRUNMNpQaJdtCw" Bounds="617,86,140,19" ShowValueBox="true" isIOBox="true" Value="https://www.3e8.studio">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -65,7 +47,25 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Link</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="4H8l0tkNwJHzcvUKiEUcxg" Bounds="72,196,400,443" ShowValueBox="true" isIOBox="true" Value="This chapter shows you a few examples in which the choice between a Record and a Class matters. But first, let's review when you need a custom data type at all. Whenever you want to tidy up your patch, use the same functionality in several places, or split your application into several documents, a Process node does the job just fine, and you don't even have to care what kind of data type it is underneath, since the Process decides that for itself. It only reaches its limits in the two use cases: once you want to bundle properties so they travel through your patch as one, or create and destroy objects while your patch is running. That is where Records and Classes come in.&#xD;&#xA;&#xD;&#xA;As you already know, immutable data is the default in vvvv - but in fact, in most cases it doesn't really matter which of the two you pick. Bundling a Position and a Size, or creating and destroying Things at runtime, works just as well with a Class as with a Record. Still, it is generally a good idea to stay with the Record and follow the default. The choice starts to matter once you need something only one of them offers, and that comes down to three key differences.&#xD;&#xA;">
+          <Pad Id="7ApMV8wLp9N8SaN2eVNIW4" Bounds="792,86,369,15" ShowValueBox="true" isIOBox="true" Value="If you find this material helpful, please consider supporting its development via">
+            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
+              <Choice Kind="TypeFlag" Name="String" />
+            </p:TypeAnnotation>
+            <p:ValueBoxSettings>
+              <p:fontsize p:Type="Int32">7</p:fontsize>
+              <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
+            </p:ValueBoxSettings>
+          </Pad>
+          <Pad Id="5A9nrfoghWKC6UQKBnIPp2" Bounds="1160,86,140,19" ShowValueBox="true" isIOBox="true" Value="https://www.ko-fi.com/chk">
+            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
+              <Choice Kind="TypeFlag" Name="String" />
+            </p:TypeAnnotation>
+            <p:ValueBoxSettings>
+              <p:fontsize p:Type="Int32">7</p:fontsize>
+              <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Link</p:stringtype>
+            </p:ValueBoxSettings>
+          </Pad>
+          <Pad Id="6kbACzOpHeRwDfX5o51nec" Bounds="72,196,400,405" ShowValueBox="true" isIOBox="true" Value="This chapter shows you a few examples in which the choice between a Record and a Class matters. But first, let's review when you need a custom data type at all. Whenever you want to tidy up your patch, use the same functionality in several places, or split your application into several documents, a Process node does the job just fine, and you don't even have to care what kind of data type it is underneath, since the Process decides that for itself. It only reaches its limits in the two use cases: once you want to bundle properties so they travel through your patch as one, or create and destroy objects while your patch is running. That is where Records and Classes come in.&#xD;&#xA;&#xD;&#xA;As you already know, immutable data is the default in vvvv - but in fact, in most cases it doesn't really matter which of the two you pick. Bundling a Position and a Size, or creating and destroying Things at runtime, works just as well with a Class as with a Record. Still, it is generally a good idea to stay with the Record and follow the default. The choice starts to matter once you need something only one of them offers, and that comes down to three key differences.">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -74,7 +74,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="3cpHbqNzyFIpVTo2Dnw2LG" Bounds="72,679,227,31" ShowValueBox="true" isIOBox="true" Value="Detecting Changes">
+          <Pad Id="27igUYS6YARcKIy2rNIi2W" Bounds="72,641,227,31" ShowValueBox="true" isIOBox="true" Value="Detecting Changes">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -83,7 +83,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="42gzbh5THxvKlsTQGM6MZI" Bounds="72,716,400,348" ShowValueBox="true" isIOBox="true" Value="With immutable data, you can always tell whether something has changed. The Changed node from the chapter about Triggers and Flops works with Floats, Vector2s and Spreads alike, because they are all immutable: every change gives you a new value, and Changed fires whenever that value differs from the one in the frame before. As Records are immutable as well, they work the same way: a change to any of their properties gives you a new Record underneath, so Changed detects every change to the Thing too.&#xD;&#xA;&#xD;&#xA;A Class, on the other hand, is mutable, so a change to any of its properties happens inside the very same instance. As a link carrying a Class only carries a reference to that instance, Changed receives the same reference even when the properties of the Class change. So with the MutableThing, Changed stays silent: as far as it can tell, nothing has happened at all.&#xD;&#xA;">
+          <Pad Id="6RwHbn3GFuHEkQHWY9liTO" Bounds="72,678,400,310" ShowValueBox="true" isIOBox="true" Value="With immutable data, you can always tell whether something has changed. The Changed node from the chapter about Triggers and Flops works with Floats, Vector2s and Spreads alike, because they are all immutable: every change gives you a new value, and Changed fires whenever that value differs from the one in the frame before. As Records are immutable as well, they work the same way: a change to any of their properties gives you a new Record underneath, so Changed detects every change to the Thing too.&#xD;&#xA;&#xD;&#xA;A Class, on the other hand, is mutable, so a change to any of its properties happens inside the very same instance. As a link carrying a Class only carries a reference to that instance, Changed receives the same reference even when the properties of the Class change. So with the MutableThing, Changed stays silent: as far as it can tell, nothing has happened at all.">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -92,7 +92,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="3sKxJBNs28GYD0DxlcRQH4" Bounds="72,1104,400,158" ShowValueBox="true" isIOBox="true" Value="PATCH, build by hand:&#xD;&#xA;Left: the Thing in its pad (placed twice), SetSize driven by triggerable nodes in the patch, the Thing branched into Changed, which flashes a Toggle on every change. Right: the MutableThing in its pad (placed once), SetSize driven the same way, branched into Changed, which never fires. Annotated: &quot;fires on every change&quot; / &quot;same instance, nothing changed as far as Changed can tell&quot;.">
+          <Pad Id="412JZQLUd2RlqjQmYTLEYw" Bounds="72,1028,400,158" ShowValueBox="true" isIOBox="true" Value="PATCH, build by hand:&#xD;&#xA;Left: the Thing in its pad (placed twice), SetSize driven by triggerable nodes in the patch, the Thing branched into Changed, which flashes a Toggle on every change. Right: the MutableThing in its pad (placed once), SetSize driven the same way, branched into Changed, which never fires. Annotated: &quot;fires on every change&quot; / &quot;same instance, nothing changed as far as Changed can tell&quot;.">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -101,7 +101,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="4Gj0BxUsffVbYwPr8uW1jW" Bounds="552,196,183,31" ShowValueBox="true" isIOBox="true" Value="Undo and Redo">
+          <Pad Id="5MsRv6QHH8qrWD7vxMGX9a" Bounds="552,196,183,31" ShowValueBox="true" isIOBox="true" Value="Undo and Redo">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -110,7 +110,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="4gIL8VBWcJYGt197jt9TRF" Bounds="552,233,400,215" ShowValueBox="true" isIOBox="true" Value="For the same reason, immutable data allows you to implement undo and redo. As every change to a Record hands you a new one with the change applied, while the one before stays as it was, you can store every state of the Thing, and the Undo node is already set up for exactly that: push the Thing into it whenever it changes, and Undo and Redo take you back and forth between the stored states. With the MutableThing, however, every push stores a reference to the very same instance you keep changing, so whichever step you go back to, it shows the latest Size.&#xD;&#xA;">
+          <Pad Id="6tF72jUZAj6XGwdY0P8FEM" Bounds="552,233,400,177" ShowValueBox="true" isIOBox="true" Value="For the same reason, immutable data allows you to implement undo and redo. As every change to a Record hands you a new one with the change applied, while the one before stays as it was, you can store every state of the Thing, and the Undo node is already set up for exactly that: push the Thing into it whenever it changes, and Undo and Redo take you back and forth between the stored states. With the MutableThing, however, every push stores a reference to the very same instance you keep changing, so whichever step you go back to, it shows the latest Size.">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -119,7 +119,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="57JQTyC40p3BpM65wOiTjt" Bounds="552,488,400,120" ShowValueBox="true" isIOBox="true" Value="PATCH, build by hand:&#xD;&#xA;Left: the Thing in its pad, SetSize from an IOBox on a Bang, the same Bang pushing the Thing into an Undo node; Undo and Redo on Bangs, Split after Result showing the Size of the current step. Right: the same with the MutableThing; Result always shows the latest Size.">
+          <Pad Id="6oIYaKLYbUnvFmzizBPhHL" Bounds="552,450,400,120" ShowValueBox="true" isIOBox="true" Value="PATCH, build by hand:&#xD;&#xA;Left: the Thing in its pad, SetSize from an IOBox on a Bang, the same Bang pushing the Thing into an Undo node; Undo and Redo on Bangs, Split after Result showing the Size of the current step. Right: the same with the MutableThing; Result always shows the latest Size.">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -128,7 +128,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="0fulePCB71saUUx0QbxZMy" Bounds="1032,196,304,31" ShowValueBox="true" isIOBox="true" Value="Changing from Downstream">
+          <Pad Id="1jOvgD6kNdqndzbHyiMIYD" Bounds="1032,196,304,31" ShowValueBox="true" isIOBox="true" Value="Changing from Downstream">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -137,7 +137,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="67rwk7BZPlYY0t15ZK10Xq" Bounds="1032,233,400,348" ShowValueBox="true" isIOBox="true" Value="Every change to a Record has to pass through the one chain between its two pads. So if one part of your patch changes the Thing's Position and another one its Size, both have to be routed into that chain - even if they sit far apart, or are deeply nested inside Process nodes. Mutable data offers an alternative here: the MutableThing can simply be changed wherever you need it, and wherever else you read it, you see the change.&#xD;&#xA;&#xD;&#xA;This saves you a lot of wiring, especially in larger applications. But keep in mind that when several places change the same instance within one frame, your patch doesn't show you in which order that happens: if two of them change the same property, you can't see which one wins. With a Record, the chain between the two pads shows you exactly where and in which order your data changes, which makes it easier to follow.&#xD;&#xA;">
+          <Pad Id="6y22kTnbiMSCRlffCKwqqA" Bounds="1032,233,400,310" ShowValueBox="true" isIOBox="true" Value="Every change to a Record has to pass through the one chain between its two pads. So if one part of your patch changes the Thing's Position and another one its Size, both have to be routed into that chain - even if they sit far apart, or are deeply nested inside Process nodes. Mutable data offers an alternative here: the MutableThing can simply be changed wherever you need it, and wherever else you read it, you see the change.&#xD;&#xA;&#xD;&#xA;This saves you a lot of wiring, especially in larger applications. But keep in mind that when several places change the same instance within one frame, your patch doesn't show you in which order that happens: if two of them change the same property, you can't see which one wins. With a Record, the chain between the two pads shows you exactly where and in which order your data changes, which makes it easier to follow.">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -146,7 +146,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="4nAEtlS1AUvb2TG2aljzTh" Bounds="1032,621,400,139" ShowValueBox="true" isIOBox="true" Value="PATCH, build by hand:&#xD;&#xA;Left: the Thing's pad placed twice, SetPosition and SetSize (each on its own Bang) chained between the pads. Right: the MutableThing's pad placed once, read in two places far apart in the patch, SetPosition on one Bang here, SetSize on another Bang there, nothing stored back. IOBoxes on both sides showing Position and Size.">
+          <Pad Id="4qSGqWjFNp3TJl7kqHQKNU" Bounds="1032,583,400,139" ShowValueBox="true" isIOBox="true" Value="PATCH, build by hand:&#xD;&#xA;Left: the Thing's pad placed twice, SetPosition and SetSize (each on its own Bang) chained between the pads. Right: the MutableThing's pad placed once, read in two places far apart in the patch, SetPosition on one Bang here, SetSize on another Bang there, nothing stored back. IOBoxes on both sides showing Position and Size.">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -155,7 +155,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="1fokNb3VtfhHHJFkkzrdk3" Bounds="1512,196,271,31" ShowValueBox="true" isIOBox="true" Value="A Word on Performance">
+          <Pad Id="5a4YNvofpyOnWUzy5z2Xv5" Bounds="1512,196,271,31" ShowValueBox="true" isIOBox="true" Value="A Word on Performance">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -164,7 +164,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="0yI2pKtOFiabBeKsBy38ZR" Bounds="1512,233,400,405" ShowValueBox="true" isIOBox="true" Value="Mutable data has a reputation for being faster, since it changes in place instead of giving you a new one with every change. But for your own types, the difference is hardly noticeable, and staying with immutable data costs you next to nothing.&#xD;&#xA;&#xD;&#xA;Once you are dealing with large datasets, the collection holding your data is a different story. Like most of the standard types in vvvv, a Spread is immutable, so every object you add or remove gives you a new Spread with the change applied, and with thousands of objects, that can add up quickly. A mutable collection, on the other hand, simply changes in place, however many objects it holds.&#xD;&#xA;&#xD;&#xA;Mutable collections like SpreadBuilder and MutableDictionary, the counterparts to the immutable collections you already know, are an advanced topic, though, and will be added to this tutorial later on - along with other developer-centered topics like interfaces, delegates and reactive programming.&#xD;&#xA;">
+          <Pad Id="6uWXXtGYQTyxRdv313jfNC" Bounds="1512,233,400,348" ShowValueBox="true" isIOBox="true" Value="Mutable data has a reputation for being faster, since it changes in place instead of giving you a new one with every change. But for your own types, the difference is hardly noticeable, and staying with immutable data costs you next to nothing.&#xD;&#xA;&#xD;&#xA;Once you are dealing with large datasets, the collection holding your data is a different story. Like most of the standard types in vvvv, a Spread is immutable, so every object you add or remove gives you a new Spread with the change applied, and with thousands of objects, that can add up quickly. A mutable collection, on the other hand, simply changes in place, however many objects it holds.&#xD;&#xA;&#xD;&#xA;Mutable collections like SpreadBuilder and MutableDictionary, the counterparts to the immutable collections you already know, are an advanced topic, though, and will be added to this tutorial later on - along with other developer-centered topics like interfaces, delegates and reactive programming.">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -173,7 +173,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="7YOOY3D0ZDuXsKob9xjRzx" Bounds="1521,698,216,25" ShowValueBox="true" isIOBox="true" Value="Other Resources">
+          <Pad Id="6oUWVocd1IGRKofopJa2Iu" Bounds="1521,641,216,25" ShowValueBox="true" isIOBox="true" Value="Other Resources">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -182,7 +182,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="4K6cirRf648yOGLFN0YZu3" Bounds="1521,729,412,19" ShowValueBox="true" isIOBox="true" Value="Mutability in vvvv Gamma - full tutorial series by TobyK">
+          <Pad Id="2GAZocPPSyjn8C3S54s6xW" Bounds="1521,672,412,19" ShowValueBox="true" isIOBox="true" Value="Mutability in vvvv Gamma - full tutorial series by TobyK">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -191,7 +191,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="4Na7B7C7SzrHXDuPDjvgvg" Bounds="1521,748,198,19" ShowValueBox="true" isIOBox="true" Value="https://youtu.be/zGufG64WSF4">
+          <Pad Id="1v91D43srgGwIQ08q57KkH" Bounds="1521,691,198,19" ShowValueBox="true" isIOBox="true" Value="https://youtu.be/zGufG64WSF4">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -200,7 +200,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Link</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="0fH2CI0LyCvoQBbeedJwbR" Bounds="1521,779,321,19" ShowValueBox="true" isIOBox="true" Value="When to pick a Process, a Record or a Class">
+          <Pad Id="68uSxCwc0G1N2BDTkO59ab" Bounds="1521,722,321,19" ShowValueBox="true" isIOBox="true" Value="When to pick a Process, a Record or a Class">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -209,7 +209,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="4enfAIvXebvGtybXh5gM4c" Bounds="1521,798,468,19" ShowValueBox="true" isIOBox="true" Value="https://forum.vvvv.org/t/when-to-pick-a-process-a-record-or-a-class/21624">
+          <Pad Id="5b01MFYZPWecqmqyuMk8xI" Bounds="1521,741,468,19" ShowValueBox="true" isIOBox="true" Value="https://forum.vvvv.org/t/when-to-pick-a-process-a-record-or-a-class/21624">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -219,18 +219,18 @@
             </p:ValueBoxSettings>
           </Pad>
         </Canvas>
-        <Patch Id="4C3Dcg0bbWo6Uy6sdh8USo" Name="Create" />
-        <Patch Id="4kNJHvNkOUaFCcIWVfPftU" Name="Update" />
-        <ProcessDefinition Id="6UBZIwyuAatbrTLbsqt4CE">
-          <Fragment Id="4omqdN3y8PK7KCfUaV1tRS" Patch="4C3Dcg0bbWo6Uy6sdh8USo" Enabled="true" />
-          <Fragment Id="6dyLBgLze1Dw7oz6cj1Tc8" Patch="4kNJHvNkOUaFCcIWVfPftU" Enabled="true" />
+        <Patch Id="0pKcJ5JJX6bfNfv8MRSGyq" Name="Create" />
+        <Patch Id="7gTFdvcV06bBTLyMnDc6Fy" Name="Update" />
+        <ProcessDefinition Id="2g6dcd1P7ZLEeWCI8hKXLT">
+          <Fragment Id="547UqllkvCewXd8H8fc7CN" Patch="0pKcJ5JJX6bfNfv8MRSGyq" Enabled="true" />
+          <Fragment Id="3v6AixTmPxa9PaoPdhA4bv" Patch="7gTFdvcV06bBTLyMnDc6Fy" Enabled="true" />
         </ProcessDefinition>
       </Patch>
     </Node>
   </Patch>
-  <NugetDependency Id="0amA1FR0c2Le3UctmlBygn" Location="VL.Stride" />
-  <NugetDependency Id="4Cn0OCeKCYIjxoAAV4AShl" Location="VL.Skia" />
-  <DocumentDependency Id="7ErA9oU5OiMZlXu26RsXcN" Location="../../include/Nodes.vl" />
-  <DocumentDependency Id="3xKJqKXVHTxM5Vj6QHl8du" Location="../../VL.TheBigBang.vl" />
-  <NugetDependency Id="74BnZFWcKJhn3Q94Qtyxau" Location="VL.Stride.TextureFX" />
+  <NugetDependency Id="6vnMe18ymFubj4Rirj96VN" Location="VL.Stride" />
+  <NugetDependency Id="5SN9nD9NVls71mYSHsABld" Location="VL.Skia" />
+  <DocumentDependency Id="2udWEBYCOo4bJaVWOniMs7" Location="../../include/Nodes.vl" />
+  <DocumentDependency Id="4qKHcconNwOwDOycANOofB" Location="../../VL.TheBigBang.vl" />
+  <NugetDependency Id="5WDIKVEZ29BVPDZdbhWemA" Location="VL.Stride.TextureFX" />
 </Document>

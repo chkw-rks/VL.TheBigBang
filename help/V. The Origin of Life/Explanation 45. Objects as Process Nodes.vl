@@ -1,16 +1,16 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Document xmlns:p="property" xmlns:r="reflection" Id="CPlXolgxlBjO7FWvrsYbvl" LanguageVersion="2026.8.0" Version="0.128">
-  <NugetDependency Id="1pVvHiyRuu5nHrwhhZeSCs" Location="VL.CoreLib" />
-  <Patch Id="2Ra7B1aIdb48D2lT0wyeiH">
-    <Canvas Id="4Xowqc9n7XN3Cwznqx55At" DefaultCategory="Main" BordersChecked="false" CanvasType="FullCategory" />
-    <Node Name="Application" Bounds="100,100" Id="1JVtsFsUwyPtsfXapbsraY">
+  <NugetDependency Id="5hZWGKAc70zQKh1j98DPxz" Location="VL.CoreLib" />
+  <Patch Id="4d5Eaica5mICJoAvARbAG9">
+    <Canvas Id="1KejO0C70nIw818LP8VGEw" DefaultCategory="Main" BordersChecked="false" CanvasType="FullCategory" />
+    <Node Name="Application" Bounds="100,100" Id="0IhvD68Yfy187doEKDYnVb">
       <p:NodeReference>
         <Choice Kind="ContainerDefinition" Name="Process" />
         <CategoryReference Kind="Category" Name="Primitive" />
       </p:NodeReference>
-      <Patch Id="0rDokhiEfQbJObJUdhlaQX">
-        <Canvas Id="34AhNshIDYzxYZGbXg3isR" CanvasType="Group">
-          <Pad Id="3vLWcaGk2Fb5cd3ir1YEji" Bounds="72,113,482,46" ShowValueBox="true" isIOBox="true" Value="45. Objects as Process Nodes">
+      <Patch Id="0mERKRNO3G3EfnKpBIvZjM">
+        <Canvas Id="4KpM3vvdiv1QYXvsZWZqS7" CanvasType="Group">
+          <Pad Id="3plPX04BgKJSsTbfqkcrlY" Bounds="72,113,482,46" ShowValueBox="true" isIOBox="true" Value="45. Objects as Process Nodes">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -19,7 +19,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="0N7pFeNKOXNQP1ms9CMRak" Bounds="72,86,325,25" ShowValueBox="true" isIOBox="true" Value="VL.TheBigBang">
+          <Pad Id="6XfOshfvSkQXNZ3TVyvbc3" Bounds="72,86,325,25" ShowValueBox="true" isIOBox="true" Value="VL.TheBigBang">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -29,7 +29,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="4qvDjLJbMDgnhHjd7zCORy" Bounds="552,86,66,15" ShowValueBox="true" isIOBox="true" Value="Made by chk">
+          <Pad Id="1Zro7FKTf6p3of6dqMWi2k" Bounds="552,86,66,15" ShowValueBox="true" isIOBox="true" Value="Made by chk">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -38,25 +38,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="2W5YAytuKj3xfARh5ExUDs" Bounds="617,86,140,19" ShowValueBox="true" isIOBox="true" Value="https://www.3e8.studio">
-            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
-              <Choice Kind="TypeFlag" Name="String" />
-            </p:TypeAnnotation>
-            <p:ValueBoxSettings>
-              <p:fontsize p:Type="Int32">7</p:fontsize>
-              <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Link</p:stringtype>
-            </p:ValueBoxSettings>
-          </Pad>
-          <Pad Id="0k9mBtjfzxVPaM75XlLqPH" Bounds="792,86,369,15" ShowValueBox="true" isIOBox="true" Value="If you find this material helpful, please consider supporting its development via">
-            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
-              <Choice Kind="TypeFlag" Name="String" />
-            </p:TypeAnnotation>
-            <p:ValueBoxSettings>
-              <p:fontsize p:Type="Int32">7</p:fontsize>
-              <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
-            </p:ValueBoxSettings>
-          </Pad>
-          <Pad Id="4yyKuLIKgRWlBvubmecYcq" Bounds="1160,86,140,19" ShowValueBox="true" isIOBox="true" Value="https://www.ko-fi.com/chk">
+          <Pad Id="1QbFbftlZ1XnUkp8lhQ1OC" Bounds="617,86,140,19" ShowValueBox="true" isIOBox="true" Value="https://www.3e8.studio">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -65,7 +47,25 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Link</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="4OWKCh3yVr7qzf000T29fB" Bounds="72,196,400,120" ShowValueBox="true" isIOBox="true" Value="In the chapter about Object-Oriented Patching you learned that your Process nodes have been objects all along. In this last chapter of the part, it works the other way round, and your own Records and Classes become Process nodes.&#xD;&#xA;">
+          <Pad Id="65OaMo0Rz5ZywKjeWR4xTJ" Bounds="792,86,369,15" ShowValueBox="true" isIOBox="true" Value="If you find this material helpful, please consider supporting its development via">
+            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
+              <Choice Kind="TypeFlag" Name="String" />
+            </p:TypeAnnotation>
+            <p:ValueBoxSettings>
+              <p:fontsize p:Type="Int32">7</p:fontsize>
+              <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
+            </p:ValueBoxSettings>
+          </Pad>
+          <Pad Id="2CjZdJflbpvVqfBGoAQjEn" Bounds="1160,86,140,19" ShowValueBox="true" isIOBox="true" Value="https://www.ko-fi.com/chk">
+            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
+              <Choice Kind="TypeFlag" Name="String" />
+            </p:TypeAnnotation>
+            <p:ValueBoxSettings>
+              <p:fontsize p:Type="Int32">7</p:fontsize>
+              <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Link</p:stringtype>
+            </p:ValueBoxSettings>
+          </Pad>
+          <Pad Id="5CSfAozZ2Pc5xCM1q8XOIK" Bounds="72,196,400,82" ShowValueBox="true" isIOBox="true" Value="In the chapter about Object-Oriented Patching you learned that your Process nodes have been objects all along. In this last chapter of the part, it works the other way round, and your own Records and Classes become Process nodes.">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -74,7 +74,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="1ucFYff3BguWdQvJMJVzE2" Bounds="72,356,337,31" ShowValueBox="true" isIOBox="true" Value="Operations on Process Nodes">
+          <Pad Id="2Shfwc9nLLcOdF3jwnPhSc" Bounds="72,318,337,31" ShowValueBox="true" isIOBox="true" Value="Operations on Process Nodes">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -83,7 +83,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="5wrga24BbUgi0WcTSDBeM1" Bounds="72,393,400,367" ShowValueBox="true" isIOBox="true" Value="Your Process nodes can have operations of their own as well, and you add them to the type the same way as Split in the chapter about Custom Operations. A Process just offers one more step: activate the operation under &quot;Process Node&quot; in the Patch Explorer, and it is made available right on the placed node itself, as a boolean pin named after it, which runs the operation when it is true.&#xD;&#xA;&#xD;&#xA;In the example below, the ColoredCircle has an operation called Randomize, which sets a new random Position and Size on its pads. Each of the three ColoredCircles has its own Bang on the Randomize pin, and each Bang only changes its own circle: a member operation always works on the state of the object it is called on.&#xD;&#xA;&#xD;&#xA;Note, that Create and Update are already activated under &quot;Process Node&quot; in the ColoredCircle, which is how vvvv knows to call them for you.&#xD;&#xA;">
+          <Pad Id="4yESi81UZ83ZQJOG5PUO7L" Bounds="72,355,400,348" ShowValueBox="true" isIOBox="true" Value="Your Process nodes can have operations of their own as well, and you add them to the type the same way as Split in the chapter about Custom Operations. A Process just offers one more step: activate the operation under &quot;Process Node&quot; in the Patch Explorer, and it is made available right on the placed node itself, as a boolean pin named after it, which runs the operation when it is true.&#xD;&#xA;&#xD;&#xA;In the example below, the ColoredCircle has an operation called Randomize, which sets a new random Position and Size on its pads. Each of the three ColoredCircles has its own Bang on the Randomize pin, and each Bang only changes its own circle: a member operation always works on the state of the object it is called on.&#xD;&#xA;&#xD;&#xA;Note, that Create and Update are already activated under &quot;Process Node&quot; in the ColoredCircle, which is how vvvv knows to call them for you.">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -92,7 +92,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="7GuBqhZvvaAiptPnRNPcLx" Bounds="72,800,400,139" ShowValueBox="true" isIOBox="true" Value="PATCH, build by hand:&#xD;&#xA;Three ColoredCircle nodes placed in the Application, each with its own Bang wired to its Randomize pin, all drawn into one renderer. ColoredCircle definition shown alongside: Create (white), Update (gray) and Randomize in its own color, with the Patch Explorer showing Create, Update and Randomize activated under &quot;Process Node&quot;.">
+          <Pad Id="3A0DUdbd3xAjTcYKFZKe1t" Bounds="72,743,400,139" ShowValueBox="true" isIOBox="true" Value="PATCH, build by hand:&#xD;&#xA;Three ColoredCircle nodes placed in the Application, each with its own Bang wired to its Randomize pin, all drawn into one renderer. ColoredCircle definition shown alongside: Create (white), Update (gray) and Randomize in its own color, with the Patch Explorer showing Create, Update and Randomize activated under &quot;Process Node&quot;.">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -101,7 +101,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="5VGxjL8VknuvZqiaCRg7jZ" Bounds="552,196,400,31" ShowValueBox="true" isIOBox="true" Value="Enabling a Data Type as a Process">
+          <Pad Id="4VTt2hV3j3ta85ZILY27DE" Bounds="552,196,400,31" ShowValueBox="true" isIOBox="true" Value="Enabling a Data Type as a Process">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -110,7 +110,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="4FNrLPfCt1VTW12ct4JSrC" Bounds="552,233,400,329" ShowValueBox="true" isIOBox="true" Value="So far, you have used the Thing from the chapter about Records and Immutability as data: you created it, kept it in a pad and placed its Update between the two pads, because nobody calls it for you. But any data type of your own, a Record just as well as a Class, can become a Process node, and it takes the same step as Randomize: activate its operations under &quot;Process Node&quot; in the Patch Explorer, and the Thing can be placed in your patch like any other Process node.&#xD;&#xA;&#xD;&#xA;Placed like that, the node is the Thing itself: vvvv creates it when you place the node, calls its Update every frame and a Dispose, if it has one, when you delete the node, just like with the ColoredCircle or the Logger. In the example below, the Thing drifts all by itself, with no pads and no Update node to place.&#xD;&#xA;">
+          <Pad Id="1UhWD2Fcv4aWsb8oE5y34r" Bounds="552,233,400,272" ShowValueBox="true" isIOBox="true" Value="So far, you have used the Thing from the chapter about Records and Immutability as data: you created it, kept it in a pad and placed its Update between the two pads, because nobody calls it for you. But any data type of your own, a Record just as well as a Class, can become a Process node, and it takes the same step as Randomize: activate its operations under &quot;Process Node&quot; in the Patch Explorer, and the Thing can be placed in your patch like any other Process node.&#xD;&#xA;&#xD;&#xA;Placed like that, the node is the Thing itself: vvvv creates it when you place the node, calls its Update every frame and a Dispose, if it has one, when you delete the node, just like with the ColoredCircle or the Logger. In the example below, the Thing drifts all by itself, with no pads and no Update node to place.">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -119,7 +119,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="2Lu8Tv4CggGE6vcvmKR8iF" Bounds="552,602,400,139" ShowValueBox="true" isIOBox="true" Value="PATCH, build by hand:&#xD;&#xA;The Thing definition with Create, Update, the setter SetPosition and the getter Position activated under &quot;Process Node&quot; in the Patch Explorer. In the Application: the Thing placed as a node, SetPosition's input and Position's output as pins on it, the Position output going into an IOBox that keeps changing.">
+          <Pad Id="5ycJ9cd6JLZqNNbGlxzlOG" Bounds="552,545,400,120" ShowValueBox="true" isIOBox="true" Value="PATCH, build by hand:&#xD;&#xA;The Thing definition with Create, Update, the setter SetPosition and the getter Position activated under &quot;Process Node&quot; in the Patch Explorer. In the Application: the Thing placed as a node, SetPosition's input and Position's output as pins on it, the Position output going into an IOBox that keeps changing.">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -128,7 +128,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="5meUl5AiKUMM4HG4xLhXcb" Bounds="1032,196,238,31" ShowValueBox="true" isIOBox="true" Value="Closing the Circle">
+          <Pad Id="713a5NUqz2CwIpVUX602Ye" Bounds="1032,196,238,31" ShowValueBox="true" isIOBox="true" Value="Closing the Circle">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -137,7 +137,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="0Vz013UuVnKufEHXJuUUTi" Bounds="1032,233,400,272" ShowValueBox="true" isIOBox="true" Value="With a Process node defined as such, you never get to choose whether it is mutable or immutable: it decides that for itself, and whoever places it doesn't have to care. With a Record or a Class enabled as a Process, you get a Process node all the same, but the choice is yours.&#xD;&#xA;&#xD;&#xA;In fact, many of the nodes that come with vvvv are set up exactly like this, because it gives you full control over a Process node. Besides choosing whether it is mutable, you decide which of its operations show up as pins, and you can even give it a State Output, which hands the instance living inside the node on to the rest of your patch, so you can set its properties further downstream if necessary.&#xD;&#xA;">
+          <Pad Id="4dcyJSQ2wblYGaWEl8lo99" Bounds="1032,233,400,253" ShowValueBox="true" isIOBox="true" Value="With a Process node defined as such, you never get to choose whether it is mutable or immutable: it decides that for itself, and whoever places it doesn't have to care. With a Record or a Class enabled as a Process, you get a Process node all the same, but the choice is yours.&#xD;&#xA;&#xD;&#xA;In fact, many of the nodes that come with vvvv are set up exactly like this, because it gives you full control over a Process node. Besides choosing whether it is mutable, you decide which of its operations show up as pins, and you can even give it a State Output, which hands the instance living inside the node on to the rest of your patch, so you can set its properties further downstream if necessary.">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -146,7 +146,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="5ZdlIKPDgDu8P7mykhT21O" Bounds="1032,545,400,63" ShowValueBox="true" isIOBox="true" Value="PATCH, build by hand:&#xD;&#xA;Pending (chk): a Record and/or a Class enabled as a Process with its State Output shown, once tested in vvvv.">
+          <Pad Id="4qAi3RXtdHiljE9OSv8fne" Bounds="1032,526,400,63" ShowValueBox="true" isIOBox="true" Value="PATCH, build by hand:&#xD;&#xA;Pending (chk): a Record and/or a Class enabled as a Process with its State Output shown, once tested in vvvv.">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -155,7 +155,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="2GPqDV7UaomXVFmbiFUagR" Bounds="1512,196,282,31" ShowValueBox="true" isIOBox="true" Value="Looking Back at Part V">
+          <Pad Id="0pMb8iZKQj4Wazw8eKZbze" Bounds="1512,196,282,31" ShowValueBox="true" isIOBox="true" Value="Looking Back at Part V">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -164,7 +164,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="6HvN37oy9jHzcjqJeuMx94" Bounds="1512,233,400,348" ShowValueBox="true" isIOBox="true" Value="Part V started with the insight that your Process nodes have been objects all along, and it ends with objects of your own becoming Process nodes. In between, you defined your own data types, gave them properties and operations, bundled values that belong together and created and destroyed objects while your patch is running. You also learned why Records are immutable and Classes are not, and when to choose which.&#xD;&#xA;&#xD;&#xA;That was a lot to take in, so take your time with it. Process, Record and Class turn out to be one family: all three define objects, and all three can live in your patch as a Process node. They only differ in how much of the work vvvv does for you, and how much of it you decide yourself. From here on, you are no longer just a patcher who uses what vvvv provides, but one who extends it with building blocks of your own.&#xD;&#xA;">
+          <Pad Id="4mxW4Ny74uKch3OYZ5jcT9" Bounds="1512,233,400,291" ShowValueBox="true" isIOBox="true" Value="Part V started with the insight that your Process nodes have been objects all along, and it ends with objects of your own becoming Process nodes. In between, you defined your own data types, gave them properties and operations, bundled values that belong together and created and destroyed objects while your patch is running. You also learned why Records are immutable and Classes are not, and when to choose which.&#xD;&#xA;&#xD;&#xA;That was a lot to take in, so take your time with it. Process, Record and Class turn out to be one family: all three define objects, and all three can live in your patch as a Process node. They only differ in how much of the work vvvv does for you, and how much of it you decide yourself. From here on, you are no longer just a patcher who uses what vvvv provides, but one who extends it with building blocks of your own.">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -173,7 +173,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="5WzholvXgt5PXk5fhX23fD" Bounds="1521,641,216,25" ShowValueBox="true" isIOBox="true" Value="Other Resources">
+          <Pad Id="3XdGBp1XZh82ei7GuFnzJI" Bounds="1521,584,216,25" ShowValueBox="true" isIOBox="true" Value="Other Resources">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -182,7 +182,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="7glUx6jnVoWKfCawL7e3zM" Bounds="1521,672,307,19" ShowValueBox="true" isIOBox="true" Value="The Gray Book on Operations and Lifecycle">
+          <Pad Id="0hPtlRDQoVbs1nujOK39Mn" Bounds="1521,615,307,19" ShowValueBox="true" isIOBox="true" Value="The Gray Book on Operations and Lifecycle">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -191,7 +191,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="1YyoaWgcUGyDrc7amBu3vW" Bounds="1521,691,408,19" ShowValueBox="true" isIOBox="true" Value="https://thegraybook.vvvv.org/reference/language/operations.html">
+          <Pad Id="79bBuaz0JtMlMZjO1Vxvne" Bounds="1521,634,408,19" ShowValueBox="true" isIOBox="true" Value="https://thegraybook.vvvv.org/reference/language/operations.html">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -200,7 +200,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Link</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="2iNNpWQmsHL27D2vKW7D8t" Bounds="1521,722,398,19" ShowValueBox="true" isIOBox="true" Value="Mutability - Architecture and Design Patterns by TobyK">
+          <Pad Id="0jYzHr1T7QO7weEFsKBZx9" Bounds="1521,665,398,19" ShowValueBox="true" isIOBox="true" Value="Mutability - Architecture and Design Patterns by TobyK">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -209,7 +209,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="1gvcu9y4q9LGMilQ2f3bgI" Bounds="1521,741,198,19" ShowValueBox="true" isIOBox="true" Value="https://youtu.be/zGufG64WSF4">
+          <Pad Id="1qyTjq9i7Yn0V6n93EVlos" Bounds="1521,684,198,19" ShowValueBox="true" isIOBox="true" Value="https://youtu.be/zGufG64WSF4">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -219,18 +219,18 @@
             </p:ValueBoxSettings>
           </Pad>
         </Canvas>
-        <Patch Id="5i7wNlP1SFU5KgxTI8Rdwh" Name="Create" />
-        <Patch Id="1nEnGhV39RPcstnmBKUKGs" Name="Update" />
-        <ProcessDefinition Id="6D5rxBdxhA7uIYUQGAkpdG">
-          <Fragment Id="3eZXujFqyInsqF2dMMz83G" Patch="5i7wNlP1SFU5KgxTI8Rdwh" Enabled="true" />
-          <Fragment Id="5RW89RJnuJRk3R8C1pIHOu" Patch="1nEnGhV39RPcstnmBKUKGs" Enabled="true" />
+        <Patch Id="0oxpIj6pCQQHw5FSyQbUiF" Name="Create" />
+        <Patch Id="04AlPyHyDqXPt3RYp3dVam" Name="Update" />
+        <ProcessDefinition Id="5yUe37GZD92ZQjHjJosweq">
+          <Fragment Id="40aWC0z5h4kcoxlBHcWzjp" Patch="0oxpIj6pCQQHw5FSyQbUiF" Enabled="true" />
+          <Fragment Id="50gjumVcO5NDD9mR2qBuOk" Patch="04AlPyHyDqXPt3RYp3dVam" Enabled="true" />
         </ProcessDefinition>
       </Patch>
     </Node>
   </Patch>
-  <NugetDependency Id="6wnDmlMPhtLr9OHNdNUCID" Location="VL.Stride" />
-  <NugetDependency Id="6ReLeoJfHIqfr95mtdlHeh" Location="VL.Skia" />
-  <DocumentDependency Id="7gCNlEWuVUVXzxn3guTdWy" Location="../../include/Nodes.vl" />
-  <DocumentDependency Id="6GNUX9qubcGpVc1uBULK3m" Location="../../VL.TheBigBang.vl" />
-  <NugetDependency Id="05R3pPWpGP2Pj14xnIpSoO" Location="VL.Stride.TextureFX" />
+  <NugetDependency Id="2vTG4ZbJbWCtH1uD48zxaz" Location="VL.Stride" />
+  <NugetDependency Id="4amUVXbg2rBjBYszJ6W7QN" Location="VL.Skia" />
+  <DocumentDependency Id="376HVKjDEfUNcAvJfTKUSq" Location="../../include/Nodes.vl" />
+  <DocumentDependency Id="6NmtDMJD35j6AjPcGRjw7s" Location="../../VL.TheBigBang.vl" />
+  <NugetDependency Id="1hSdQGvNPuA1V1SgiixiLz" Location="VL.Stride.TextureFX" />
 </Document>

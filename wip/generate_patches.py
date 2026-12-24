@@ -32,7 +32,7 @@ COL_X = 72
 COL_STEP = 480
 TOP_Y = 196
 BODY_W = 400
-CHARS_PER_LINE = 59
+CHARS_PER_LINE = 64
 GAP = 40
 
 HEADER = re.compile(r"^# Chapter (\d+)\s*[—–-]\s*(.+?)\s*$")
@@ -222,7 +222,7 @@ def blocks_of(section):
 
     def flush_text():
         if text:
-            blocks.append(("text", "\n\n".join(text) + "\n"))
+            blocks.append(("text", "\n\n".join(text)))
             text.clear()
 
     for kind, para in section["paras"]:
