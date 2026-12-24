@@ -112,6 +112,12 @@ def pad(x, y, w, h, text, font, stringtype="Comment", showvalue=False):
           </Pad>"""
 
 
+def overlay(x, y, w, h):
+    return f"""          <Overlay Id="{new_id()}" Bounds="{x},{y},{w},{h}">
+            <p:ColorIndex p:Type="Int32">10</p:ColorIndex>
+          </Overlay>"""
+
+
 def top_strip(title: str):
     return [
         pad(72, 113, max(315, round(len(title) * 17.2)), 46, title, 22),
@@ -304,14 +310,18 @@ def layout(chapter):
     if chapter["resources"]:
         name, links = chapter["resources"]
         x = COL_X + col * COL_STEP + 9
-        y += GAP + 20
-        pads.append(pad(x, y, 216, 25, name, 12))
+        top = y = y + GAP + 20
+        boxes = [(x, y, 216, 25, name, 12, "Comment")]
         y += 31
         for title, url in links:
             title = clean(title)
-            pads.append(pad(x, y, max(197, len(title) * 7 + 20), 19, title, 9))
-            pads.append(pad(x, y + 19, max(197, len(url) * 6 + 30), 19, url, 9, "Link"))
+            boxes.append((x, y, max(197, len(title) * 7 + 20), 19, title, 9, "Comment"))
+            boxes.append((x, y + 19, max(197, len(url) * 6 + 30), 19, url, 9, "Link"))
             y += 50
+        bottom = max(b[1] + b[3] for b in boxes) + 21
+        widest = max(b[2] for b in boxes)
+        pads.append(overlay(x - 1, top - 18, widest + 17, bottom - (top - 18)))
+        pads += [pad(*b) for b in boxes]
     return pads
 
 

@@ -1,16 +1,16 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Document xmlns:p="property" xmlns:r="reflection" Id="VnN31nI39PJMJfo62uL2Ns" LanguageVersion="2026.8.0" Version="0.128">
-  <NugetDependency Id="7fUp8aKnsBhVgNErlbnV5u" Location="VL.CoreLib" />
-  <Patch Id="4YGG9CWfhgy3G5qX3XMTTL">
-    <Canvas Id="7J9JOHXT5FdMb7KxVZPXMb" DefaultCategory="Main" BordersChecked="false" CanvasType="FullCategory" />
-    <Node Name="Application" Bounds="100,100" Id="6QRpoMQiiHa9eJoB0AKO0n">
+  <NugetDependency Id="5Eh6WvZvMqUAeVpDc4SZxg" Location="VL.CoreLib" />
+  <Patch Id="69PEHWKbLUNxdvKGTEbpR5">
+    <Canvas Id="7CbX9dxhgsfP2ay7LetP4s" DefaultCategory="Main" BordersChecked="false" CanvasType="FullCategory" />
+    <Node Name="Application" Bounds="100,100" Id="4aizibKxNDKDQCRdwsljCL">
       <p:NodeReference>
         <Choice Kind="ContainerDefinition" Name="Process" />
         <CategoryReference Kind="Category" Name="Primitive" />
       </p:NodeReference>
-      <Patch Id="3yOYQ2nuB428RRQNvUHiqO">
-        <Canvas Id="2VH2x86zZWQqNSJE34pZpL" CanvasType="Group">
-          <Pad Id="5eY8fQf4rv5ecCI0HTXKoV" Bounds="72,113,482,46" ShowValueBox="true" isIOBox="true" Value="38. Object-Oriented Patching">
+      <Patch Id="4QFdWKbSwAV0cnVYAVhzKv">
+        <Canvas Id="4KhinbQ7gve29kyJIIy5Jf" CanvasType="Group">
+          <Pad Id="0cmCXGgW2087TL4SZQ4IBf" Bounds="72,113,482,46" ShowValueBox="true" isIOBox="true" Value="38. Object-Oriented Patching">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -19,7 +19,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="0SdT3DGkhLYLGSdK97iQt6" Bounds="72,86,325,25" ShowValueBox="true" isIOBox="true" Value="VL.TheBigBang">
+          <Pad Id="0qZvFrZm8TytwZdyzWtvn8" Bounds="72,86,325,25" ShowValueBox="true" isIOBox="true" Value="VL.TheBigBang">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -29,7 +29,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="6T3CW33HlymhppOJfXkBxo" Bounds="552,86,66,15" ShowValueBox="true" isIOBox="true" Value="Made by chk">
+          <Pad Id="5dRRMlfoWG8e9nwlwNSfbf" Bounds="552,86,66,15" ShowValueBox="true" isIOBox="true" Value="Made by chk">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -38,25 +38,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="3bHSqbr99KjWxEnn7kRiY4" Bounds="617,86,140,19" ShowValueBox="true" isIOBox="true" Value="https://www.3e8.studio">
-            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
-              <Choice Kind="TypeFlag" Name="String" />
-            </p:TypeAnnotation>
-            <p:ValueBoxSettings>
-              <p:fontsize p:Type="Int32">7</p:fontsize>
-              <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Link</p:stringtype>
-            </p:ValueBoxSettings>
-          </Pad>
-          <Pad Id="1T4PCRk1EQmRNK8CTShjE9" Bounds="792,86,369,15" ShowValueBox="true" isIOBox="true" Value="If you find this material helpful, please consider supporting its development via">
-            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
-              <Choice Kind="TypeFlag" Name="String" />
-            </p:TypeAnnotation>
-            <p:ValueBoxSettings>
-              <p:fontsize p:Type="Int32">7</p:fontsize>
-              <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
-            </p:ValueBoxSettings>
-          </Pad>
-          <Pad Id="6kLOtqg8YbTm9F5ICZmLXm" Bounds="1160,86,140,19" ShowValueBox="true" isIOBox="true" Value="https://www.ko-fi.com/chk">
+          <Pad Id="5uT0ayjq5uWj6qlnmjv0Ka" Bounds="617,86,140,19" ShowValueBox="true" isIOBox="true" Value="https://www.3e8.studio">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -65,7 +47,25 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Link</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="7m568KRWMfOAV1OksNwS3j" Bounds="72,196,400,174" ShowValueBox="true" isIOBox="true" Value="You might remember how the chapter about Update and Create closed - VL is an object-oriented programming language, and back then the terms Record and Class came up for the first time. In this part of the tutorial we pick up that thread - we will name what you have been doing all along, and then take it a lot further. With Records and Classes you will be able to define your own complex data types from the ground up, give them properties and behavior, and use them to keep your patches tidy, or to create new objects on the fly while your program is running.">
+          <Pad Id="1eF5SsMVwvDBH4Wv7ZrzLg" Bounds="792,86,369,15" ShowValueBox="true" isIOBox="true" Value="If you find this material helpful, please consider supporting its development via">
+            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
+              <Choice Kind="TypeFlag" Name="String" />
+            </p:TypeAnnotation>
+            <p:ValueBoxSettings>
+              <p:fontsize p:Type="Int32">7</p:fontsize>
+              <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
+            </p:ValueBoxSettings>
+          </Pad>
+          <Pad Id="40LF2jxauHopqevYKQjiMN" Bounds="1160,86,140,19" ShowValueBox="true" isIOBox="true" Value="https://www.ko-fi.com/chk">
+            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
+              <Choice Kind="TypeFlag" Name="String" />
+            </p:TypeAnnotation>
+            <p:ValueBoxSettings>
+              <p:fontsize p:Type="Int32">7</p:fontsize>
+              <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Link</p:stringtype>
+            </p:ValueBoxSettings>
+          </Pad>
+          <Pad Id="7QrGmbkjPVXMU5wlja19K2" Bounds="72,196,400,174" ShowValueBox="true" isIOBox="true" Value="You might remember how the chapter about Update and Create closed - VL is an object-oriented programming language, and back then the terms Record and Class came up for the first time. In this part of the tutorial we pick up that thread - we will name what you have been doing all along, and then take it a lot further. With Records and Classes you will be able to define your own complex data types from the ground up, give them properties and behavior, and use them to keep your patches tidy, or to create new objects on the fly while your program is running.">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -74,7 +74,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="7NBUY8YcbfwXBFKpJjx3Fc" Bounds="72,410,238,31" ShowValueBox="true" isIOBox="true" Value="What Is an Object?">
+          <Pad Id="09MjEyEocISKGnS6ShXrqF" Bounds="72,410,238,31" ShowValueBox="true" isIOBox="true" Value="What Is an Object?">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -83,7 +83,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="5WiXkuGUCIZUO2fM4YAMB9" Bounds="72,447,400,229" ShowValueBox="true" isIOBox="true" Value="Everything flowing through your patch is an object. The simple values you have used since the very first chapters, the Floats, Integers and Booleans, are just the smallest objects available, the so-called primitives. Even a plain Float comes with operations of its own, like turning itself into a String.&#xD;&#xA;&#xD;&#xA;By bundling these primitive objects, you can build more complex types on top of them. A Vector2 is a good example of this - Vector2 (Join) takes an X and a Y and bundles them into one Vector2, and Vector2 (Split) takes that bundle apart again. In between, the two values travel together along one link, as one Vector2.">
+          <Pad Id="0WTvxiV7oqW4IpGr0CPypD" Bounds="72,447,400,229" ShowValueBox="true" isIOBox="true" Value="Everything flowing through your patch is an object. The simple values you have used since the very first chapters, the Floats, Integers and Booleans, are just the smallest objects available, the so-called primitives. Even a plain Float comes with operations of its own, like turning itself into a String.&#xD;&#xA;&#xD;&#xA;By bundling these primitive objects, you can build more complex types on top of them. A Vector2 is a good example of this - Vector2 (Join) takes an X and a Y and bundles them into one Vector2, and Vector2 (Split) takes that bundle apart again. In between, the two values travel together along one link, as one Vector2.">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -92,7 +92,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="3FYM9fV3NIOFAwumP3xXhF" Bounds="72,716,400,82" ShowValueBox="true" isIOBox="true" Value="PATCH, build by hand:&#xD;&#xA;A short throwback: two Float IOBoxes into Vector2 (Join), one link carrying the Vector2 into Vector2 (Split), and two Float IOBoxes showing the values coming back out.">
+          <Pad Id="4hF4K0G5eNh6m5qNEKdAWj" Bounds="72,716,400,82" ShowValueBox="true" isIOBox="true" Value="PATCH, build by hand:&#xD;&#xA;A short throwback: two Float IOBoxes into Vector2 (Join), one link carrying the Vector2 into Vector2 (Split), and two Float IOBoxes showing the values coming back out.">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -101,7 +101,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="03E8qq0xDwqRAUym4THE79" Bounds="72,838,400,137" ShowValueBox="true" isIOBox="true" Value="The Circle from the chapter about Complex Types does the same on a slightly larger scale. It bundles a Center and a Radius into one type that describes a mathematical circle, and since the Center is a Vector2, that makes it a bundle inside a bundle. And just like the Float, it comes with operations of its own and other nodes that work with it, like CircleContainsPoint for simple hit detection.">
+          <Pad Id="5uElGU15NLZN9IXsPQwGuL" Bounds="72,838,400,137" ShowValueBox="true" isIOBox="true" Value="The Circle from the chapter about Complex Types does the same on a slightly larger scale. It bundles a Center and a Radius into one type that describes a mathematical circle, and since the Center is a Vector2, that makes it a bundle inside a bundle. And just like the Float, it comes with operations of its own and other nodes that work with it, like CircleContainsPoint for simple hit detection.">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -110,7 +110,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="23UqtTwXK07YHmfpqWvjm8" Bounds="72,1015,400,82" ShowValueBox="true" isIOBox="true" Value="PATCH, build by hand:&#xD;&#xA;A Circle node with values feeding in, and a CircleContainsPoint node checking whether a point lies inside the circle. Two input IOBoxes, one output showing the result.">
+          <Pad Id="4hvMAFTMYXrm0A0b5HxTk5" Bounds="72,1015,400,82" ShowValueBox="true" isIOBox="true" Value="PATCH, build by hand:&#xD;&#xA;A Circle node with values feeding in, and a CircleContainsPoint node checking whether a point lies inside the circle. Two input IOBoxes, one output showing the result.">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -119,7 +119,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="3EsmGjIeAcuHaTcbOK8rCT" Bounds="72,1137,400,229" ShowValueBox="true" isIOBox="true" Value="Process nodes are objects as well, like the ColoredCircle from the chapter of the same name: it had input pins for Position, Size and Color, an Update operation that drew the circle, and we placed it three times in the patch to draw three different circles.&#xD;&#xA;&#xD;&#xA;Each of those three circles was already an object, we just didn't call it that back then. The ColoredCircle definition is the data type, a blueprint describing what a colored circle is made of and what it does. Every node you then created from it is an object built from that blueprint, also called an instance of that type: one shared data type, three instances of it, each with its own Position, Size and Color.">
+          <Pad Id="5MOIB3AmEYnQ1xJnwaAYeM" Bounds="72,1137,400,229" ShowValueBox="true" isIOBox="true" Value="Process nodes are objects as well, like the ColoredCircle from the chapter of the same name: it had input pins for Position, Size and Color, an Update operation that drew the circle, and we placed it three times in the patch to draw three different circles.&#xD;&#xA;&#xD;&#xA;Each of those three circles was already an object, we just didn't call it that back then. The ColoredCircle definition is the data type, a blueprint describing what a colored circle is made of and what it does. Every node you then created from it is an object built from that blueprint, also called an instance of that type: one shared data type, three instances of it, each with its own Position, Size and Color.">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -128,7 +128,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="4Ypadw9ntVRwLrZ6qbFZGg" Bounds="552,196,271,31" ShowValueBox="true" isIOBox="true" Value="A Record from Scratch">
+          <Pad Id="1iY08FbjgX9HriYvim1WU6" Bounds="552,196,271,31" ShowValueBox="true" isIOBox="true" Value="A Record from Scratch">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -137,7 +137,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="4rVNaLWGJuzC4zrTVoVzif" Bounds="552,233,400,394" ShowValueBox="true" isIOBox="true" Value="In short, an object is an instance of a type: data bundled together with the operations that work on it. Now it's time to build a complex data type of your own, and the default way to do this in VL is a Record. Just like a Vector2 bundles two Floats, you can imagine it as a bundle of properties: named values of any type that exists in vvvv, like Floats, Strings, Vectors and even other Records.&#xD;&#xA;&#xD;&#xA;To define a new Record, simply type the name you want into the Node Browser and choose &quot;Record&quot;. It lands in your patch as an empty definition and at the same time shows up as a new category in the Node Browser, which by default only holds the Create operation.&#xD;&#xA;&#xD;&#xA;In the example below we have defined a Record called Thing, with two properties - a Position and a Size. Right-click the Thing definition and choose &quot;Open&quot; to look inside. You will find a named and typed pad for each property, connected to an input pin assigned to the Create operation. That is exactly why the Create node in the running patch has these input pins on top and the Thing coming out at the bottom - creating an instance fills the two pads and bundles them into one Thing.">
+          <Pad Id="3ZRAPWiFVuopRq4xeT5Dxx" Bounds="552,233,400,394" ShowValueBox="true" isIOBox="true" Value="In short, an object is an instance of a type: data bundled together with the operations that work on it. Now it's time to build a complex data type of your own, and the default way to do this in VL is a Record. Just like a Vector2 bundles two Floats, you can imagine it as a bundle of properties: named values of any type that exists in vvvv, like Floats, Strings, Vectors and even other Records.&#xD;&#xA;&#xD;&#xA;To define a new Record, simply type the name you want into the Node Browser and choose &quot;Record&quot;. It lands in your patch as an empty definition and at the same time shows up as a new category in the Node Browser, which by default only holds the Create operation.&#xD;&#xA;&#xD;&#xA;In the example below we have defined a Record called Thing, with two properties - a Position and a Size. Right-click the Thing definition and choose &quot;Open&quot; to look inside. You will find a named and typed pad for each property, connected to an input pin assigned to the Create operation. That is exactly why the Create node in the running patch has these input pins on top and the Thing coming out at the bottom - creating an instance fills the two pads and bundles them into one Thing.">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -146,7 +146,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="5CCtebqdAgCk4b2yMm95Og" Bounds="552,667,400,82" ShowValueBox="true" isIOBox="true" Value="PATCH, build by hand:&#xD;&#xA;A minimal Record Thing (Position: Vector2, Size: Float). Its Create operation shown with two input IOBoxes and one output IOBox carrying a Thing.">
+          <Pad Id="2Lz5qEIWgiBFUmWYap1O2A" Bounds="552,667,400,82" ShowValueBox="true" isIOBox="true" Value="PATCH, build by hand:&#xD;&#xA;A minimal Record Thing (Position: Vector2, Size: Float). Its Create operation shown with two input IOBoxes and one output IOBox carrying a Thing.">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -155,7 +155,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="5bmRjHXyglPQdDbLGWxLP9" Bounds="552,789,400,82" ShowValueBox="true" isIOBox="true" Value="You might be missing the counterpart to Create here, a Split like Vector2 (Split), which hands you the properties back. A Record doesn't come with one by itself, but we will add it in the next chapter.">
+          <Pad Id="477cQimsx7m4SgpJFM88Eq" Bounds="552,789,400,82" ShowValueBox="true" isIOBox="true" Value="You might be missing the counterpart to Create here, a Split like Vector2 (Split), which hands you the properties back. A Record doesn't come with one by itself, but we will add it in the next chapter.">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -164,7 +164,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="4Wung5JkpEqrXjqSErZNOY" Bounds="1032,196,326,31" ShowValueBox="true" isIOBox="true" Value="Inspecting Types and Nodes">
+          <Pad Id="6QqYu6J48TKPMtaq1tyNBS" Bounds="1032,196,326,31" ShowValueBox="true" isIOBox="true" Value="Inspecting Types and Nodes">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -173,7 +173,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="5fGw8shkO5JXOcYCSBMm7F" Bounds="1032,233,400,100" ShowValueBox="true" isIOBox="true" Value="Just like any built-in type, your own can be inspected anywhere in your patch: hover over a link carrying a Thing, and you will see the type name in the tooltip. As you go through the rest of this tutorial, this becomes one of the main ways to understand what is happening in your patch.">
+          <Pad Id="6Dv4qsq39ChPPzadzQLzMK" Bounds="1032,233,400,100" ShowValueBox="true" isIOBox="true" Value="Just like any built-in type, your own can be inspected anywhere in your patch: hover over a link carrying a Thing, and you will see the type name in the tooltip. As you go through the rest of this tutorial, this becomes one of the main ways to understand what is happening in your patch.">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -182,7 +182,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="7BhyKeLDjCEBq6TN5zPjLA" Bounds="1032,373,400,82" ShowValueBox="true" isIOBox="true" Value="PATCH, build by hand:&#xD;&#xA;The Thing placed in an inspection layout with annotated &quot;hover here to see Thing&quot; waypoints. An invitation to interact, not a new lesson.">
+          <Pad Id="5Xwbg5JTAIZIbJks489AFh" Bounds="1032,373,400,82" ShowValueBox="true" isIOBox="true" Value="PATCH, build by hand:&#xD;&#xA;The Thing placed in an inspection layout with annotated &quot;hover here to see Thing&quot; waypoints. An invitation to interact, not a new lesson.">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -191,7 +191,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="2PZhOUbd8JYfvMoKnxRfYc" Bounds="1032,495,400,210" ShowValueBox="true" isIOBox="true" Value="Since much of vvvv is built in VL itself, you can open many built-in nodes the same way you opened the Thing, and see how they were defined. Enable Browsable Packages in Quad Menu &gt; Settings, then right-click a node and choose Definition &gt; Open. I highly recommend this as a way to learn: start with nodes you already know well, like the LFO or the Damper, and have a look at how they are built. Just don't start with something like the SceneWindow, which can be quite overwhelming - and yes, now that I've said it, I know exactly which node you will open first. By the end of this tutorial you will know enough of the building blocks to find your way around even in there.">
+          <Pad Id="30JYZ9pAUrG9xoE9UocpRL" Bounds="1032,495,400,210" ShowValueBox="true" isIOBox="true" Value="Since much of vvvv is built in VL itself, you can open many built-in nodes the same way you opened the Thing, and see how they were defined. Enable Browsable Packages in Quad Menu &gt; Settings, then right-click a node and choose Definition &gt; Open. I highly recommend this as a way to learn: start with nodes you already know well, like the LFO or the Damper, and have a look at how they are built. Just don't start with something like the SceneWindow, which can be quite overwhelming - and yes, now that I've said it, I know exactly which node you will open first. By the end of this tutorial you will know enough of the building blocks to find your way around even in there.">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -200,7 +200,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="5aekpMFAOOsdF3hPrKFWVB" Bounds="1512,196,194,31" ShowValueBox="true" isIOBox="true" Value="Under the Hood">
+          <Pad Id="2hHQKnsLZKGR1VaupdP78b" Bounds="1512,196,194,31" ShowValueBox="true" isIOBox="true" Value="Under the Hood">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -209,7 +209,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="2IhJXr1rcjqqQ2mWZ66z3N" Bounds="1512,233,400,229" ShowValueBox="true" isIOBox="true" Value="You might wonder where the terms Record and Class come from. For that we have to take a quick look under the hood: vvvv and VL are built on .NET, a programming platform maintained by Microsoft.&#xD;&#xA;&#xD;&#xA;Many of the nodes you use in vvvv are in fact .NET types and operations that VL makes available to you, and it also works the other way round: everything you patch is compiled into C#, the main language of the .NET world, in real time. The nodes and links you draw turn into the same kind of code a C# programmer writes by hand. Patching is real programming, and VL and C# speak the same language, down to words like Record and Class.">
+          <Pad Id="1Y1l30hFirVsrbFAkBRUgO" Bounds="1512,233,400,229" ShowValueBox="true" isIOBox="true" Value="You might wonder where the terms Record and Class come from. For that we have to take a quick look under the hood: vvvv and VL are built on .NET, a programming platform maintained by Microsoft.&#xD;&#xA;&#xD;&#xA;Many of the nodes you use in vvvv are in fact .NET types and operations that VL makes available to you, and it also works the other way round: everything you patch is compiled into C#, the main language of the .NET world, in real time. The nodes and links you draw turn into the same kind of code a C# programmer writes by hand. Patching is real programming, and VL and C# speak the same language, down to words like Record and Class.">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -218,7 +218,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="3MS7A8cu7aA5rU5VZjhPEp" Bounds="1992,196,400,31" ShowValueBox="true" isIOBox="true" Value="Records, Classes, and What's Coming">
+          <Pad Id="75KJj6o8WP0a4Ujqf9OZ2W" Bounds="1992,196,400,31" ShowValueBox="true" isIOBox="true" Value="Records, Classes, and What's Coming">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -227,7 +227,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="26hbwURU5knM6H7NYLkKhH" Bounds="1992,233,400,321" ShowValueBox="true" isIOBox="true" Value="Before we look ahead, a side note about a common cause of messy documents. When you define a Record, the definition lands wherever you happen to create it - in the Application patch or on the Definitions side of your document. It has been a while since the chapter about Process Nodes introduced that distinction, so here is the short reminder: the Application is the front side of your document, the one vvvv executes. The Definitions side is the back, where your custom data types, processes and operations live, which is also where your Record definitions normally belong. We only break this convention in the tutorial patches, so you can see the definitions right next to the examples.&#xD;&#xA;&#xD;&#xA;In the next chapters we will give our types real behavior, and see how defining our own operations turns a bundle of properties into something properly useful. As mentioned at the beginning, there is also a second flavor called Class, which we will take a closer look at later. Until then, every new type we define will be a Record.">
+          <Pad Id="68luVzW4J8jL5PoN9MUuZ8" Bounds="1992,233,400,321" ShowValueBox="true" isIOBox="true" Value="Before we look ahead, a side note about a common cause of messy documents. When you define a Record, the definition lands wherever you happen to create it - in the Application patch or on the Definitions side of your document. It has been a while since the chapter about Process Nodes introduced that distinction, so here is the short reminder: the Application is the front side of your document, the one vvvv executes. The Definitions side is the back, where your custom data types, processes and operations live, which is also where your Record definitions normally belong. We only break this convention in the tutorial patches, so you can see the definitions right next to the examples.&#xD;&#xA;&#xD;&#xA;In the next chapters we will give our types real behavior, and see how defining our own operations turns a bundle of properties into something properly useful. As mentioned at the beginning, there is also a second flavor called Class, which we will take a closer look at later. Until then, every new type we define will be a Record.">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -236,7 +236,10 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="5ISGMhGBcLdhVjDiDmcm5f" Bounds="2001,614,216,25" ShowValueBox="true" isIOBox="true" Value="Other Resources">
+          <Overlay Id="1oQbNpOnJwJY0MlenCxD4M" Bounds="2000,596,395,158">
+            <p:ColorIndex p:Type="Int32">10</p:ColorIndex>
+          </Overlay>
+          <Pad Id="6AvyP5MU6L0f2BAwcVtYog" Bounds="2001,614,216,25" ShowValueBox="true" isIOBox="true" Value="Other Resources">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -245,7 +248,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="3Aj97W5VurtHH6IuP0ot1m" Bounds="2001,645,197,19" ShowValueBox="true" isIOBox="true" Value="The Gray Book on Nodes">
+          <Pad Id="7iDy49xSfXrcKKSTzRruAQ" Bounds="2001,645,197,19" ShowValueBox="true" isIOBox="true" Value="The Gray Book on Nodes">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -254,7 +257,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="7VYOLiHL6eXj6zAkZSGmPe" Bounds="2001,664,378,19" ShowValueBox="true" isIOBox="true" Value="https://thegraybook.vvvv.org/reference/language/nodes.html">
+          <Pad Id="5g03jdeLe3ux69x314bNeo" Bounds="2001,664,378,19" ShowValueBox="true" isIOBox="true" Value="https://thegraybook.vvvv.org/reference/language/nodes.html">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -263,7 +266,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Link</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="3ZULVDv4IdIsNzn8i0Hdcn" Bounds="2001,695,197,19" ShowValueBox="true" isIOBox="true" Value="The Gray Book on Types">
+          <Pad Id="76g7nj2Nnsv7HBuqWGp7Pq" Bounds="2001,695,197,19" ShowValueBox="true" isIOBox="true" Value="The Gray Book on Types">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -272,7 +275,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="2gpnWwr7hewfdTyMyPZzGD" Bounds="2001,714,378,19" ShowValueBox="true" isIOBox="true" Value="https://thegraybook.vvvv.org/reference/language/types.html">
+          <Pad Id="2kjtTzxLXrOfFhJHL8HdD5" Bounds="2001,714,378,19" ShowValueBox="true" isIOBox="true" Value="https://thegraybook.vvvv.org/reference/language/types.html">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -282,18 +285,18 @@
             </p:ValueBoxSettings>
           </Pad>
         </Canvas>
-        <Patch Id="7RtaZFZiaPOCiXxGNEVvOf" Name="Create" />
-        <Patch Id="5h57ycZNZjiZKyg0K1DQO8" Name="Update" />
-        <ProcessDefinition Id="31tsvg3ZfWGKN3a5ssfoyk">
-          <Fragment Id="73A0tpK2bZBWL5jNx70Gb6" Patch="7RtaZFZiaPOCiXxGNEVvOf" Enabled="true" />
-          <Fragment Id="3WgbiFlcNbmV604knx80Tm" Patch="5h57ycZNZjiZKyg0K1DQO8" Enabled="true" />
+        <Patch Id="5bE8xEBFHCivirY2Qkj0Z0" Name="Create" />
+        <Patch Id="5VHuEkzGttdTajV2sy5587" Name="Update" />
+        <ProcessDefinition Id="0VXamERdWbtEN8M9evgLfc">
+          <Fragment Id="1HNgaY8Vak2DnKykuZg5uE" Patch="5bE8xEBFHCivirY2Qkj0Z0" Enabled="true" />
+          <Fragment Id="1IQ9idXvoXn7kFIBydQoZO" Patch="5VHuEkzGttdTajV2sy5587" Enabled="true" />
         </ProcessDefinition>
       </Patch>
     </Node>
   </Patch>
-  <NugetDependency Id="1jRXe4047jklFGtJngy0oZ" Location="VL.Stride" />
-  <NugetDependency Id="7Rh45sEdmyqeBnHDgrOjkH" Location="VL.Skia" />
-  <DocumentDependency Id="1fJI6cauRa9bIXzhYGngqf" Location="../../include/Nodes.vl" />
-  <DocumentDependency Id="5bnYSBC2zANXdFClK4CUmU" Location="../../VL.TheBigBang.vl" />
-  <NugetDependency Id="4EHugfIbR5GXzM1Zw5wXxx" Location="VL.Stride.TextureFX" />
+  <NugetDependency Id="7TFycgNuoxcgnt2OlUX8Hn" Location="VL.Stride" />
+  <NugetDependency Id="2940utsxSLp3VMtcXZnDMN" Location="VL.Skia" />
+  <DocumentDependency Id="3dhI9DJa98jFTsR29pkAq7" Location="../../include/Nodes.vl" />
+  <DocumentDependency Id="5C12wawqcWPRXsXhAbJz7B" Location="../../VL.TheBigBang.vl" />
+  <NugetDependency Id="57g3fkKemycI8dvE0kPKFb" Location="VL.Stride.TextureFX" />
 </Document>
