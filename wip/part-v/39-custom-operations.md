@@ -12,7 +12,7 @@ A static operation simply takes inputs and produces outputs. You have been using
 
 Defining a static operation is quick: simply type the name you want into the Node Browser and choose "Operation", define its inputs and outputs, and patch the computation inside. Once defined, it appears in the Node Browser just like any built-in node, ready to use anywhere in your patch. In the example below, the Area operation takes a Radius and hands you the area of the circle: the Radius to the power of two, multiplied by Pi - a small addition to the standard library that you can reuse in other documents and projects as well.
 
-**Patch:** The static operation Area opened: Radius → Pow (Exponent 2) → multiplied by Pi → Output, all links gray. In the Application: a Radius IOBox (2.00) → Area → IOBox showing 12.57. Built (chk).
+**Patch:** The static operation Area opened: Radius → Pow (Exponent 2) → multiplied by Pi → Output, all links gray. In the Application: an LFO (Period 10) slowly increases the Radius → Area → ToString → Text, drawn on top of a Circle with the same Radius in a Skia Renderer. Built.
 
 ## Stateful & Stateless
 
@@ -38,11 +38,13 @@ Back in the Application, Split shows up in the Node Browser right next to Create
 
 ## Dispose
 
-Besides Create and Update, there is one more operation with a color reserved for it: Dispose, whose links are dark red. It is the counterpart to Create and runs exactly once, at the end of a Process node's life: when you delete the node, close the patch, or stop your application. That makes it the place for anything that should be cleaned up before a node is gone, like closing a file or stopping a sound - and if there is nothing to clean up, you simply leave it out.
+Besides Create and Update, there is one more operation with a color reserved for it: Dispose, whose links are dark red. It is the counterpart to Create and runs exactly once, at the end of a Process node's life: when you delete the node, when you close the patch or when your application stops.
 
-In the example below, a small Process called Logger writes "Logger started" to the console in its Create, and "Logger stopped" in its Dispose. Delete the Logger node and watch the console.
+In the example below, a Process called Logger uses the Log node to write "Logger started" in its Create and "Logger stopped" in its Dispose. The messages appear in the Log window, which lists messages from vvvv as well as from your own patches. Open it via Quad Menu > Windows > Log or with Ctrl + F1, then delete the Logger node: "Logger stopped" is the last thing it does.
 
-**Patch:** The Logger definition: Create (white) and Dispose (dark red), each writing its message to the console. In the Application: one Logger placed, annotated "Delete the Logger and watch the console."
+**Patch:** The Logger definition: Create (white) and Dispose (dark red), each writing its message to the Log window. In the Application: one Logger placed, annotated "Delete the Logger and watch the Log window." Built.
+
+By the way: Your application can have a Dispose as well, just like it has its own Create and Update, and it runs when the application is stopped or vvvv shuts down. So if there is ever anything you need to trigger at that moment, for example to write a file when your application closes, simply assign that part to Dispose.
 
 ## Other Resources
 
@@ -53,7 +55,7 @@ In the example below, a small Process called Logger writes "Logger started" to t
 - Static operations taught BEFORE member operations: the atom first (recognition via the math nodes), then the composite (state + belonging).
 - Member operations first recognized, not built, on the Process: Create and Update named as member operations, white and gray taken as known from ch. 24, the colorful links of further operations only named (SceneWindow callback). "Member Operations" and "Adding Split" merged into one section: recognition and the first own operation share one patch, and the reader's first own color is Split. The SceneWindow callback picks up the joke from ch. 38.
 - "Operations on Process Nodes" moved to chapter 45 (chk): it introduces the Process Node section of the Patch Explorer, which is the setting chapter 45 uses for a whole Record or Class.
-- Dispose closes the chapter as a section of its own (chk), with a distinct example, probably a Logger Process writing to the console (example not final). Confirmed (chk): vvvv calls a Process's Dispose as soon as it has one, no activation under "Process Node" needed. That a Record's Dispose is not called for you is said in chapter 40's Update section, not here (chk).
+- Dispose closes the chapter as a section of its own (chk), with a distinct example, probably a Logger Process writing to the Log window, which is briefly introduced here because no earlier chapter mentions it (chk). Confirmed (chk): vvvv calls a Process's Dispose as soon as it has one, no activation under "Process Node" needed. That a Record's Dispose is not called for you is said in chapter 40's Update section, not here (chk).
 - Split is the first member operation the reader builds: it keeps the promise from ch. 38, mirrors Vector2 Join/Split, gives a visible payoff (Thing in, values out) and is read-only, so State Output and changing a Record stay fresh for chapter 40.
 - White and gray are known from ch. 24, Dispose and its reserved dark red are introduced in the last section (ch. 42's "A Note on Dispose" was dropped).
 - "Stateful & Stateless" is where the comparison static operation vs. Process happens AND where state is defined: the difference between the two IS state, and weight (lighter tool) follows from it. Also answers why static operations can't replace the Process (stateful nodes like LFO/FlipFlop can't live in them).

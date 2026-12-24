@@ -24,6 +24,8 @@ Add a rule here whenever chk corrects something that applies to more than one ch
 - Links are straight vertical lines wherever manageable. A slightly tilted link looks wrong: line the box up with the pin to the pixel (IOBox x = pin x + 2) and check in a close-up. A slanted link is only fine when straightening it would bend others, or would make it extremely long.
 - To get there: stagger the input IOBoxes so each sits right above its own pin, order the Group inputs to match the nodes above them, and stack several nodes like stairs (20 px per step) so each output drops onto its own Group pin. Leave about 40 px between the steps.
 - Color IOBoxes keep the default size, 136 x 15.
+- Text drawn in a renderer uses Consolas, the font of the `Label` node (set as `Family Name` on FontAndParagraph), not the default Corbel.
+- Colors in renderer examples: red shapes on a blue background, text in white.
 - Leave values that the text does not mention out of the pins, e.g. the stroke width sits inside the ColoredCircle process.
 - Leave enough room between IOBoxes that a label does not touch the next one.
 - Show complex types in an IOBox large enough for their content: Circle about 140 x 61 or more, a Record like Thing 261 x 71. A Record only shows its properties there with "Show object details" enabled in the settings and vvvv restarted.
@@ -35,6 +37,26 @@ Add a rule here whenever chk corrects something that applies to more than one ch
 - Short comments inside a patch are welcome where a node does not explain itself, e.g. Join and Split, which both just read "Vector". One short sentence, font size 7 (smaller than the running text, as in chapters 8 and 30), box 19 px high, close to the right of the node (about 10 px) and at its height.
 - Replace every "PATCH, build by hand" box with the live patch.
 
+## Render windows
+
+Taken from all 118 windows in chapters 8 to 37, which follow this without exception. Set the values on the hidden `Bounds` pin (x, y, width, height). The pin itself always stays hidden, on Renderer and SceneWindow alike: never make it visible on the node, and check for `IsHidden="true"` in the `.vl` after building. In a `.vls` layout, write it as `node renderer  x,y  hidden[Bounds]`.
+
+- Size: Skia Renderer 397 x 276, Stride windows (SceneWindow, TextureWindow) 384 x 240. Never scale a window to its content.
+- Position: the windows of a chapter tile the screen from the top left, in a grid of 393 px per column and 275 px per row.
+
+| | Column 1 | Column 2 | Column 3 | Column 4 |
+|---|---|---|---|---|
+| Row 1 | 9, 10 | 402, 10 | 795, 10 | 1188, 10 |
+| Row 2 | 9, 285 | 402, 285 | 795, 285 | 1188, 285 |
+| Row 3 | 9, 560 | 402, 560 | 795, 560 | |
+
+- Order: the windows follow the reading order of the examples (down the first text column, then the next one) and fill the grid the same way, column by column from top to bottom. No cell is skipped and no window overlaps another.
+- Up to three windows: all in column 1, one below the other.
+- Four or more: two rows per column, so that a text column with two examples usually gets its own window column (28, 30, 33, 34, 36). With seven windows, column 1 takes three (16, 29). Chapters 9 and 15 fill three rows throughout.
+- Title: every window has its own short title that names the example. Examples that belong together are numbered ("Tween 1", "Tween 2").
+- When an example is added, moved to another column or removed, reassign the positions so that the order still fits.
+- Dragging or resizing an open window writes its new place into `Bounds`, and the next save keeps it. So check the values before every commit.
+
 ## Working with vvvv-cli
 
 - Work only in the 8.2-cli editor. Leave vvvv 8.1 out of it until chk says otherwise.
@@ -45,16 +67,18 @@ Add a rule here whenever chk corrects something that applies to more than one ch
 - A comment above a statement is named after it (`comment v6`). To delete or replace a comment, keep the other comment blocks and the blank lines between them as they are, or boxes get recreated elsewhere.
 - Deleting or merging headline and text boxes through `apply` can recreate or shift other boxes, link boxes above all. Try it on a scratch copy first. What works: check that the editor matches the file, save, `close`, remove or merge the `<Pad>` in the `.vl` itself, `run`. This clears the undo history.
 - Paragraphs that follow each other without a patch in between go into one text box, with a blank line between them.
+- Building a new chapter: work on a scratch copy, remove the "PATCH, build by hand" `<Pad>`s from the `.vl` first, add the definitions in one `apply` and the nodes using them in the next. `record X  x,y` or `process X  x,y` in the layout of `application` puts a definition next to the examples, otherwise it lands on the Definitions side. Keep the original document Id when copying back.
+- Adding a single text box to a finished chapter: insert the `<Pad>` in the `.vl` while its tab is closed. Through `apply` the boxes get mixed up and the whole patch may shift. A text change is lost if chk has that box open for editing, so read it back before saving.
 - `Switch` with a Boolean index: `Input` is used for False, `Input 2` for True.
 - Look at a snapshot after each change, and at several for anything animated. Then `check`, then save.
 - Delete the `.vvvv` folder from `help/` when done, as the package includes everything in `help/`.
 - Saving stamps the file with the 8.2-cli version. Chapters 0-37 are mostly on `LanguageVersion="2026.8.0"`: remind chk to set it back before publishing.
 - Do not commit unless chk asks.
 
-## Status (24 Dec 2026)
+## Status (25 Dec 2026)
 
+- Chapter 39: built (three columns, Area example in a Skia Renderer, Log window introduced), waiting for feedback from chk.
 - Chapter 38: patch built, text reviewed with chk, saved in the 8.2-cli editor.
-- Next: chapter 39 (Custom Operations), from its draft in `part-v/`. The Logger example for Dispose is not final (chk).
+- Next after that: chapter 40 (Records & Immutability).
 - The dead link `language/types.html` is replaced by `language/patches.html` in 38, 40, 41 and 43. It is still in `part-v/The Origin of Life.vl` and `part-viii/mutable-collections.md`.
-- Chapters 38, 40, 41, 43, their drafts, these rules and `.claude/CLAUDE.md` were not committed yet.
-- Before publishing: version stamp of chapter 38 back to `2026.8.0`.
+- Before publishing: version stamps of chapters 38 and 39 back to `2026.8.0`.
