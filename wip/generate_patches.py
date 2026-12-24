@@ -28,7 +28,8 @@ REPO = WIP.parent
 
 LANG_VERSION = "2026.8.0"
 
-COL_XS = [72, 552, 1032, 1512]
+COL_X = 72
+COL_STEP = 480
 TOP_Y = 196
 BODY_W = 400
 CHARS_PER_LINE = 59
@@ -252,18 +253,15 @@ def heading_width(text, px_per_char):
 
 def layout(chapter):
     pads = []
-    col, row_y, y = 0, TOP_Y, TOP_Y
-    bottoms = {}
+    col, y = 0, TOP_Y
     prev = None
 
     for i, section in enumerate(chapter["sections"]):
         shares_column = i == 1 and chapter["sections"][0]["heading"] is None
         if i > 0 and not shares_column:
             col += 1
-            if col == len(COL_XS):
-                col, row_y = 0, max(bottoms.values()) + PATCH_SPACE
-            y, prev = row_y, None
-        x = COL_XS[col]
+            y, prev = TOP_Y, None
+        x = COL_X + col * COL_STEP
 
         if section["heading"]:
             y += gap_after(prev)
@@ -280,11 +278,10 @@ def layout(chapter):
                 h = body_height(text)
                 pads.append(pad(x, y, BODY_W, h, text, 9))
             y, prev = y + h, kind
-        bottoms[col] = y
 
     if chapter["resources"]:
         name, links = chapter["resources"]
-        x = COL_XS[col] + 9
+        x = COL_X + col * COL_STEP + 9
         y += PATCH_SPACE if prev == "patch" else GAP + 20
         pads.append(pad(x, y, 216, 25, name, 12))
         y += 31
