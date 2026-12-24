@@ -68,7 +68,7 @@ That is also why, when changing a Record, you store it back into the pad: every 
 
 ## Other Resources
 
-- [The Gray Book on Types](https://thegraybook.vvvv.org/reference/language/types.html)
+- [The Gray Book on Patches](https://thegraybook.vvvv.org/reference/language/patches.html)
 - [The Gray Book on Operations](https://thegraybook.vvvv.org/reference/language/operations.html)
 
 ## Notes

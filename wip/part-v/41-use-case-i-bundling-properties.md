@@ -20,7 +20,7 @@ The real difference, however, is how the circles are managed: all at once, inste
 
 ## Other Resources
 
-- [The Gray Book on Types](https://thegraybook.vvvv.org/reference/language/types.html)
+- [The Gray Book on Patches](https://thegraybook.vvvv.org/reference/language/patches.html)
 
 ## Notes
 - Framing (chk): the payoff is that the values travel as one entity, the Particle. Collecting Particles in a Spread is only the next step, never the argument ("one Spread instead of three" dropped).

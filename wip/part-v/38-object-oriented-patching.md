@@ -18,13 +18,15 @@ The Circle from the chapter about Complex Types does the same on a slightly larg
 
 **Patch:** A Circle node with values feeding in, and a CircleContainsPoint node checking whether a point lies inside the circle. Two input IOBoxes, one output showing the result.
 
-Process nodes are objects as well, like the ColoredCircle from the chapter of the same name: it had input pins for Position, Size and Color, an Update operation that drew the circle, and we placed it three times in the patch to draw three different circles.
+Process nodes are objects as well. Remember the ColoredCircle from the chapter about Process Nodes? It had input pins for Position, Radius and Color, an Update operation that drew the circle, and we placed it three times in the patch to draw three different circles.
 
-Each of those three circles was already an object, we just didn't call it that back then. The ColoredCircle definition is the data type, a blueprint describing what a colored circle is made of and what it does. Every node you then created from it is an object built from that blueprint, also called an instance of that type: one shared data type, three instances of it, each with its own Position, Size and Color.
+Each of those three circles was already an object, and in the chapter about Update and Create we finally called it one. The ColoredCircle definition is the data type, a blueprint describing what a colored circle is made of and what it does. Every node you then created from it is an object built from that blueprint, also called an instance of that type: one shared data type, three instances of it, each with its own Position, Radius and Color.
+
+So in short, an object is an instance of a type: data bundled together with the operations that work on it.
 
 ## A Record from Scratch
 
-In short, an object is an instance of a type: data bundled together with the operations that work on it. Now it's time to build a complex data type of your own, and the default way to do this in VL is a Record. Just like a Vector2 bundles two Floats, you can imagine it as a bundle of properties: named values of any type that exists in vvvv, like Floats, Strings, Vectors and even other Records.
+Now it's time to build a complex data type of your own, and the default way to do this in VL is a Record. Just like a Vector2 bundles two Floats, you can imagine it as a bundle of properties: named values of any type that exists in vvvv, like Floats, Strings, Vectors and even other Records.
 
 To define a new Record, simply type the name you want into the Node Browser and choose "Record". It lands in your patch as an empty definition and at the same time shows up as a new category in the Node Browser, which by default only holds the Create operation.
 
@@ -36,9 +38,7 @@ You might be missing the counterpart to Create here, a Split like Vector2 (Split
 
 ## Inspecting Types and Nodes
 
-Just like any built-in type, your own can be inspected anywhere in your patch: hover over a link carrying a Thing, and you will see the type name in the tooltip. As you go through the rest of this tutorial, this becomes one of the main ways to understand what is happening in your patch.
-
-**Patch:** The Thing placed in an inspection layout with annotated "hover here to see Thing" waypoints. An invitation to interact, not a new lesson.
+Just like any built-in type, your own can be inspected anywhere in your patch: hover over a link carrying a Thing, and you will see the type name in the tooltip. To also see the values inside, enable "Show object details" in Quad Menu > Settings. Restart vvvv afterwards, as the details only show up after that. As you go through the rest of this tutorial, this becomes one of the main ways to understand what is happening in your patch.
 
 Since much of vvvv is built in VL itself, you can open many built-in nodes the same way you opened the Thing, and see how they were defined. Enable Browsable Packages in Quad Menu > Settings, then right-click a node and choose Definition > Open. I highly recommend this as a way to learn: start with nodes you already know well, like the LFO or the Damper, and have a look at how they are built. Just don't start with something like the SceneWindow, which can be quite overwhelming - and yes, now that I've said it, I know exactly which node you will open first. By the end of this tutorial you will know enough of the building blocks to find your way around even in there.
 
@@ -50,14 +50,14 @@ Many of the nodes you use in vvvv are in fact .NET types and operations that VL 
 
 ## Records, Classes, and What's Coming
 
-Before we look ahead, a side note about a common cause of messy documents. When you define a Record, the definition lands wherever you happen to create it - in the Application patch or on the Definitions side of your document. It has been a while since the chapter about Process Nodes introduced that distinction, so here is the short reminder: the Application is the front side of your document, the one vvvv executes. The Definitions side is the back, where your custom data types, processes and operations live, which is also where your Record definitions normally belong. We only break this convention in the tutorial patches, so you can see the definitions right next to the examples.
-
 In the next chapters we will give our types real behavior, and see how defining our own operations turns a bundle of properties into something properly useful. As mentioned at the beginning, there is also a second flavor called Class, which we will take a closer look at later. Until then, every new type we define will be a Record.
+
+One last side note about a common cause of messy documents. When you define a Record, the definition lands wherever you happen to create it - in the Application patch or on the Definitions side of your document. It has been a while since the chapter about Process Nodes introduced that distinction, so here is the short reminder: the Application is the front side of your document, the one vvvv executes. The Definitions side is the back, where your custom data types, processes and operations live, which is also where your Record definitions normally belong. We only break this convention in the tutorial patches, so you can see the definitions right next to the examples.
 
 ## Other Resources
 
 - [The Gray Book on Nodes](https://thegraybook.vvvv.org/reference/language/nodes.html)
-- [The Gray Book on Types](https://thegraybook.vvvv.org/reference/language/types.html)
+- [The Gray Book on Patches](https://thegraybook.vvvv.org/reference/language/patches.html)
 
 ## Notes
 - "Thing" is a deliberate placeholder - signals the type is incidental, the concept is the point. Particle reserved for chapters 41–42.

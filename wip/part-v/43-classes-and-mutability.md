@@ -48,7 +48,7 @@ So a Record keeps its whole history along the chain, while a Class is one thing 
 
 ## Other Resources
 
-- [The Gray Book on Types](https://thegraybook.vvvv.org/reference/language/types.html)
+- [The Gray Book on Patches](https://thegraybook.vvvv.org/reference/language/patches.html)
 - [Mutability in vvvv Gamma (Record vs Class) by TobyK](https://youtu.be/zGufG64WSF4)
 
 ## Notes
