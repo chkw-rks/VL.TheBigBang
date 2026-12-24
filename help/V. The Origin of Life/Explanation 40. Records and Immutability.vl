@@ -1,16 +1,16 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Document xmlns:p="property" xmlns:r="reflection" Id="p7l48VOIubmcJC1Y65P2xH" LanguageVersion="2026.8.0" Version="0.128">
-  <NugetDependency Id="26DWCaVGqQyCmjqIZI7ZVJ" Location="VL.CoreLib" />
-  <Patch Id="5SJ0RVyXjDLJ5gPUqbFESD">
-    <Canvas Id="1Xqy75vnItJkH7eBA183ZG" DefaultCategory="Main" BordersChecked="false" CanvasType="FullCategory" />
-    <Node Name="Application" Bounds="100,100" Id="3QEsm20loT5w9iV69gkU9d">
+  <NugetDependency Id="0KekAi8sWXPSoMhWlBIz4f" Location="VL.CoreLib" />
+  <Patch Id="3Jx88MqeXBfCtkiRk37nqQ">
+    <Canvas Id="3qgdhnLM1CitLaJ0AAAsEp" DefaultCategory="Main" BordersChecked="false" CanvasType="FullCategory" />
+    <Node Name="Application" Bounds="100,100" Id="25o01n5LpXuhyqjrw22FG6">
       <p:NodeReference>
         <Choice Kind="ContainerDefinition" Name="Process" />
         <CategoryReference Kind="Category" Name="Primitive" />
       </p:NodeReference>
-      <Patch Id="5344d8D98vY2StHRRu7L9H">
-        <Canvas Id="5bWI1lTMIrXJVrIBuxU58S" CanvasType="Group">
-          <Pad Id="6P0doyysD1OWzHAqdwgWdy" Bounds="72,113,447,46" ShowValueBox="true" isIOBox="true" Value="40. Records &amp; Immutability">
+      <Patch Id="4POouCBQZCH6v8DcqUciCG">
+        <Canvas Id="2OyhO4K6O0R9NCtga35SIE" CanvasType="Group">
+          <Pad Id="1WqCUkMoThoX8HkrhhDfDg" Bounds="72,113,447,46" ShowValueBox="true" isIOBox="true" Value="40. Records &amp; Immutability">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -19,7 +19,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="1ix2KFcrZchDfDTxVtyVTE" Bounds="72,86,325,25" ShowValueBox="true" isIOBox="true" Value="VL.TheBigBang">
+          <Pad Id="3DQJPwV3LSOy9JTKuZ0vz3" Bounds="72,86,325,25" ShowValueBox="true" isIOBox="true" Value="VL.TheBigBang">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -29,7 +29,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="01B0V9C1HcERofI91rkbEV" Bounds="552,86,66,15" ShowValueBox="true" isIOBox="true" Value="Made by chk">
+          <Pad Id="4gC7XQNB6QDLvyue7UAPsM" Bounds="552,86,66,15" ShowValueBox="true" isIOBox="true" Value="Made by chk">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -38,25 +38,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="5cRHWsYswjkLsv3VaVjlCG" Bounds="617,86,140,19" ShowValueBox="true" isIOBox="true" Value="https://www.3e8.studio">
-            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
-              <Choice Kind="TypeFlag" Name="String" />
-            </p:TypeAnnotation>
-            <p:ValueBoxSettings>
-              <p:fontsize p:Type="Int32">7</p:fontsize>
-              <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Link</p:stringtype>
-            </p:ValueBoxSettings>
-          </Pad>
-          <Pad Id="35yC2Hrpkb2tTaCnSpLVKL" Bounds="792,86,369,15" ShowValueBox="true" isIOBox="true" Value="If you find this material helpful, please consider supporting its development via">
-            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
-              <Choice Kind="TypeFlag" Name="String" />
-            </p:TypeAnnotation>
-            <p:ValueBoxSettings>
-              <p:fontsize p:Type="Int32">7</p:fontsize>
-              <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
-            </p:ValueBoxSettings>
-          </Pad>
-          <Pad Id="66Yc90vynO33fDQsQWYdgZ" Bounds="1160,86,140,19" ShowValueBox="true" isIOBox="true" Value="https://www.ko-fi.com/chk">
+          <Pad Id="4kCmyj9xA3NqFII4Joxy5W" Bounds="617,86,140,19" ShowValueBox="true" isIOBox="true" Value="https://www.3e8.studio">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -65,7 +47,25 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Link</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="0ZfxzfCJdMhgbrIF6HTf7Q" Bounds="72,196,400,500" ShowValueBox="true" isIOBox="true" Value="Since the beginning of this part of the tutorial you have learned the basics of setting up a Record, so here they are once more in short... just for the record. A Record is the default way to define your own data type in VL, a blueprint of what something is made of and what it does, including its properties and its operations. To define one, type its name into the Node Browser and choose &quot;Record&quot;, add a pad for each property, like the Position and Size of our Thing, and give it its first two operations: Create, which bundles the values into one Record, and Split, which hands them back.&#xD;&#xA;&#xD;&#xA;In the last chapter we assigned the links of Split by hand to see what happens inside, but you don't have to do that every time: select the pads and press Ctrl+K, and vvvv creates Create and Split for you, with an input on Create and an output on Split for every selected pad, all links assigned.&#xD;&#xA;&#xD;&#xA;What Records are good for, you will see in the two use cases after this chapter: bundling values that belong together, so they travel through your patch as one, and creating and destroying objects at runtime, something no Process node can do. Before that, let's see how a Record behaves.&#xD;&#xA;">
+          <Pad Id="5EFxYpDHKRh1HdgK6XY29F" Bounds="792,86,369,15" ShowValueBox="true" isIOBox="true" Value="If you find this material helpful, please consider supporting its development via">
+            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
+              <Choice Kind="TypeFlag" Name="String" />
+            </p:TypeAnnotation>
+            <p:ValueBoxSettings>
+              <p:fontsize p:Type="Int32">7</p:fontsize>
+              <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
+            </p:ValueBoxSettings>
+          </Pad>
+          <Pad Id="5o48vdOg6xNjCk3mjpmnjM" Bounds="1160,86,140,19" ShowValueBox="true" isIOBox="true" Value="https://www.ko-fi.com/chk">
+            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
+              <Choice Kind="TypeFlag" Name="String" />
+            </p:TypeAnnotation>
+            <p:ValueBoxSettings>
+              <p:fontsize p:Type="Int32">7</p:fontsize>
+              <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Link</p:stringtype>
+            </p:ValueBoxSettings>
+          </Pad>
+          <Pad Id="5ehm92524mtG0Px0oXq0XP" Bounds="72,196,400,500" ShowValueBox="true" isIOBox="true" Value="Since the beginning of this part of the tutorial you have learned the basics of setting up a Record, so here they are once more in short... just for the record. A Record is the default way to define your own data type in VL, a blueprint of what something is made of and what it does, including its properties and its operations. To define one, type its name into the Node Browser and choose &quot;Record&quot;, add a pad for each property, like the Position and Size of our Thing, and give it its first two operations: Create, which bundles the values into one Record, and Split, which hands them back.&#xD;&#xA;&#xD;&#xA;In the last chapter we assigned the links of Split by hand to see what happens inside, but you don't have to do that every time: select the pads and press Ctrl+K, and vvvv creates Create and Split for you, with an input on Create and an output on Split for every selected pad, all links assigned.&#xD;&#xA;&#xD;&#xA;What Records are good for, you will see in the two use cases after this chapter: bundling values that belong together, so they travel through your patch as one, and creating and destroying objects at runtime, something no Process node can do. Before that, let's see how a Record behaves.&#xD;&#xA;">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -74,7 +74,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="3RWMF6kociejheFOVblYAT" Bounds="72,736,400,120" ShowValueBox="true" isIOBox="true" Value="PATCH, build by hand:&#xD;&#xA;The Thing definition opened: Position and Size pads, Create (white links) and Split in its own color, as generated by Ctrl+K. In the Application: Create Thing with two input IOBoxes (Position, Size) → Split → two IOBoxes showing the values again.">
+          <Pad Id="1UohdRJz8QSuHTwcU3ySwN" Bounds="72,736,400,120" ShowValueBox="true" isIOBox="true" Value="PATCH, build by hand:&#xD;&#xA;The Thing definition opened: Position and Size pads, Create (white links) and Split in its own color, as generated by Ctrl+K. In the Application: Create Thing with two input IOBoxes (Position, Size) → Split → two IOBoxes showing the values again.">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -83,7 +83,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="2yspxKyZ9tDvRc35tLe1Pa" Bounds="72,1456,260,31" ShowValueBox="true" isIOBox="true" Value="Where a Record Lives">
+          <Pad Id="2Y6hcKAPe3WetXQ6qnV5eG" Bounds="72,1456,260,31" ShowValueBox="true" isIOBox="true" Value="Where a Record Lives">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -92,7 +92,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="5QA5S2HQAkzUMOOXZspl6o" Bounds="72,1493,400,386" ShowValueBox="true" isIOBox="true" Value="You work with a Record entirely through its operations: you place them as nodes wherever you need them and pass the Record through. Everything a Process node sets up inside itself is now in your hands - which operation is called when, and where the Record lives between frames.&#xD;&#xA;&#xD;&#xA;Where it lives is quickly answered: as you know from the chapter about Pads, a pad keeps a value from one frame to the next, and a value of your own data type is no exception. In the example below, a Thing is created once on Create and stored in a pad, just like the Dictionary in the chapter about Dictionaries. From there you can read it whenever you need it, or replace it with a changed one.&#xD;&#xA;&#xD;&#xA;Doing all this yourself is more work, but it is also what makes Records so flexible: a Record is a value just like a Float or a Vector2, so you can store it wherever you like, pass it anywhere in your patch, or collect hundreds of them in a Spread.&#xD;&#xA;">
+          <Pad Id="446PPZMnlUJxAJV5fWXVbh" Bounds="72,1493,400,386" ShowValueBox="true" isIOBox="true" Value="You work with a Record entirely through its operations: you place them as nodes wherever you need them and pass the Record through. Everything a Process node sets up inside itself is now in your hands - which operation is called when, and where the Record lives between frames.&#xD;&#xA;&#xD;&#xA;Where it lives is quickly answered: as you know from the chapter about Pads, a pad keeps a value from one frame to the next, and a value of your own data type is no exception. In the example below, a Thing is created once on Create and stored in a pad, just like the Dictionary in the chapter about Dictionaries. From there you can read it whenever you need it, or replace it with a changed one.&#xD;&#xA;&#xD;&#xA;Doing all this yourself is more work, but it is also what makes Records so flexible: a Record is a value just like a Float or a Vector2, so you can store it wherever you like, pass it anywhere in your patch, or collect hundreds of them in a Spread.&#xD;&#xA;">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -101,7 +101,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="4QaUAZXayg0mxslDZDP9ef" Bounds="72,1919,400,120" ShowValueBox="true" isIOBox="true" Value="PATCH, build by hand:&#xD;&#xA;A pad of type Thing holding one Thing, read and passed into Split, with IOBoxes showing Position and Size. The pad's first Thing comes from a Create Thing node assigned to the patch's Create (white link), as with the Dictionary in ch. 26.">
+          <Pad Id="1daPtjfE2dlYUEUvL5EH1R" Bounds="72,1919,400,120" ShowValueBox="true" isIOBox="true" Value="PATCH, build by hand:&#xD;&#xA;A pad of type Thing holding one Thing, read and passed into Split, with IOBoxes showing Position and Size. The pad's first Thing comes from a Create Thing node assigned to the patch's Create (white link), as with the Dictionary in ch. 26.">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -110,7 +110,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="5xh08i0MnzwNdFm57YFVVA" Bounds="552,196,227,31" ShowValueBox="true" isIOBox="true" Value="Changing a Record">
+          <Pad Id="5RiFmtQr7jPGwyxPI2c82X" Bounds="552,196,227,31" ShowValueBox="true" isIOBox="true" Value="Changing a Record">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -119,7 +119,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="4aGJYef9Fs8RPB15K0VYGL" Bounds="552,233,400,500" ShowValueBox="true" isIOBox="true" Value="Changing a Record follows the same ground rule as any other value in vvvv, as you know from the chapters about Pads and Managing Spreads: the pad that keeps the Record is placed twice in your patch, you read the Record from one, change it on the way and store the result in the other, so the change is still there in the next frame. In the example below, SetPosition sits between the two pads, takes the Thing and hands you one with a new Position, which goes into the second pad.&#xD;&#xA;&#xD;&#xA;If you take a closer look at its pins, you will see the Record going in at the top through the State Input, just like on Split. What is new is the State Output at the bottom, where a Record with the change applied comes out. And since what comes out is a Record of the same type, you can pass it straight on to the next operation, or store it in the pad.&#xD;&#xA;&#xD;&#xA;Wired like that, SetPosition runs every frame, but usually a change should only happen at a certain moment. Just like back in the chapter about Pads, you could put it into an If region for that, or simply use its Apply pin: show it via right-click &gt; Configure, and the operation only does its job when Apply is true. Otherwise the Record passes through untouched.&#xD;&#xA;">
+          <Pad Id="558rsmfIauJoCXlDNsFp3l" Bounds="552,233,400,500" ShowValueBox="true" isIOBox="true" Value="Changing a Record follows the same ground rule as any other value in vvvv, as you know from the chapters about Pads and Managing Spreads: the pad that keeps the Record is placed twice in your patch, you read the Record from one, change it on the way and store the result in the other, so the change is still there in the next frame. In the example below, SetPosition sits between the two pads, takes the Thing and hands you one with a new Position, which goes into the second pad.&#xD;&#xA;&#xD;&#xA;If you take a closer look at its pins, you will see the Record going in at the top through the State Input, just like on Split. What is new is the State Output at the bottom, where a Record with the change applied comes out. And since what comes out is a Record of the same type, you can pass it straight on to the next operation, or store it in the pad.&#xD;&#xA;&#xD;&#xA;Wired like that, SetPosition runs every frame, but usually a change should only happen at a certain moment. Just like back in the chapter about Pads, you could put it into an If region for that, or simply use its Apply pin: show it via right-click &gt; Configure, and the operation only does its job when Apply is true. Otherwise the Record passes through untouched.&#xD;&#xA;">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -128,7 +128,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="6xyTWMqTaiXAjm2VgyY3A8" Bounds="552,773,400,101" ShowValueBox="true" isIOBox="true" Value="PATCH, build by hand:&#xD;&#xA;The pad placed twice with SetPosition in between (Position IOBox, Bang on its Apply pin), Split + IOBoxes after the pad. The Thing definition opened with SetPosition, State Input/Output annotated.">
+          <Pad Id="326eMc6kmBG2OIr9bHkgBN" Bounds="552,773,400,101" ShowValueBox="true" isIOBox="true" Value="PATCH, build by hand:&#xD;&#xA;The pad placed twice with SetPosition in between (Position IOBox, Bang on its Apply pin), Split + IOBoxes after the pad. The Thing definition opened with SetPosition, State Input/Output annotated.">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -137,7 +137,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="1xlnYHsc7AYgcbQtAKVVRO" Bounds="1032,196,249,31" ShowValueBox="true" isIOBox="true" Value="Setters and Getters">
+          <Pad Id="4NOeXKH4mUtXwV1GaLDJfm" Bounds="1032,196,249,31" ShowValueBox="true" isIOBox="true" Value="Setters and Getters">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -146,7 +146,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="5nc9QlJEc3tbn63c9AeZKB" Bounds="1032,233,400,291" ShowValueBox="true" isIOBox="true" Value="SetPosition is a so-called setter: a member operation that sets one property of a Record and hands you a Record with the new value. Its counterpart is the getter, which reads a single property without changing anything. Basically, a getter is like a Split that hands you just one value, but it can just as well calculate something from the properties first.&#xD;&#xA;&#xD;&#xA;You don't have to build either of them by hand: select the pads in the Record definition and press Ctrl+Shift+K, and vvvv creates a getter and a setter for each, named after the property. That is how the Thing in the example below got Position and SetPosition, Size and SetSize, each with a link color of its own.&#xD;&#xA;">
+          <Pad Id="1nJqA7dgURn2KfktyTt8ln" Bounds="1032,233,400,291" ShowValueBox="true" isIOBox="true" Value="SetPosition is a so-called setter: a member operation that sets one property of a Record and hands you a Record with the new value. Its counterpart is the getter, which reads a single property without changing anything. Basically, a getter is like a Split that hands you just one value, but it can just as well calculate something from the properties first.&#xD;&#xA;&#xD;&#xA;You don't have to build either of them by hand: select the pads in the Record definition and press Ctrl+Shift+K, and vvvv creates a getter and a setter for each, named after the property. That is how the Thing in the example below got Position and SetPosition, Size and SetSize, each with a link color of its own.&#xD;&#xA;">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -155,7 +155,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="3gvfkRh7A91eeXrqoYIYQG" Bounds="1032,564,400,101" ShowValueBox="true" isIOBox="true" Value="PATCH, build by hand:&#xD;&#xA;The Thing definition with Position/SetPosition and Size/SetSize generated via Ctrl+Shift+K, each in its own color. In the Application: the Thing from the pad branching into the getter Size and into Split, with IOBoxes.">
+          <Pad Id="3Sw0uZWd7naciRmNjp1CRu" Bounds="1032,564,400,101" ShowValueBox="true" isIOBox="true" Value="PATCH, build by hand:&#xD;&#xA;The Thing definition with Position/SetPosition and Size/SetSize generated via Ctrl+Shift+K, each in its own color. In the Application: the Thing from the pad branching into the getter Size and into Split, with IOBoxes.">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -164,7 +164,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="3fZXSFPkfU9oZd27r4YR81" Bounds="1512,196,150,31" ShowValueBox="true" isIOBox="true" Value="Update">
+          <Pad Id="735QYWvqzBdgwcuEl4pVC4" Bounds="1512,196,150,31" ShowValueBox="true" isIOBox="true" Value="Update">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -173,7 +173,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="6CH7VyXObfv3vdH4c2JLrf" Bounds="1512,233,400,348" ShowValueBox="true" isIOBox="true" Value="A setter changes one property at a time, with the value you hand it. Often, though, a Record should move on by its own rules, like the Thing in the example below, which drifts a little further every frame, and for that it can have an Update, just like a Process node. A new Record doesn't come with one by default, so you add it yourself.&#xD;&#xA;&#xD;&#xA;Even though its links are gray like those of the Update you know, nobody calls it for you. A Process node is a convenience in that respect, since vvvv sets up its Update and runs it every frame, all by itself. With a Record, that part is in your hands: its Update is an operation like any other, so it only runs where you place it as a node, usually between the two pads, and from there once every frame along with the rest of your patch. Leave it out, and your Thing simply stands still. The same goes for Dispose: on a Record, nobody calls it for you either.&#xD;&#xA;">
+          <Pad Id="0xalchDPNu5qxaIDg54Aed" Bounds="1512,233,400,348" ShowValueBox="true" isIOBox="true" Value="A setter changes one property at a time, with the value you hand it. Often, though, a Record should move on by its own rules, like the Thing in the example below, which drifts a little further every frame, and for that it can have an Update, just like a Process node. A new Record doesn't come with one by default, so you add it yourself.&#xD;&#xA;&#xD;&#xA;Even though its links are gray like those of the Update you know, nobody calls it for you. A Process node is a convenience in that respect, since vvvv sets up its Update and runs it every frame, all by itself. With a Record, that part is in your hands: its Update is an operation like any other, so it only runs where you place it as a node, usually between the two pads, and from there once every frame along with the rest of your patch. Leave it out, and your Thing simply stands still. The same goes for Dispose: on a Record, nobody calls it for you either.&#xD;&#xA;">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -182,7 +182,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="0RJeieul0S70UEzgd4722j" Bounds="1512,621,400,120" ShowValueBox="true" isIOBox="true" Value="PATCH, build by hand:&#xD;&#xA;The Thing definition with an Update operation (gray links) that adds a small offset to the Position. In the Application: the pad placed twice with Update Thing in between, Split + IOBoxes after the pad showing the Position changing every frame.">
+          <Pad Id="2ljrbceNFzHNK54QYd0FRn" Bounds="1512,621,400,120" ShowValueBox="true" isIOBox="true" Value="PATCH, build by hand:&#xD;&#xA;The Thing definition with an Update operation (gray links) that adds a small offset to the Position. In the Application: the pad placed twice with Update Thing in between, Split + IOBoxes after the pad showing the Position changing every frame.">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -191,7 +191,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="7VtX5JbW3J8slWwnajx337" Bounds="72,2639,172,31" ShowValueBox="true" isIOBox="true" Value="Immutability">
+          <Pad Id="6nORkNMkdcQH2EFyCXlztN" Bounds="1992,196,172,31" ShowValueBox="true" isIOBox="true" Value="Immutability">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -200,7 +200,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="2g7u6KCHZmndJjKLiiTNsq" Bounds="72,2676,400,424" ShowValueBox="true" isIOBox="true" Value="Back in the chapter about Dictionaries I promised that we would get to mutability, and now is the time for the first half of it: immutability, which is simply another word for unchangeable. In fact, you have been working with immutable values all along: every link in your patch carries its own value, and nothing that happens further down can reach back and change it.&#xD;&#xA;&#xD;&#xA;Of course, that doesn't mean that the data in your application can't change. It is just that a node never changes the value it gets, it hands you a new one with the change applied, and that new value travels on along the links.&#xD;&#xA;&#xD;&#xA;This is exactly what makes immutability so handy in vvvv: you can branch a link into as many places as you like without one branch ever affecting another, so you never have to wonder whether some node elsewhere in your patch has changed your data behind your back. That is why most of the types you have used so far, from Floats and Vector2s to Spreads, are immutable.&#xD;&#xA;">
+          <Pad Id="537MzNrQt9DcVSZlR4MBpe" Bounds="1992,233,400,424" ShowValueBox="true" isIOBox="true" Value="Back in the chapter about Dictionaries I promised that we would get to mutability, and now is the time for the first half of it: immutability, which is simply another word for unchangeable. In fact, you have been working with immutable values all along: every link in your patch carries its own value, and nothing that happens further down can reach back and change it.&#xD;&#xA;&#xD;&#xA;Of course, that doesn't mean that the data in your application can't change. It is just that a node never changes the value it gets, it hands you a new one with the change applied, and that new value travels on along the links.&#xD;&#xA;&#xD;&#xA;This is exactly what makes immutability so handy in vvvv: you can branch a link into as many places as you like without one branch ever affecting another, so you never have to wonder whether some node elsewhere in your patch has changed your data behind your back. That is why most of the types you have used so far, from Floats and Vector2s to Spreads, are immutable.&#xD;&#xA;">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -209,7 +209,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="2SlhvJ1rTwSWlY0486xP7b" Bounds="552,2639,271,31" ShowValueBox="true" isIOBox="true" Value="Records Are Immutable">
+          <Pad Id="21ttn1sm2or22PsSngOf3h" Bounds="2472,196,271,31" ShowValueBox="true" isIOBox="true" Value="Records Are Immutable">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -218,7 +218,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="0gGALaS32qHg4hSeXRX4PH" Bounds="552,2676,400,291" ShowValueBox="true" isIOBox="true" Value="The same goes for the default way to define your own data type: Records are immutable. A setter doesn't touch the Record that went in, it hands you a new one with the new value at its State Output. You can see this in the example below: one Thing is passed into two SetPosition nodes with different values, each followed by a Split, and straight into a third Split. The first two show their new Positions, and the third still shows the original.&#xD;&#xA;&#xD;&#xA;That is also why, when changing a Record, you store it back into the pad: every change gives you a new Record, and the pad is where it survives to the next frame. Classes are the second half of the story, and we will get to them in the chapter about Classes and Mutability.&#xD;&#xA;">
+          <Pad Id="7jSd9NkaD2QtAoMsyiTlZm" Bounds="2472,233,400,291" ShowValueBox="true" isIOBox="true" Value="The same goes for the default way to define your own data type: Records are immutable. A setter doesn't touch the Record that went in, it hands you a new one with the new value at its State Output. You can see this in the example below: one Thing is passed into two SetPosition nodes with different values, each followed by a Split, and straight into a third Split. The first two show their new Positions, and the third still shows the original.&#xD;&#xA;&#xD;&#xA;That is also why, when changing a Record, you store it back into the pad: every change gives you a new Record, and the pad is where it survives to the next frame. Classes are the second half of the story, and we will get to them in the chapter about Classes and Mutability.&#xD;&#xA;">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -227,7 +227,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="49FbS2KddsYeb5dY6SESBd" Bounds="552,3007,400,101" ShowValueBox="true" isIOBox="true" Value="PATCH, build by hand:&#xD;&#xA;One Thing (Create with IOBoxes) branching three ways: into SetPosition with one value → Split, into SetPosition with another value → Split, and straight into Split. Three different results, the original unchanged.">
+          <Pad Id="34BOtVUf3QOE3L5zfyv3vu" Bounds="2472,564,400,101" ShowValueBox="true" isIOBox="true" Value="PATCH, build by hand:&#xD;&#xA;One Thing (Create with IOBoxes) branching three ways: into SetPosition with one value → Split, into SetPosition with another value → Split, and straight into Split. Three different results, the original unchanged.">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -236,7 +236,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="6cGrx9CzQa9lzjh1BkrgG5" Bounds="561,3708,216,25" ShowValueBox="true" isIOBox="true" Value="Other Resources">
+          <Pad Id="5Ykj7hqpnWdES3xM9jHUjx" Bounds="2481,1265,216,25" ShowValueBox="true" isIOBox="true" Value="Other Resources">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -245,7 +245,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="5wmp0niUa5M1J1K5tj5kVN" Bounds="561,3739,197,19" ShowValueBox="true" isIOBox="true" Value="The Gray Book on Types">
+          <Pad Id="3OtteDY5t1ClMJTPebNW0v" Bounds="2481,1296,197,19" ShowValueBox="true" isIOBox="true" Value="The Gray Book on Types">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -254,7 +254,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="3W575FVK31mDe9c51PH9TF" Bounds="561,3758,378,19" ShowValueBox="true" isIOBox="true" Value="https://thegraybook.vvvv.org/reference/language/types.html">
+          <Pad Id="37zI3j8ITk6MvRvvGjKvzv" Bounds="2481,1315,378,19" ShowValueBox="true" isIOBox="true" Value="https://thegraybook.vvvv.org/reference/language/types.html">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -263,7 +263,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Link</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="2VzPgOfFTa867WQeKk82NU" Bounds="561,3789,209,19" ShowValueBox="true" isIOBox="true" Value="The Gray Book on Operations">
+          <Pad Id="2wJmxSgv9rYx0BVfAVdZAE" Bounds="2481,1346,209,19" ShowValueBox="true" isIOBox="true" Value="The Gray Book on Operations">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -272,7 +272,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="6SIC2jKp4R00QQDt7OovGD" Bounds="561,3808,408,19" ShowValueBox="true" isIOBox="true" Value="https://thegraybook.vvvv.org/reference/language/operations.html">
+          <Pad Id="5RHqedLCmhfypMjsWg3BbA" Bounds="2481,1365,408,19" ShowValueBox="true" isIOBox="true" Value="https://thegraybook.vvvv.org/reference/language/operations.html">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -282,18 +282,18 @@
             </p:ValueBoxSettings>
           </Pad>
         </Canvas>
-        <Patch Id="69B3zwqWj032CcruESocuB" Name="Create" />
-        <Patch Id="6GC1YZ70oXwv9sLOi5TG75" Name="Update" />
-        <ProcessDefinition Id="5qFEUV4OH3Ck9g7zwRJ5JT">
-          <Fragment Id="4UkbbKDkJYaSGI676cwvfz" Patch="69B3zwqWj032CcruESocuB" Enabled="true" />
-          <Fragment Id="1mBmdFrRhZFnNPalLFBG1s" Patch="6GC1YZ70oXwv9sLOi5TG75" Enabled="true" />
+        <Patch Id="2rI4lUAYafzgbxh8AMr4Ka" Name="Create" />
+        <Patch Id="0GluDsbnWVmLUWxVpJvjGd" Name="Update" />
+        <ProcessDefinition Id="3L2kMCqD12A9n5dLyIuHdd">
+          <Fragment Id="3nmxWbCQvBB302enMIohvy" Patch="2rI4lUAYafzgbxh8AMr4Ka" Enabled="true" />
+          <Fragment Id="3KMHdzvg9MyhgxILue5NBD" Patch="0GluDsbnWVmLUWxVpJvjGd" Enabled="true" />
         </ProcessDefinition>
       </Patch>
     </Node>
   </Patch>
-  <NugetDependency Id="7WzdfY4kn54vQqWBWVdR4U" Location="VL.Stride" />
-  <NugetDependency Id="7O2U1Z83orQAPkuBL2n6p6" Location="VL.Skia" />
-  <DocumentDependency Id="1SbAYKQB6zPVVfo8rOWJNG" Location="../../include/Nodes.vl" />
-  <DocumentDependency Id="4Kn8NqUPDZCmDDIeqZIMMG" Location="../../VL.TheBigBang.vl" />
-  <NugetDependency Id="0rYN5JnvfaYIEWvNPL9Z0M" Location="VL.Stride.TextureFX" />
+  <NugetDependency Id="1qZ9f0Gelhtx1qlknfNaud" Location="VL.Stride" />
+  <NugetDependency Id="1lyc8V60ND7duqCnd82Ylp" Location="VL.Skia" />
+  <DocumentDependency Id="00Zvdt6uIGBPySI12r5vWM" Location="../../include/Nodes.vl" />
+  <DocumentDependency Id="0C1VRNrCy7v9t1WznGVr7r" Location="../../VL.TheBigBang.vl" />
+  <NugetDependency Id="2BSPHC4XGCNkWjQMWYLVBA" Location="VL.Stride.TextureFX" />
 </Document>

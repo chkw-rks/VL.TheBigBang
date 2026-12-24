@@ -1,16 +1,16 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Document xmlns:p="property" xmlns:r="reflection" Id="S0JwmeCCvDHORAqOjFvQYC" LanguageVersion="2026.8.0" Version="0.128">
-  <NugetDependency Id="1rIY6oBfHZThWkGXOV0tYh" Location="VL.CoreLib" />
-  <Patch Id="3C3wKK7RT6V00Qzz0hjNbQ">
-    <Canvas Id="4pUFOEzMq37lOkBxYkvRVr" DefaultCategory="Main" BordersChecked="false" CanvasType="FullCategory" />
-    <Node Name="Application" Bounds="100,100" Id="0PEWgAvF79HBgD2rn8JIVb">
+  <NugetDependency Id="3Xn8xcN156NuPknAec9uKG" Location="VL.CoreLib" />
+  <Patch Id="4EcI7Ut2tvVhlXW5jRqmt8">
+    <Canvas Id="4R5DHyxsIVUFcS5qVmnKFY" DefaultCategory="Main" BordersChecked="false" CanvasType="FullCategory" />
+    <Node Name="Application" Bounds="100,100" Id="2r2JOTnxQrQN6CcprgXVil">
       <p:NodeReference>
         <Choice Kind="ContainerDefinition" Name="Process" />
         <CategoryReference Kind="Category" Name="Primitive" />
       </p:NodeReference>
-      <Patch Id="6aBoWDMsZpZUNjLZZfXmnX">
-        <Canvas Id="39LnGe9ELjp93XqgdsfiX4" CanvasType="Group">
-          <Pad Id="4O74NyUAYVHPRGwetMhwBg" Bounds="72,113,413,46" ShowValueBox="true" isIOBox="true" Value="43. Classes &amp; Mutability">
+      <Patch Id="57zWxl8gWslffTfAuDNLUY">
+        <Canvas Id="5yytN2oFsycamC2aQRCfqd" CanvasType="Group">
+          <Pad Id="01aPvcajUbITQ3Zg8iztpq" Bounds="72,113,413,46" ShowValueBox="true" isIOBox="true" Value="43. Classes &amp; Mutability">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -19,7 +19,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="0m0IWQQWHXuuY4ah5yRhgM" Bounds="72,86,325,25" ShowValueBox="true" isIOBox="true" Value="VL.TheBigBang">
+          <Pad Id="2fzb7wbxZELJU4hgTUgpjI" Bounds="72,86,325,25" ShowValueBox="true" isIOBox="true" Value="VL.TheBigBang">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -29,7 +29,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="1QKTms5m0LEilz8XqCFWwn" Bounds="552,86,66,15" ShowValueBox="true" isIOBox="true" Value="Made by chk">
+          <Pad Id="0eWPRUhxv5MRS4FLrhKEEH" Bounds="552,86,66,15" ShowValueBox="true" isIOBox="true" Value="Made by chk">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -38,25 +38,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="3JrwyAvDgOHNHiWmh7uEig" Bounds="617,86,140,19" ShowValueBox="true" isIOBox="true" Value="https://www.3e8.studio">
-            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
-              <Choice Kind="TypeFlag" Name="String" />
-            </p:TypeAnnotation>
-            <p:ValueBoxSettings>
-              <p:fontsize p:Type="Int32">7</p:fontsize>
-              <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Link</p:stringtype>
-            </p:ValueBoxSettings>
-          </Pad>
-          <Pad Id="2fuKIe3qlDfDLrNmpiJANr" Bounds="792,86,369,15" ShowValueBox="true" isIOBox="true" Value="If you find this material helpful, please consider supporting its development via">
-            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
-              <Choice Kind="TypeFlag" Name="String" />
-            </p:TypeAnnotation>
-            <p:ValueBoxSettings>
-              <p:fontsize p:Type="Int32">7</p:fontsize>
-              <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
-            </p:ValueBoxSettings>
-          </Pad>
-          <Pad Id="2knsGUJKPZLo1y8QICB8Ib" Bounds="1160,86,140,19" ShowValueBox="true" isIOBox="true" Value="https://www.ko-fi.com/chk">
+          <Pad Id="0Q22XXDMHXh2SDB92DZmpS" Bounds="617,86,140,19" ShowValueBox="true" isIOBox="true" Value="https://www.3e8.studio">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -65,7 +47,25 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Link</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="34JzDVZga2ADm5y2TVLKz9" Bounds="72,196,400,614" ShowValueBox="true" isIOBox="true" Value="At the end of the chapter about Records and Immutability I promised you the second half of the story, and here it is: the Class, the second flavor of defining a data type of your own, as mentioned back in the chapter about Object-Oriented Patching. Looking at it from the outside, you will hardly notice a difference. You define a Class just like a Record, by typing its name into the Node Browser and choosing &quot;Class&quot;, and you give it properties and operations exactly the same way. In fact, the only way to tell the two apart in the Patch Explorer is the little R or C next to each definition.&#xD;&#xA;&#xD;&#xA;And it doesn't stop at the definition: everything you have learned about Records applies to Classes just the same. The same shortcuts give you Create and Split, getters and setters, and an Update is something you add yourself and call wherever you need it, as on a Record. In the example below, our good old Thing has got a twin called MutableThing, a Class with the same Position and Size, the same SetSize and the same Update.&#xD;&#xA;&#xD;&#xA;A MutableThing doesn't need to be stored back into a pad when it changes, and that is the only difference in the way you patch with them. As you know by now, the pad keeping a Thing has to be placed twice: you read the Thing from one, change it on the way and store the result in the other, because every change gives you a new Thing that would otherwise be gone by the next frame. With the MutableThing, that second pad simply isn't needed. You read it from the pad, call SetSize or its Update on it, and that's it: the change is already in the instance the pad holds.&#xD;&#xA;">
+          <Pad Id="2MZ3ZozToSFevVdLjQdxKg" Bounds="792,86,369,15" ShowValueBox="true" isIOBox="true" Value="If you find this material helpful, please consider supporting its development via">
+            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
+              <Choice Kind="TypeFlag" Name="String" />
+            </p:TypeAnnotation>
+            <p:ValueBoxSettings>
+              <p:fontsize p:Type="Int32">7</p:fontsize>
+              <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
+            </p:ValueBoxSettings>
+          </Pad>
+          <Pad Id="5wp2oSbPKUFf9sLdCkc9Cg" Bounds="1160,86,140,19" ShowValueBox="true" isIOBox="true" Value="https://www.ko-fi.com/chk">
+            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
+              <Choice Kind="TypeFlag" Name="String" />
+            </p:TypeAnnotation>
+            <p:ValueBoxSettings>
+              <p:fontsize p:Type="Int32">7</p:fontsize>
+              <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Link</p:stringtype>
+            </p:ValueBoxSettings>
+          </Pad>
+          <Pad Id="4pvbJZlEMUWU780B5QUmrv" Bounds="72,196,400,614" ShowValueBox="true" isIOBox="true" Value="At the end of the chapter about Records and Immutability I promised you the second half of the story, and here it is: the Class, the second flavor of defining a data type of your own, as mentioned back in the chapter about Object-Oriented Patching. Looking at it from the outside, you will hardly notice a difference. You define a Class just like a Record, by typing its name into the Node Browser and choosing &quot;Class&quot;, and you give it properties and operations exactly the same way. In fact, the only way to tell the two apart in the Patch Explorer is the little R or C next to each definition.&#xD;&#xA;&#xD;&#xA;And it doesn't stop at the definition: everything you have learned about Records applies to Classes just the same. The same shortcuts give you Create and Split, getters and setters, and an Update is something you add yourself and call wherever you need it, as on a Record. In the example below, our good old Thing has got a twin called MutableThing, a Class with the same Position and Size, the same SetSize and the same Update.&#xD;&#xA;&#xD;&#xA;A MutableThing doesn't need to be stored back into a pad when it changes, and that is the only difference in the way you patch with them. As you know by now, the pad keeping a Thing has to be placed twice: you read the Thing from one, change it on the way and store the result in the other, because every change gives you a new Thing that would otherwise be gone by the next frame. With the MutableThing, that second pad simply isn't needed. You read it from the pad, call SetSize or its Update on it, and that's it: the change is already in the instance the pad holds.&#xD;&#xA;">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -74,7 +74,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="2jNeMCpDeziD0P2MJ5inWC" Bounds="72,850,400,234" ShowValueBox="true" isIOBox="true" Value="PATCH, build by hand:&#xD;&#xA;The Thing (Record) and MutableThing (Class) definitions side by side, both with Position and Size, SetSize and Update, Patch Explorer showing the R and C icons. In the Application: left, the Thing's pad placed twice with SetSize in between (Bang on Apply), as in ch. 40; right, a pad of type MutableThing placed once, read into SetSize (Bang on Apply), nothing stored back. Both pads get their first instance from a Create node assigned to the patch's Create (white link), as in ch. 40. IOBoxes on both sides showing the Size kept from frame to frame. Links annotated: solid (Thing), dashed (MutableThing).">
+          <Pad Id="2B1JOKCZgtWHScZ9yCJkJ6" Bounds="72,850,400,234" ShowValueBox="true" isIOBox="true" Value="PATCH, build by hand:&#xD;&#xA;The Thing (Record) and MutableThing (Class) definitions side by side, both with Position and Size, SetSize and Update, Patch Explorer showing the R and C icons. In the Application: left, the Thing's pad placed twice with SetSize in between (Bang on Apply), as in ch. 40; right, a pad of type MutableThing placed once, read into SetSize (Bang on Apply), nothing stored back. Both pads get their first instance from a Create node assigned to the patch's Create (white link), as in ch. 40. IOBoxes on both sides showing the Size kept from frame to frame. Links annotated: solid (Thing), dashed (MutableThing).">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -83,7 +83,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="3JeJOpviDnGwvXPwWzKsJT" Bounds="72,1684,150,31" ShowValueBox="true" isIOBox="true" Value="Mutability">
+          <Pad Id="0E0HtCZKNsCGlNQENF1sok" Bounds="72,1684,150,31" ShowValueBox="true" isIOBox="true" Value="Mutability">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -92,7 +92,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="5BXdGqx1cSYqN71FWxCpj4" Bounds="72,1721,400,652" ShowValueBox="true" isIOBox="true" Value="Take a closer look at the links in the example above: the ones carrying the Thing are solid, like most links you have patched so far, while those carrying the MutableThing are dashed. Chances are you have come across dashed links before, and I never told you what they mean, so it's about time to clear that up.&#xD;&#xA;&#xD;&#xA;The dashed links and the missing second pad both come down to what the name already gives away: a Class is mutable, which simply means changeable. Its operations don't hand you a new instance, they change the very one that went in, so the pad still holds the same MutableThing, just changed.&#xD;&#xA;&#xD;&#xA;As you know from the chapter about Records and Immutability, every link in your patch carries its own value, so branching it never lets one branch affect another. A link carrying a Class works differently: it carries a so-called reference, basically an address, not the instance itself but where vvvv can find it, and that is what the dashed line stands for. Branch such a link, and both branches lead to the very same MutableThing, so a change made in one of them shows up in the other.&#xD;&#xA;&#xD;&#xA;Also, mutability is nothing VL came up with on its own: whether data may change once it has been created is one of the classic questions of computer science. Object-oriented languages like C# grew up with mutable objects, while functional languages like F# build almost entirely on immutable data, and VL combines both worlds, which is why it offers you both flavors. As similar as they look in your patch, the difference between them is anything but small: it decides which features you can build into your application, and shapes the way you design it as a whole.&#xD;&#xA;">
+          <Pad Id="2EFunT4ktWdh2VHPlpWD9h" Bounds="72,1721,400,652" ShowValueBox="true" isIOBox="true" Value="Take a closer look at the links in the example above: the ones carrying the Thing are solid, like most links you have patched so far, while those carrying the MutableThing are dashed. Chances are you have come across dashed links before, and I never told you what they mean, so it's about time to clear that up.&#xD;&#xA;&#xD;&#xA;The dashed links and the missing second pad both come down to what the name already gives away: a Class is mutable, which simply means changeable. Its operations don't hand you a new instance, they change the very one that went in, so the pad still holds the same MutableThing, just changed.&#xD;&#xA;&#xD;&#xA;As you know from the chapter about Records and Immutability, every link in your patch carries its own value, so branching it never lets one branch affect another. A link carrying a Class works differently: it carries a so-called reference, basically an address, not the instance itself but where vvvv can find it, and that is what the dashed line stands for. Branch such a link, and both branches lead to the very same MutableThing, so a change made in one of them shows up in the other.&#xD;&#xA;&#xD;&#xA;Also, mutability is nothing VL came up with on its own: whether data may change once it has been created is one of the classic questions of computer science. Object-oriented languages like C# grew up with mutable objects, while functional languages like F# build almost entirely on immutable data, and VL combines both worlds, which is why it offers you both flavors. As similar as they look in your patch, the difference between them is anything but small: it decides which features you can build into your application, and shapes the way you design it as a whole.&#xD;&#xA;">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -101,7 +101,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="4EqRetQFimkcksnwoIUXkY" Bounds="552,196,304,31" ShowValueBox="true" isIOBox="true" Value="Recognizing Mutable Data">
+          <Pad Id="2sKgFz2jolFXwMacdRgLm2" Bounds="552,196,304,31" ShowValueBox="true" isIOBox="true" Value="Recognizing Mutable Data">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -110,7 +110,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="3zq1kumlYBTFgnRbHg1bft" Bounds="552,233,400,348" ShowValueBox="true" isIOBox="true" Value="The dashed link is the sign of mutable data you will meet most often, since it shows up anywhere in your patch, but it isn't the only one. You already know the little C next to a definition in the Patch Explorer, and there is one more indicator, hidden inside the operations themselves.&#xD;&#xA;&#xD;&#xA;Open SetSize on both, and you will find the pins you know: the instance goes in at the top through the State Input and comes out at the bottom through the State Output. On the Thing's SetSize, these two are not connected, because the Thing that comes out is a new one, built with the new Size. On the MutableThing's SetSize, they are connected: the instance that goes in is the same one that comes out, only with its Size changed along the way. So from now on, whether you look at a link, a definition or inside an operation, you can tell which of the two halves you are dealing with.&#xD;&#xA;">
+          <Pad Id="2r58OoToTBywlxAvsGFamS" Bounds="552,233,400,348" ShowValueBox="true" isIOBox="true" Value="The dashed link is the sign of mutable data you will meet most often, since it shows up anywhere in your patch, but it isn't the only one. You already know the little C next to a definition in the Patch Explorer, and there is one more indicator, hidden inside the operations themselves.&#xD;&#xA;&#xD;&#xA;Open SetSize on both, and you will find the pins you know: the instance goes in at the top through the State Input and comes out at the bottom through the State Output. On the Thing's SetSize, these two are not connected, because the Thing that comes out is a new one, built with the new Size. On the MutableThing's SetSize, they are connected: the instance that goes in is the same one that comes out, only with its Size changed along the way. So from now on, whether you look at a link, a definition or inside an operation, you can tell which of the two halves you are dealing with.&#xD;&#xA;">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -119,7 +119,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="6H1e4xfIGtyx9z0u1QrSx5" Bounds="552,621,400,82" ShowValueBox="true" isIOBox="true" Value="PATCH, build by hand:&#xD;&#xA;SetSize of the Thing and of the MutableThing opened side by side, State Input/Output annotated: not connected (Record), connected (Class).">
+          <Pad Id="75Z53LDF5nHE0DjlKD8MhX" Bounds="552,621,400,82" ShowValueBox="true" isIOBox="true" Value="PATCH, build by hand:&#xD;&#xA;SetSize of the Thing and of the MutableThing opened side by side, State Input/Output annotated: not connected (Record), connected (Class).">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -128,7 +128,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="3fy89ctZzo9KY5WAOrZLMK" Bounds="1032,196,348,31" ShowValueBox="true" isIOBox="true" Value="Why Immutable Is the Default">
+          <Pad Id="2TTSw8BV8oYzz73YgESJmG" Bounds="1032,196,348,31" ShowValueBox="true" isIOBox="true" Value="Why Immutable Is the Default">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -137,7 +137,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="6XBAvNK8fj2Zg207MDPkcN" Bounds="1032,233,400,576" ShowValueBox="true" isIOBox="true" Value="With a Class saving you the second pad, you might wonder why immutable data is still the default in vvvv. The answer shows up as soon as a Thing and a MutableThing run through the same chain, as in the example below: each created with a Size of 1, then set to 2, then to 3, with an IOBox branched off the link at the start, in the middle and at the end.&#xD;&#xA;&#xD;&#xA;On the Thing's side, the three IOBoxes show 1, 2 and 3, which is exactly what you would expect by now: every link carries a Thing of its own, and each IOBox shows the one from the point where it branches off. On the MutableThing's side, all three show 3, even the one at the very start, which might look like a bug at first sight. But there is only one MutableThing in this patch, every branch leads to it, and by the end of the frame its Size is 3. An IOBox doesn't take a snapshot of what passes by, it simply shows the instance on the link, and that instance has changed by the time you look at it.&#xD;&#xA;&#xD;&#xA;So a Record keeps its whole history along the chain, while a Class is one thing that changes, and every branch leading to it always sees its latest state. Sometimes that is just what you want, sometimes it is a surprise waiting to happen, and vvvv would rather spare you that surprise: most of the types you have used so far are immutable, and so are Records. A Class is the exception you choose on purpose, and when to choose it is another story, told in the chapter about Records vs Classes.&#xD;&#xA;">
+          <Pad Id="6NiKMMTd4vqJSmREuNoPW8" Bounds="1032,233,400,576" ShowValueBox="true" isIOBox="true" Value="With a Class saving you the second pad, you might wonder why immutable data is still the default in vvvv. The answer shows up as soon as a Thing and a MutableThing run through the same chain, as in the example below: each created with a Size of 1, then set to 2, then to 3, with an IOBox branched off the link at the start, in the middle and at the end.&#xD;&#xA;&#xD;&#xA;On the Thing's side, the three IOBoxes show 1, 2 and 3, which is exactly what you would expect by now: every link carries a Thing of its own, and each IOBox shows the one from the point where it branches off. On the MutableThing's side, all three show 3, even the one at the very start, which might look like a bug at first sight. But there is only one MutableThing in this patch, every branch leads to it, and by the end of the frame its Size is 3. An IOBox doesn't take a snapshot of what passes by, it simply shows the instance on the link, and that instance has changed by the time you look at it.&#xD;&#xA;&#xD;&#xA;So a Record keeps its whole history along the chain, while a Class is one thing that changes, and every branch leading to it always sees its latest state. Sometimes that is just what you want, sometimes it is a surprise waiting to happen, and vvvv would rather spare you that surprise: most of the types you have used so far are immutable, and so are Records. A Class is the exception you choose on purpose, and when to choose it is another story, told in the chapter about Records vs Classes.&#xD;&#xA;">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -146,7 +146,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="7RGgYc6tMtmENlzSWI960V" Bounds="1032,849,400,139" ShowValueBox="true" isIOBox="true" Value="PATCH, build by hand:&#xD;&#xA;Left: Create Thing (Size 1) → SetSize (2) → SetSize (3), IOBoxes branched off at start, middle and end showing 1/2/3, solid links. Right: the same chain with MutableThing, IOBoxes showing 3/3/3, dashed links. Annotation at the middle IOBoxes: &quot;this is where they disagree.&quot;">
+          <Pad Id="6PiHReksOUYFNLIULRR0L9" Bounds="1032,849,400,139" ShowValueBox="true" isIOBox="true" Value="PATCH, build by hand:&#xD;&#xA;Left: Create Thing (Size 1) → SetSize (2) → SetSize (3), IOBoxes branched off at start, middle and end showing 1/2/3, solid links. Right: the same chain with MutableThing, IOBoxes showing 3/3/3, dashed links. Annotation at the middle IOBoxes: &quot;this is where they disagree.&quot;">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -155,7 +155,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="6cjaE8CbX3GChKOzH8Brhy" Bounds="1041,1588,216,25" ShowValueBox="true" isIOBox="true" Value="Other Resources">
+          <Pad Id="2cjlhM5tP0HFyPejpneMhs" Bounds="1041,1588,216,25" ShowValueBox="true" isIOBox="true" Value="Other Resources">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -164,7 +164,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="5kYQHFRquI8vKM8dqj2xUM" Bounds="1041,1619,197,19" ShowValueBox="true" isIOBox="true" Value="The Gray Book on Types">
+          <Pad Id="3dbFJEJhrllniwi8dcG5sC" Bounds="1041,1619,197,19" ShowValueBox="true" isIOBox="true" Value="The Gray Book on Types">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -173,7 +173,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="7VSrYkn3cka5tizirDJKHa" Bounds="1041,1638,378,19" ShowValueBox="true" isIOBox="true" Value="https://thegraybook.vvvv.org/reference/language/types.html">
+          <Pad Id="7HfAgetTWfCTtBek73aqzN" Bounds="1041,1638,378,19" ShowValueBox="true" isIOBox="true" Value="https://thegraybook.vvvv.org/reference/language/types.html">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -182,7 +182,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Link</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="2wETwFuYnABx9NzM1jWd9r" Bounds="1041,1669,377,19" ShowValueBox="true" isIOBox="true" Value="Mutability in vvvv Gamma (Record vs Class) by TobyK">
+          <Pad Id="0CipMku2uWfeIemxzY3llu" Bounds="1041,1669,377,19" ShowValueBox="true" isIOBox="true" Value="Mutability in vvvv Gamma (Record vs Class) by TobyK">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -191,7 +191,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="6U2cAKeGu4JkfPuikUinvG" Bounds="1041,1688,198,19" ShowValueBox="true" isIOBox="true" Value="https://youtu.be/zGufG64WSF4">
+          <Pad Id="6IuJyBMyym13oq0TgP7Gbe" Bounds="1041,1688,198,19" ShowValueBox="true" isIOBox="true" Value="https://youtu.be/zGufG64WSF4">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -201,18 +201,18 @@
             </p:ValueBoxSettings>
           </Pad>
         </Canvas>
-        <Patch Id="3DwHXQbopZKM7KswJRNJe3" Name="Create" />
-        <Patch Id="0rJL651DFQ7HVRFmlz2RrK" Name="Update" />
-        <ProcessDefinition Id="2ByiO9ELB5vjgmeVVPdaa5">
-          <Fragment Id="7mAbvEcXsy9NQdsgKak2Vr" Patch="3DwHXQbopZKM7KswJRNJe3" Enabled="true" />
-          <Fragment Id="0YJWdrYJkf7R48QfBu7AQj" Patch="0rJL651DFQ7HVRFmlz2RrK" Enabled="true" />
+        <Patch Id="03bJjupj3uRXEh4SRa2ABh" Name="Create" />
+        <Patch Id="6n0pT6TBvg7IiPpQdtpYEX" Name="Update" />
+        <ProcessDefinition Id="111sIbKsoQsPHhW1Aqp7LV">
+          <Fragment Id="3UcVJsyQiK0UzDyGq3ToJV" Patch="03bJjupj3uRXEh4SRa2ABh" Enabled="true" />
+          <Fragment Id="0FMUS32IMJGLY2yiJER6i1" Patch="6n0pT6TBvg7IiPpQdtpYEX" Enabled="true" />
         </ProcessDefinition>
       </Patch>
     </Node>
   </Patch>
-  <NugetDependency Id="1EUApmgc06r8RJ3MNP32Hq" Location="VL.Stride" />
-  <NugetDependency Id="77iSOkxR1IGi3ABPosbXSm" Location="VL.Skia" />
-  <DocumentDependency Id="1essNUPgSMSthw53aI5jix" Location="../../include/Nodes.vl" />
-  <DocumentDependency Id="4ZKRLbMAiUE75qvRQDQlBy" Location="../../VL.TheBigBang.vl" />
-  <NugetDependency Id="6vlisXS10HrU474W3odIAN" Location="VL.Stride.TextureFX" />
+  <NugetDependency Id="5tKD05JbJ4K3wQFgOMMU7L" Location="VL.Stride" />
+  <NugetDependency Id="5kVfUdmMC8xUFqj8Q7vWOX" Location="VL.Skia" />
+  <DocumentDependency Id="209WqcpbHCtHuNWHYSVXZK" Location="../../include/Nodes.vl" />
+  <DocumentDependency Id="3bjqoBynXhRoXGSDYLQVYI" Location="../../VL.TheBigBang.vl" />
+  <NugetDependency Id="4TiRUkYtLPC099axndBVHD" Location="VL.Stride.TextureFX" />
 </Document>

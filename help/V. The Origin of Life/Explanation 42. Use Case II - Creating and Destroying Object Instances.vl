@@ -1,16 +1,16 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Document xmlns:p="property" xmlns:r="reflection" Id="LyKaJfw1AnfQIp0VRLf4gZ" LanguageVersion="2026.8.0" Version="0.128">
-  <NugetDependency Id="7P7oonHVgkDQUblAAWYBq7" Location="VL.CoreLib" />
-  <Patch Id="2HYWFXErq4C9B1QmKdvYZm">
-    <Canvas Id="0KtFJt1smzfbQI3QndNcDU" DefaultCategory="Main" BordersChecked="false" CanvasType="FullCategory" />
-    <Node Name="Application" Bounds="100,100" Id="3rhdI3F58iBTg4k5nTComO">
+  <NugetDependency Id="6udWMqK2Z5st2e0HaPtqr8" Location="VL.CoreLib" />
+  <Patch Id="6ZQrBGGX1K3jES9D6BiqBz">
+    <Canvas Id="3bYoxQhJKz5qjwYRyQWoWp" DefaultCategory="Main" BordersChecked="false" CanvasType="FullCategory" />
+    <Node Name="Application" Bounds="100,100" Id="7VBrEkapXSZgICk87qqaxG">
       <p:NodeReference>
         <Choice Kind="ContainerDefinition" Name="Process" />
         <CategoryReference Kind="Category" Name="Primitive" />
       </p:NodeReference>
-      <Patch Id="0V1dvhcMyNFtgiewYgjEGZ">
-        <Canvas Id="6mGk27U23pVKgHk57eNoc9" CanvasType="Group">
-          <Pad Id="26PMzBqX9PIhLkBEoGYHjo" Bounds="72,113,946,46" ShowValueBox="true" isIOBox="true" Value="42. Use Case II: Creating &amp; Destroying Object Instances">
+      <Patch Id="12bKqJU221YtZoLEgwHYMW">
+        <Canvas Id="3LiTOeUVGHVkJyxoNjtvjw" CanvasType="Group">
+          <Pad Id="0dVXLH15nFGEmtaIFGIIL2" Bounds="72,113,946,46" ShowValueBox="true" isIOBox="true" Value="42. Use Case II: Creating &amp; Destroying Object Instances">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -19,7 +19,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="6KqNIxN2QeOKHYsH3ixWxH" Bounds="72,86,325,25" ShowValueBox="true" isIOBox="true" Value="VL.TheBigBang">
+          <Pad Id="56r7LsbuvOyH4FFlgXWfCR" Bounds="72,86,325,25" ShowValueBox="true" isIOBox="true" Value="VL.TheBigBang">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -29,7 +29,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="1tV62RWonOEO4SA6rD12QX" Bounds="552,86,66,15" ShowValueBox="true" isIOBox="true" Value="Made by chk">
+          <Pad Id="0Dlkf1VpSjLUz4saDQtEuF" Bounds="552,86,66,15" ShowValueBox="true" isIOBox="true" Value="Made by chk">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -38,25 +38,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="7ipncrRkXEc0yziSt1PR4P" Bounds="617,86,140,19" ShowValueBox="true" isIOBox="true" Value="https://www.3e8.studio">
-            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
-              <Choice Kind="TypeFlag" Name="String" />
-            </p:TypeAnnotation>
-            <p:ValueBoxSettings>
-              <p:fontsize p:Type="Int32">7</p:fontsize>
-              <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Link</p:stringtype>
-            </p:ValueBoxSettings>
-          </Pad>
-          <Pad Id="2n6ukjAkvLrx95PyrUJqII" Bounds="792,86,369,15" ShowValueBox="true" isIOBox="true" Value="If you find this material helpful, please consider supporting its development via">
-            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
-              <Choice Kind="TypeFlag" Name="String" />
-            </p:TypeAnnotation>
-            <p:ValueBoxSettings>
-              <p:fontsize p:Type="Int32">7</p:fontsize>
-              <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
-            </p:ValueBoxSettings>
-          </Pad>
-          <Pad Id="1pK9tehwQYbIzVqyR4EuC5" Bounds="1160,86,140,19" ShowValueBox="true" isIOBox="true" Value="https://www.ko-fi.com/chk">
+          <Pad Id="1z2O5orHy81pSems3YUG0c" Bounds="617,86,140,19" ShowValueBox="true" isIOBox="true" Value="https://www.3e8.studio">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -65,7 +47,25 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Link</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="5zqFBa9Hnepc4ruyEOC4o3" Bounds="72,196,238,31" ShowValueBox="true" isIOBox="true" Value="Objects at Runtime">
+          <Pad Id="6zvdP6mcCrlufjdh8GbV5b" Bounds="792,86,369,15" ShowValueBox="true" isIOBox="true" Value="If you find this material helpful, please consider supporting its development via">
+            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
+              <Choice Kind="TypeFlag" Name="String" />
+            </p:TypeAnnotation>
+            <p:ValueBoxSettings>
+              <p:fontsize p:Type="Int32">7</p:fontsize>
+              <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
+            </p:ValueBoxSettings>
+          </Pad>
+          <Pad Id="3ldMtfL8RT9L4j9gPGS0B4" Bounds="1160,86,140,19" ShowValueBox="true" isIOBox="true" Value="https://www.ko-fi.com/chk">
+            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
+              <Choice Kind="TypeFlag" Name="String" />
+            </p:TypeAnnotation>
+            <p:ValueBoxSettings>
+              <p:fontsize p:Type="Int32">7</p:fontsize>
+              <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Link</p:stringtype>
+            </p:ValueBoxSettings>
+          </Pad>
+          <Pad Id="3mAp5i5rJZwXl7FhTnMtGp" Bounds="72,196,238,31" ShowValueBox="true" isIOBox="true" Value="Objects at Runtime">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -74,7 +74,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="0mPYpF9vZ29XEHZdxHkgcJ" Bounds="72,233,400,386" ShowValueBox="true" isIOBox="true" Value="The first use case was about bundling values that belong together, so you can manage them all at once. The second one goes a step further, and it is what this part of the tutorial has been leading up to: Records allow you to create and remove objects in your application while it is running. The example in this chapter is a field of circles that appear wherever you click and disappear again when you click on them, and while they exist, each of them gently oscillates on its own.&#xD;&#xA;&#xD;&#xA;In the chapter about Process Nodes, the ColoredCircle was exactly that kind of object, a circle with behavior of its own: placed once, it drew itself every frame. But a Process node only exists when it is placed in the patch, and that is something only you can do while patching, never your running patch in response to a mouse click. With a little more setup on your side, a Record can have the same kind of behavior as a Process, with one feature on top: your running patch can create and destroy it whenever needed.&#xD;&#xA;">
+          <Pad Id="5l3muROhyZr8lbWAUCF3rT" Bounds="72,233,400,386" ShowValueBox="true" isIOBox="true" Value="The first use case was about bundling values that belong together, so you can manage them all at once. The second one goes a step further, and it is what this part of the tutorial has been leading up to: Records allow you to create and remove objects in your application while it is running. The example in this chapter is a field of circles that appear wherever you click and disappear again when you click on them, and while they exist, each of them gently oscillates on its own.&#xD;&#xA;&#xD;&#xA;In the chapter about Process Nodes, the ColoredCircle was exactly that kind of object, a circle with behavior of its own: placed once, it drew itself every frame. But a Process node only exists when it is placed in the patch, and that is something only you can do while patching, never your running patch in response to a mouse click. With a little more setup on your side, a Record can have the same kind of behavior as a Process, with one feature on top: your running patch can create and destroy it whenever needed.&#xD;&#xA;">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -83,7 +83,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="54wZofc2ASVWRpk2XsH8FL" Bounds="552,196,370,31" ShowValueBox="true" isIOBox="true" Value="Managing a Spread of Particles">
+          <Pad Id="3K3aNwqzOIQmYQZvtC4TTY" Bounds="552,196,370,31" ShowValueBox="true" isIOBox="true" Value="Managing a Spread of Particles">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -92,7 +92,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="09V66warNU1Dy8PdJ0d3rB" Bounds="552,233,400,614" ShowValueBox="true" isIOBox="true" Value="The Particle in this example is a Record with a Position, a Radius, and three operations: Create makes a new one with a given Position and Radius, Update animates its Radius, and Draw turns it into a circle on screen. All created Particles are stored just like you learned back then in the chapter about Managing Spreads, only that the Spread now holds a data type that you defined - if you inspect the pad, you can see that its type is fixed to Spread&lt;Particle&gt;, set via the configuration menu.&#xD;&#xA;&#xD;&#xA;The pad is placed twice: from the top one you read the Spread, change it on the way and store the result in the other. And as the pad starts out empty, there is nothing to draw until you click into the renderer. From top to bottom between the two pads, a left click first creates a new Particle at the mouse position and adds it to the Spread. Then, every frame, each Particle is updated, so the animation carries on in the next frame. Below that, a right click finds the Particle under the cursor and removes it from the Spread. And at the very bottom, a middle click replaces the whole Spread with an empty one.&#xD;&#xA;&#xD;&#xA;Finally, after the bottom pad, every Particle in the Spread is drawn. Note that Draw sits outside the two pads on purpose: it only reads the properties and turns them into a Skia layer, but doesn't change the Particle, so there is nothing to store back. It simply takes whatever was created, updated and removed further up. None of these Particles was patched by you, though: each one came from a click in the renderer, and lives until another click removes it.&#xD;&#xA;">
+          <Pad Id="5ekWHbjcWD00mikD6jGGws" Bounds="552,233,400,614" ShowValueBox="true" isIOBox="true" Value="The Particle in this example is a Record with a Position, a Radius, and three operations: Create makes a new one with a given Position and Radius, Update animates its Radius, and Draw turns it into a circle on screen. All created Particles are stored just like you learned back then in the chapter about Managing Spreads, only that the Spread now holds a data type that you defined - if you inspect the pad, you can see that its type is fixed to Spread&lt;Particle&gt;, set via the configuration menu.&#xD;&#xA;&#xD;&#xA;The pad is placed twice: from the top one you read the Spread, change it on the way and store the result in the other. And as the pad starts out empty, there is nothing to draw until you click into the renderer. From top to bottom between the two pads, a left click first creates a new Particle at the mouse position and adds it to the Spread. Then, every frame, each Particle is updated, so the animation carries on in the next frame. Below that, a right click finds the Particle under the cursor and removes it from the Spread. And at the very bottom, a middle click replaces the whole Spread with an empty one.&#xD;&#xA;&#xD;&#xA;Finally, after the bottom pad, every Particle in the Spread is drawn. Note that Draw sits outside the two pads on purpose: it only reads the properties and turns them into a Skia layer, but doesn't change the Particle, so there is nothing to store back. It simply takes whatever was created, updated and removed further up. None of these Particles was patched by you, though: each one came from a click in the renderer, and lives until another click removes it.&#xD;&#xA;">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -101,7 +101,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="5Soa0HixpENuHviO2LRC6l" Bounds="552,887,400,272" ShowValueBox="true" isIOBox="true" Value="PATCH, build by hand:&#xD;&#xA;The Particle definition: Position and Radius pads, Create, Update (LFO animating the Radius), Draw (circle in a Skia layer). In the Application: pad of type Spread&lt;Particle&gt; placed twice, initially empty, read once and written once per frame. Mouse in the renderer, left/right/middle button filtered to clicks. In the chain between the two pads, top to bottom: Add (Create Particle at mouse position, random Radius) with Apply on left click; ForEach: Update Particle, Particles collected; hit test per Particle, index of the first hit, RemoveSliceAt with Apply on right click; empty Spread with Apply on middle click; into the second pad. After the second pad: ForEach: Draw Particle, layers grouped and rendered. Count IOBox rises and drops.">
+          <Pad Id="1l0H8TREfdal0FdP50HJG3" Bounds="552,887,400,272" ShowValueBox="true" isIOBox="true" Value="PATCH, build by hand:&#xD;&#xA;The Particle definition: Position and Radius pads, Create, Update (LFO animating the Radius), Draw (circle in a Skia layer). In the Application: pad of type Spread&lt;Particle&gt; placed twice, initially empty, read once and written once per frame. Mouse in the renderer, left/right/middle button filtered to clicks. In the chain between the two pads, top to bottom: Add (Create Particle at mouse position, random Radius) with Apply on left click; ForEach: Update Particle, Particles collected; hit test per Particle, index of the first hit, RemoveSliceAt with Apply on right click; empty Spread with Apply on middle click; into the second pad. After the second pad: ForEach: Draw Particle, layers grouped and rendered. Count IOBox rises and drops.">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -110,7 +110,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="56xaGiaaeUCtbX9HBceIKo" Bounds="561,1759,216,25" ShowValueBox="true" isIOBox="true" Value="Other Resources">
+          <Pad Id="7imHZBoZi0ScjgJziBvBJI" Bounds="561,1759,216,25" ShowValueBox="true" isIOBox="true" Value="Other Resources">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -119,7 +119,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="3oh5k1wuvJwdnhwbf6vOx8" Bounds="561,1790,209,19" ShowValueBox="true" isIOBox="true" Value="The Gray Book on Operations">
+          <Pad Id="2b7eWuYw5SX3FyIxQwM8Sn" Bounds="561,1790,209,19" ShowValueBox="true" isIOBox="true" Value="The Gray Book on Operations">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -128,7 +128,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="4oTFtWT41z2NXSFOh8GliK" Bounds="561,1809,408,19" ShowValueBox="true" isIOBox="true" Value="https://thegraybook.vvvv.org/reference/language/operations.html">
+          <Pad Id="7liAT5UCCGAz6vHcRwmu7i" Bounds="561,1809,408,19" ShowValueBox="true" isIOBox="true" Value="https://thegraybook.vvvv.org/reference/language/operations.html">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -138,18 +138,18 @@
             </p:ValueBoxSettings>
           </Pad>
         </Canvas>
-        <Patch Id="3QgFvwN45VC0m905y4MRvN" Name="Create" />
-        <Patch Id="6ZnmazMMylrfF1VAiW3HHd" Name="Update" />
-        <ProcessDefinition Id="7Su4lfOVFZrNsmO5F0YHnW">
-          <Fragment Id="57UeozyE2bcVPsCWzeY5bw" Patch="3QgFvwN45VC0m905y4MRvN" Enabled="true" />
-          <Fragment Id="6cAuqrWDPyyzJDUxC0aRJR" Patch="6ZnmazMMylrfF1VAiW3HHd" Enabled="true" />
+        <Patch Id="1tKS7rleBrVPtujn3OldUD" Name="Create" />
+        <Patch Id="7OcPtdRcfPm2OukGgosCzn" Name="Update" />
+        <ProcessDefinition Id="6pmvPu39l2xsygQ1I6tdLK">
+          <Fragment Id="7adyL0ElI85HQAtKtsOwrf" Patch="1tKS7rleBrVPtujn3OldUD" Enabled="true" />
+          <Fragment Id="3kvry2mFkmTH6QlOI91fMu" Patch="7OcPtdRcfPm2OukGgosCzn" Enabled="true" />
         </ProcessDefinition>
       </Patch>
     </Node>
   </Patch>
-  <NugetDependency Id="0dMkHJ2ufeHept8J0LBaYI" Location="VL.Stride" />
-  <NugetDependency Id="1TCYtz2DHP4mOqU2lN5bXJ" Location="VL.Skia" />
-  <DocumentDependency Id="2ngl7F1IJ490ppOXWjC4wp" Location="../../include/Nodes.vl" />
-  <DocumentDependency Id="0QFXZjHp7NWlSMtmzezoAD" Location="../../VL.TheBigBang.vl" />
-  <NugetDependency Id="4OXPUOPcw4P9NTBhSM2buJ" Location="VL.Stride.TextureFX" />
+  <NugetDependency Id="6Wx1wCFQ5yHyyOUzkHcVGE" Location="VL.Stride" />
+  <NugetDependency Id="3jSF7fJW0LeSCHWdyT4uKb" Location="VL.Skia" />
+  <DocumentDependency Id="3Kc9De5nrbPV1mcRDGwDJB" Location="../../include/Nodes.vl" />
+  <DocumentDependency Id="5sWqUxzAAw6O3mSqZBnbyn" Location="../../VL.TheBigBang.vl" />
+  <NugetDependency Id="3vR75mEQBGsqYZSeCqNauR" Location="VL.Stride.TextureFX" />
 </Document>
