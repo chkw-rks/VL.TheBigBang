@@ -34,7 +34,6 @@ TOP_Y = 196
 BODY_W = 400
 CHARS_PER_LINE = 59
 GAP = 40
-PATCH_SPACE = 600
 
 HEADER = re.compile(r"^# Chapter (\d+)\s*[—–-]\s*(.+?)\s*$")
 PROLOGUE = re.compile(r"^\*\*(Role|Status)\b")
@@ -242,9 +241,7 @@ def blocks_of(section):
 def gap_after(prev):
     if prev is None:
         return 0
-    if prev in ("h2", "h3"):
-        return 6
-    return PATCH_SPACE if prev == "patch" else GAP
+    return 6 if prev in ("h2", "h3") else GAP
 
 
 def heading_width(text, px_per_char):
@@ -282,7 +279,7 @@ def layout(chapter):
     if chapter["resources"]:
         name, links = chapter["resources"]
         x = COL_X + col * COL_STEP + 9
-        y += PATCH_SPACE if prev == "patch" else GAP + 20
+        y += GAP + 20
         pads.append(pad(x, y, 216, 25, name, 12))
         y += 31
         for title, url in links:
