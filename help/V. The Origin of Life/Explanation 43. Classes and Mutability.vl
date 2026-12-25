@@ -128,7 +128,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="3LIy34DhOLgrLAIDogFqKi" Bounds="1032,233,400,284" ShowValueBox="true" isIOBox="true" Value="The dashed link is the sign of mutable data you will meet most often, since it shows up anywhere in your patch, but it isn't the only one. You already know the little C next to a definition in the Patch Explorer, and there is one more indicator, hidden inside the operations themselves.&#xD;&#xA;&#xD;&#xA;Open SetSize on both, and you will find the pins you know: the instance goes in at the top through the State Input and comes out at the bottom through the State Output. On the Thing's SetSize, these two are not connected, because the Thing that comes out is a new one, built with the new Size. On the MutableThing's SetSize, they are connected: the instance that goes in is the same one that comes out, only with its Size changed along the way. So from now on, whether you look at a link, a definition or inside an operation, you can tell which of the two halves you are dealing with.">
+          <Pad Id="3LIy34DhOLgrLAIDogFqKi" Bounds="1032,233,400,284" ShowValueBox="true" isIOBox="true" Value="The dashed link is the sign of mutable data you will meet most often, since it shows up anywhere in your patch, but it isn't the only one. You already know the little C next to a definition in the Patch Explorer, and there is one more indicator, hidden inside the operations themselves.&#xD;&#xA;&#xD;&#xA;Open SetSize on both, and you will find the pins you know: the instance goes in at the top through the Input and comes out at the bottom through the Output. On the Thing's SetSize, these two are not connected, because the Thing that comes out is a new one, built with the new Size. On the MutableThing's SetSize, they are connected: the instance that goes in is the same one that comes out, only with its Size changed along the way. So from now on, whether you look at a link, a definition or inside an operation, you can tell which of the two halves you are dealing with.">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -137,7 +137,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="2joWtYDrn1JtuohkCzBSQO" Bounds="1032,557,400,82" ShowValueBox="true" isIOBox="true" Value="PATCH, build by hand:&#xD;&#xA;SetSize of the Thing and of the MutableThing opened side by side, State Input/Output annotated: not connected (Record), connected (Class).">
+          <Pad Id="2joWtYDrn1JtuohkCzBSQO" Bounds="1032,557,400,82" ShowValueBox="true" isIOBox="true" Value="PATCH, build by hand:&#xD;&#xA;SetSize of the Thing and of the MutableThing opened side by side, Input/Output annotated: not connected (Record), connected (Class).">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>

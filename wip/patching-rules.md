@@ -77,8 +77,8 @@ Taken from all 118 windows in chapters 8 to 37, which follow this without except
 
 ## Status (25 Dec 2026)
 
-- Chapter 39: built (three columns, Area example in a Skia Renderer, Log window introduced), waiting for feedback from chk.
-- Chapter 38: patch built, text reviewed with chk, saved in the 8.2-cli editor.
-- Next after that: chapter 40 (Records & Immutability).
+- Chapters 38 and 39: finished and committed.
+- Chapter 40: patch built (four columns, one Thing with all operations next to the first example, Skia Renderers "Changing a Record", "Updating a Record" and "Records Are Immutable"), saved in the 8.2-cli editor, not committed, waiting for feedback from chk. Minimizing its render windows writes -16000 into `Bounds`, so check them before the commit. Every save in the editor gave the document a new Id: put `p7l48VOIubmcJC1Y65P2xH` back in the closed file right before the commit.
+- Next after that: chapter 41 (Use Case I: Bundling Properties).
 - The dead link `language/types.html` is replaced by `language/patches.html` in 38, 40, 41 and 43. It is still in `part-v/The Origin of Life.vl` and `part-viii/mutable-collections.md`.
-- Before publishing: version stamps of chapters 38 and 39 back to `2026.8.0`.
+- Before publishing: version stamps of chapters 38, 39 and 40 back to `2026.8.0`.

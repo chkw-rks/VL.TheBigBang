@@ -1,6 +1,6 @@
 # Chapter 40 — Records & Immutability
 
-**Role:** Explain how a Record behaves, and work as an entry point for readers who come here directly. Intro: what a Record is, what Records are good for (the two use cases, 41 and 42), and where the chapter lands (immutable). Setting Up a Record (chk, split off the Intro): recap of setting one up (Node Browser, pads, Create and Split, Ctrl+K). Where a Record Lives: you work with a Record only through its operations, what a Process does for you is now in your hands, and the pad keeps it; in return a Record is a free value. Changing a Record: the full cycle with the pad placed twice and SetPosition in between, State Input/Output, If region and Apply pin recalled from Pads. Setters and Getters: the concepts, Ctrl+Shift+K. Update: taken as known from Process nodes, but added to a Record by hand and called only where you place it; gray links, between the two pads like a setter. Immutability: the term in general (links, the promise from ch. 26 Dictionaries), why it is handy and the default in vvvv. Records Are Immutable: applied to Records, the pad as consequence, Classes as the second half.
+**Role:** Explain how a Record behaves, and work as an entry point for readers who come here directly. Intro: what a Record is, what Records are good for (the two use cases, 41 and 42), and where the chapter lands (immutable). Setting Up a Record (chk, split off the Intro): recap of setting one up (Node Browser, pads, Create and Split, Ctrl+K). Where a Record Lives: you work with a Record only through its operations, what a Process does for you is now in your hands, and the pad keeps it; in return a Record is a free value. Changing a Record: the full cycle with the pad placed twice and SetPosition in between, Input and Output, If region and Apply pin recalled from Pads. Setters and Getters: the concepts, Ctrl+Shift+K. Update: taken as known from Process nodes, but added to a Record by hand and called only where you place it; gray links, between the two pads like a setter. Immutability: the term in general (links, the promise from ch. 26 Dictionaries), why it is handy and the default in vvvv. Records Are Immutable: applied to Records, the pad as consequence, Classes as the second half.
 
 ## Intro
 
@@ -28,11 +28,11 @@ Doing all this yourself is more work, but it is also what makes Records so flexi
 
 Changing a Record follows the same ground rule as any other value in vvvv, as you know from the chapters about Pads and Managing Spreads: the pad that keeps the Record is placed twice in your patch, you read the Record from one, change it on the way and store the result in the other, so the change is still there in the next frame. In the example below, SetPosition sits between the two pads, takes the Thing and hands you one with a new Position, which goes into the second pad.
 
-If you take a closer look at its pins, you will see the Record going in at the top through the State Input, just like on Split. What is new is the State Output at the bottom, where a Record with the change applied comes out. And since what comes out is a Record of the same type, you can pass it straight on to the next operation, or store it in the pad.
+If you take a closer look at its pins, you will see the Record going in at the top through the Input, just like on Split. What is new is the Output at the bottom, where a Record with the change applied comes out. And since what comes out is a Record of the same type, you can pass it straight on to the next operation, or store it in the pad.
 
 Wired like that, SetPosition runs every frame, but usually a change should only happen at a certain moment. Just like back in the chapter about Pads, you could put it into an If region for that, or simply use its Apply pin: show it via right-click > Configure, and the operation only does its job when Apply is true. Otherwise the Record passes through untouched.
 
-**Patch:** The pad placed twice with SetPosition in between (Position IOBox, Bang on its Apply pin), Split + IOBoxes after the pad. The Thing definition opened with SetPosition, State Input/Output annotated.
+**Patch:** The pad placed twice with SetPosition and SetSize in between, Input and Output annotated. An LFO (Period 1) triggers both Apply pins once a second with a random Position and Size (On New Cycle, Random). Split after the pad, a Damper each for Position and Size (Filter Time 0.5, only smooths the drawing), Circle, Skia Renderer "Changing a Record". Built.
 
 ## Setters and Getters
 
@@ -42,13 +42,13 @@ You don't have to build either of them by hand: select the pads in the Record de
 
 **Patch:** The Thing definition with Position/SetPosition and Size/SetSize generated via Ctrl+Shift+K, each in its own color. In the Application: the Thing from the pad branching into the getter Size and into Split, with IOBoxes.
 
-## Update
+## Updating a Record
 
 A setter changes one property at a time, with the value you hand it. Often, though, a Record should move on by its own rules, like the Thing in the example below, which drifts a little further every frame, and for that it can have an Update, just like a Process node. A new Record doesn't come with one by default, so you add it yourself.
 
 Even though its links are gray like those of the Update you know, nobody calls it for you. A Process node is a convenience in that respect, since vvvv sets up its Update and runs it every frame, all by itself. With a Record, that part is in your hands: its Update is an operation like any other, so it only runs where you place it as a node, usually between the two pads, and from there once every frame along with the rest of your patch. Leave it out, and your Thing simply stands still. The same goes for Dispose: on a Record, nobody calls it for you either.
 
-**Patch:** The Thing definition with an Update operation (gray links) that adds a small offset to the Position. In the Application: the pad placed twice with Update Thing in between, Split + IOBoxes after the pad showing the Position changing every frame.
+**Patch:** The Thing definition with an Update operation (gray links) with a Speed input: Speed times 0.01 is added to the X of the Position, and Wrap brings the Thing back in on the other side. In the Application: the pad placed twice with Update Thing in between, a horizontal slider (0 to 5) on Speed, Split after the pad into a Circle, Skia Renderer "Updating a Record". Built.
 
 ## Immutability
 
@@ -60,11 +60,11 @@ This is exactly what makes immutability so handy in vvvv: you can branch a link 
 
 ## Records Are Immutable
 
-The same goes for the default way to define your own data type: Records are immutable. A setter doesn't touch the Record that went in, it hands you a new one with the new value at its State Output. You can see this in the example below: one Thing is passed into two SetPosition nodes with different values, each followed by a Split, and straight into a third Split. The first two show their new Positions, and the third still shows the original.
+The same goes for the default way to define your own data type: Records are immutable. A setter doesn't touch the Record that went in, it hands you a new one with the new value at its Output. You can see this in the example below: one Thing is passed into two SetPosition and SetSize nodes with different values, each followed by a Split, and straight into a third Split. The first two show their new Positions and Sizes, and the third still shows the original.
 
 That is also why, when changing a Record, you store it back into the pad: every change gives you a new Record, and the pad is where it survives to the next frame. Classes are the second half of the story, and we will get to them in the chapter about Classes and Mutability.
 
-**Patch:** One Thing (Create with IOBoxes) branching three ways: into SetPosition with one value → Split, into SetPosition with another value → Split, and straight into Split. Three different results, the original unchanged.
+**Patch:** One Thing (Position 0, 0, Size 0.2), created once, stored in a pad and never changed, goes straight into a Split and branches into two more results, each with SetPosition, SetSize and a Split. Their random Positions change every second (LFO, held by an S+H), smoothed by a Damper (2D). Drawn as three circles in different shades of red: the original stands still while the other two jump across the whole window. Skia Renderer "Records Are Immutable". Built. No Update here (chk): with all three drifting, nothing visibly stayed untouched.
 
 ## Other Resources
 
@@ -81,8 +81,8 @@ That is also why, when changing a Record, you store it back into the pad: every 
 - "Immutability" and "Records Are Immutable" keep the promise from ch. 26 Dictionaries ("...when dealing with object-oriented patching and mutability in the last chapters"), the only earlier mention of the term. General view in its own section without a patch (links, branching, default for Floats, Vector2s, Spreads), then the statement for Records with the example (split at chk's request: topic and statement clearer). No claim about the wiring inside SetPosition (State Input/Output "not connected" was unverified and dropped). Ch. 43 "Classes and Mutability" then only names the contrast ("the first half" / "the second half"). The pad from "Where a Record Lives" is explained as the consequence.
 - Confirmed (chk): Ctrl+K on selected pads creates Create and Split, with an input/output per selected pad and the links assigned. Ctrl+Shift+K on selected pads creates a getter and a setter per property, named after it (Size / SetSize).
 - Confirmed (chk): a new Record has no Update operation, you add it yourself; an operation named Update on a Record gets the gray reserved link color.
-- "Update" sits after "Setters and Getters" (chk): it builds on the setter (one property from outside vs. moving on by its own rules, both between the two pads). Update is taken as known from Process nodes, not explained again (chk); new is only that a Record doesn't come with one and nobody calls it for you. "Nobody calls it for you" stands as its own paragraph (chk: the key point), framed as convenience (chk): with a Process node, vvvv sets up Update and runs it by itself; with a Record, you add it, place it and call it yourself. Echoes "Where a Record Lives" ("Everything a Process node sets up inside itself is now in your hands"). Sets up ch. 42, where each Particle in the Spread is updated in the patch. Ch. 42's Particle relies on it (Update and Draw), so ch. 42 needs no explanation of its own.
-- Confirmed (chk): Split shows only a State Input by default; a State Output can be enabled via right-click > Configure. So the State Input is recognized from Split, and the State Output is what's new on the setter. Never claim Split can't have one.
+- "Updating a Record" (called "Update" until chk renamed it) sits after "Setters and Getters" (chk): it builds on the setter (one property from outside vs. moving on by its own rules, both between the two pads). Update is taken as known from Process nodes, not explained again (chk); new is only that a Record doesn't come with one and nobody calls it for you. "Nobody calls it for you" stands as its own paragraph (chk: the key point), framed as convenience (chk): with a Process node, vvvv sets up Update and runs it by itself; with a Record, you add it, place it and call it yourself. Echoes "Where a Record Lives" ("Everything a Process node sets up inside itself is now in your hands"). Sets up ch. 42, where each Particle in the Spread is updated in the patch. Ch. 42's Particle relies on it (Update and Draw), so ch. 42 needs no explanation of its own.
+- Confirmed (chk): Split shows only a State Input by default; a State Output can be enabled via right-click > Configure. So the State Input is recognized from Split, and the State Output is what's new on the setter. Never claim Split can't have one. In the text these pins are simply called Input and Output (chk, Dec 2026), as they are named on the node; the terms State Input and State Output are not introduced in this chapter.
 - Confirmed (chk): Record operations placed in the patch offer an Apply pin (right-click > Configure), and pass the Record through untouched while it is false. Apply was introduced in ch. 23 (Pads, "Shortcut: The Apply Pin").
 - Chapter 42 builds on the pad loop with a Spread of Particles; chapter 41 uses no pad and no Apply.
 - "compared" deliberately left out of the gain list: VL's = on Records seems to compare by reference (open item #2).

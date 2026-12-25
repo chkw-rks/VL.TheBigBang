@@ -28,7 +28,7 @@ Placed like that, the node is the Thing itself: vvvv creates it when you place t
 
 With a Process node defined as such, you never get to choose whether it is mutable or immutable: it decides that for itself, and whoever places it doesn't have to care. With a Record or a Class enabled as a Process, you get a Process node all the same, but the choice is yours.
 
-In fact, many of the nodes that come with vvvv are set up exactly like this, because it gives you full control over a Process node. Besides choosing whether it is mutable, you decide which of its operations show up as pins, and you can even give it a State Output, which hands the instance living inside the node on to the rest of your patch, so you can set its properties further downstream if necessary.
+In fact, many of the nodes that come with vvvv are set up exactly like this, because it gives you full control over a Process node. Besides choosing whether it is mutable, you decide which of its operations show up as pins, and you can even give it a State Output, which hands its state, the instance living inside the node, on to the rest of your patch, so you can set its properties further downstream if necessary.
 
 **Patch:** Pending (chk): a Record and/or a Class enabled as a Process with its State Output shown, once tested in vvvv.
 
